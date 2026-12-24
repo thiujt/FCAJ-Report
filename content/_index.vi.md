@@ -31,7 +31,7 @@ chapter: false
 
 ### Dự án cuối kỳ
 
-Nhóm **Try Catch Finally** xây dựng **pipeline dữ liệu chất lượng không khí cho 34 tỉnh, thành Việt Nam** trên AWS Serverless. Trong nhóm, tôi giữ vai trò chủ dự án: duyệt từng giai đoạn, review và tích hợp mã nguồn. Tôi phụ trách thiết kế dashboard công khai và sửa cơ chế cảnh báo Heartbeat của CloudWatch. Mã nguồn: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
+Nhóm **Try Catch Finally** xây dựng **pipeline dữ liệu chất lượng không khí cho 34 tỉnh, thành Việt Nam** trên AWS Serverless. Trong nhóm, tôi giữ vai trò chủ dự án: duyệt từng giai đoạn, review và tích hợp mã nguồn. Tôi phụ trách thiết kế dashboard công khai và sửa cơ chế cảnh báo Heartbeat của CloudWatch. **Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) · Mã nguồn: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
 
 ### Nội dung báo cáo
 

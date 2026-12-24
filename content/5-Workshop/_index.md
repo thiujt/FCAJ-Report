@@ -12,6 +12,10 @@ This workshop rebuilds the system made by team Try Catch Finally: from an empty 
 
 The chapters follow the path of the data: **fetch → store → display → analyse → monitor**. Chapters 5.5 (dashboard) and 5.7 (Heartbeat alarm) cover the parts I designed and fixed myself, so they go into more depth.
 
+{{% notice info %}}
+**Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) (online until 31 Dec 2026) · **Source code:** [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project)
+{{% /notice %}}
+
 #### What you will do
 
 + Run a Lambda function every hour with EventBridge Scheduler.

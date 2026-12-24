@@ -31,7 +31,7 @@ chapter: false
 
 ### Final project
 
-Team **Try Catch Finally** built a **serverless air quality pipeline for 34 Vietnamese provinces and cities** on AWS. I was the project owner: I approved each phase, reviewed pull requests and integrated branches. I also designed the public dashboard and fixed the CloudWatch Heartbeat alarm. Source code: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
+Team **Try Catch Finally** built a **serverless air quality pipeline for 34 Vietnamese provinces and cities** on AWS. I was the project owner: I approved each phase, reviewed pull requests and integrated branches. I also designed the public dashboard and fixed the CloudWatch Heartbeat alarm. **Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) · Source code: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
 
 ### Contents
 

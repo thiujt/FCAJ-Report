@@ -12,6 +12,10 @@ Workshop hướng dẫn dựng lại hệ thống của nhóm Try Catch Finally,
 
 Workshop đi theo thứ tự dữ liệu chảy qua hệ thống: **lấy về → lưu lại → hiển thị → phân tích → giám sát**. Trang 5.5 (dashboard) và 5.7 (alarm Heartbeat) là hai phần tôi trực tiếp thiết kế và sửa, nên được viết chi tiết hơn.
 
+{{% notice info %}}
+**Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) (chạy đến hết 31/12/2026) · **Mã nguồn:** [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project)
+{{% /notice %}}
+
 #### Bạn sẽ làm được gì
 
 + Chạy một hàm Lambda theo lịch mỗi giờ bằng EventBridge Scheduler.

@@ -20,6 +20,8 @@ This is the part I owned. This chapter explains why the dashboard is built the w
 
 #### The "Sky" design
 
+See it live: [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/)
+
 ![Dashboard on CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
 I went through two design rounds. The first (4 Dec) used bordered metric cards. It looked like many template dashboards and did not make the AQI category stand out, so I redid it. The second (8 Dec) is the **Sky** design:

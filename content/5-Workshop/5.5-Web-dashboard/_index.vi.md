@@ -20,6 +20,8 @@ pre : " <b> 5.5. </b> "
 
 #### Giao diện "Sky"
 
+Xem trực tiếp: [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/)
+
 ![Dashboard trên CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
 Tôi làm hai vòng thiết kế. Vòng đầu (04/12) dùng các thẻ số liệu có viền. Tôi thấy trang giống nhiều dashboard mẫu và chưa làm nổi bật mức AQI, nên làm lại. Vòng hai (08/12) là giao diện **Sky**:
