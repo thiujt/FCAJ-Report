@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 # Dashboard chất lượng không khí 34 tỉnh, thành trên AWS Serverless
 
-Workshop hướng dẫn dựng lại hệ thống của nhóm Try Catch Finally, từ một kho mã nguồn trống đến một trang web công khai cập nhật mỗi giờ, rồi dọn sạch toàn bộ tài nguyên. Hệ thống chạy thật tại Region Sydney (`ap-southeast-2`) từ ngày 14/12/2026. Mọi con số trong workshop đều lấy từ lần chạy đó.
+Workshop hướng dẫn dựng lại hệ thống của nhóm nice, từ một kho mã nguồn trống đến một trang web công khai cập nhật mỗi giờ, rồi dọn sạch toàn bộ tài nguyên. Hệ thống chạy thật tại Region Sydney (`ap-southeast-2`) từ ngày 14/12/2026. Mọi con số trong workshop đều lấy từ lần chạy đó.
 
 Workshop đi theo thứ tự dữ liệu chảy qua hệ thống: **lấy về → lưu lại → hiển thị → phân tích → giám sát**. Trang 5.5 (dashboard) và 5.7 (alarm Heartbeat) là hai phần tôi trực tiếp thiết kế và sửa, nên được viết chi tiết hơn.
 

@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 # An air quality dashboard for 34 Vietnamese provinces on AWS Serverless
 
-This workshop rebuilds the system made by team Try Catch Finally: from an empty repository to a public website that updates every hour, followed by a complete cleanup. The system ran for real in the Sydney Region (`ap-southeast-2`) from 14 December 2026, and every number here comes from that run.
+This workshop rebuilds the system made by team nice: from an empty repository to a public website that updates every hour, followed by a complete cleanup. The system ran for real in the Sydney Region (`ap-southeast-2`) from 14 December 2026, and every number here comes from that run.
 
 The chapters follow the path of the data: **fetch → store → display → analyse → monitor**. Chapters 5.5 (dashboard) and 5.7 (Heartbeat alarm) cover the parts I designed and fixed myself, so they go into more depth.
 
