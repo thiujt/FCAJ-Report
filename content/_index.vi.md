@@ -9,17 +9,15 @@ chapter: false
 
 ### Thông tin sinh viên
 
-&emsp; **Họ và tên:** [ĐIỀN]
+&emsp; **Họ và tên:** NGUYEN TUAN HUNG
 
-&emsp; **Số điện thoại:** [ĐIỀN]
+&emsp; **Số điện thoại:** 0941561904
 
-&emsp; **Email:** [ĐIỀN]
+&emsp; **Email:** nguyentuanhung561904@gmail.com
 
-&emsp; **Trường:** [ĐIỀN]
+&emsp; **Trường:** Đại học Greenwich
 
-&emsp; **Ngành:** [ĐIỀN]
-
-&emsp; **Lớp:** [ĐIỀN]
+&emsp; **Ngành:** Công nghệ thông tin
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
 

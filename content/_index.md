@@ -9,17 +9,15 @@ chapter: false
 
 ### Student information
 
-&emsp; **Full name:** [FILL IN]
+&emsp; **Full name:** NGUYEN TUAN HUNG
 
-&emsp; **Phone:** [FILL IN]
+&emsp; **Phone:** 0941561904
 
-&emsp; **Email:** [FILL IN]
+&emsp; **Email:** nguyentuanhung561904@gmail.com
 
-&emsp; **University:** [FILL IN]
+&emsp; **University:** University of Greenwich
 
-&emsp; **Major:** [FILL IN]
-
-&emsp; **Class:** [FILL IN]
+&emsp; **Major:** Information Technology
 
 &emsp; **Internship company:** Amazon Web Services Vietnam Co., Ltd.
 
