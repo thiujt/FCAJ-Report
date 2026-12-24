@@ -8,6 +8,14 @@ pre: " <b> 4.2. </b> "
 
 # Bài thu hoạch "[ĐIỀN tên sự kiện]"
 
+| Mục | Thông tin |
+| --- | --- |
+| Tên sự kiện | [ĐIỀN] |
+| Thời gian | [ĐIỀN] |
+| Địa điểm | [ĐIỀN] |
+| Đơn vị tổ chức | [ĐIỀN] |
+| Vai trò tham gia | Người tham dự |
+
 ### Mục đích của sự kiện
 
 - [ĐIỀN]
@@ -16,11 +24,11 @@ pre: " <b> 4.2. </b> "
 
 - [ĐIỀN]
 
-### Nội dung nổi bật
+### Nội dung chính tiếp thu
 
 - [ĐIỀN]
 
-### Điều tôi học được và áp dụng vào dự án
+### Bài học rút ra và áp dụng vào dự án
 
 - [ĐIỀN]
 

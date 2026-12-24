@@ -31,6 +31,19 @@ aws sts get-caller-identity --profile fcaj-workshop --region ap-southeast-2
 Không đưa access key, `.env` hay `samconfig.toml` vào git hoặc ảnh chụp. Che Account ID trước khi đưa ảnh vào báo cáo.
 {{% /notice %}}
 
+#### Quyền IAM cần có
+
+Người chạy `sam deploy` cần quyền tạo đúng các tài nguyên trong template thông qua CloudFormation:
+
+| Nhóm quyền | Dùng để |
+|---|---|
+| CloudFormation (tạo, xem, thực thi change set) và SAM transform | `sam deploy`, xoá stack |
+| S3 | Bucket artifact của SAM và hai bucket dữ liệu, web |
+| IAM: tạo role, `iam:PassRole` cho Lambda và Scheduler | Template tạo 2 role; khi deploy phải xác nhận `CAPABILITY_IAM` |
+| Lambda, EventBridge Scheduler, Glue, Athena, CloudFront, CloudWatch, CloudWatch Logs, SNS | Tạo các tài nguyên còn lại |
+
+Đây là quyền của **người deploy**. Bản thân hệ thống chạy bằng hai role quyền tối thiểu do template tạo (xem phần Bảo mật ở trang 5.8). Tham khảo: [Quyền cần cho AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-permissions-cloudformation.html).
+
 #### Đặt Budget trước khi tạo bất cứ thứ gì
 
 Budget `fcaj-workshop-monthly` giới hạn **10 USD/tháng**, gửi email khi chi phí thực tế chạm 5 USD và 10 USD.

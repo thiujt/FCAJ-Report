@@ -80,3 +80,24 @@ Theo cách nhóm thống nhất ngày 24/12: **phần chung** làm một lần, 
 * **Xem trên máy:** trong thư mục này chạy `hugo server`, mở `http://localhost:1313/FCAJ-Report/` (tiếng Anh) và `http://localhost:1313/FCAJ-Report/vi/` (tiếng Việt). Lưu file là trang tự tải lại.
 * **Đưa lên:** `git push` lên `main`. GitHub Actions tự build, khoảng 1–2 phút sau site cập nhật tại `https://thiujt.github.io/FCAJ-Report/`.
 * **Bảo mật:** không đưa access key, Account ID thật hay file `.env` vào nội dung hoặc ảnh.
+
+## 6. Đối chiếu với quy định FCAJ (trang "Nội dung bắt buộc", "Yêu cầu", "Tiêu chuẩn")
+
+| Yêu cầu | Trạng thái |
+|---|---|
+| Song ngữ Việt/Anh cho mọi phần | ✅ Có cả hai bản |
+| Thông tin sinh viên: họ tên, **số điện thoại**, email, trường, ngành, công ty, vị trí, thời gian | ✅ Đủ (số điện thoại là mục bắt buộc) |
+| Worklog tuần 1→12: công việc, kết quả, references | ✅ Có; tuần 1–7 cần sửa cho đúng thực tế |
+| Proposal: tổng quan, mục tiêu & phạm vi, vấn đề, kiến trúc, timeline, dự toán, rủi ro | ✅ 8 mục |
+| Proposal và Workshop dùng chung nội dung nhóm | ✅ Được phép theo quy định |
+| Worklog, Events, Self-evaluation, Feedback tự viết, không giống hoàn toàn giữa các thành viên | ⚠ Bạn cùng nhóm phải tự viết phần của mình |
+| Blog: **bài cá nhân**, tự viết, tác giả rõ ràng, mỗi cá nhân có bài được duyệt mới được +0,6 | ⚠ Một người đăng thì chỉ người đó được cộng; không ghi bài của người khác là của mình |
+| Events ≥ 3: tên, thời gian, địa điểm, vai trò, nội dung, ảnh rõ mặt, bài học | ⏳ Khung đã đủ ô, chờ thông tin và ảnh |
+| Workshop: overview, prerequisite (tài khoản, công cụ, **quyền IAM**), kiến trúc & data flow, step-by-step, testing (logs/metrics/alerts, lệnh test, kịch bản lỗi), clean-up, demo | ✅ 5.1–5.11 |
+| Ảnh **AWS Console** chứng minh tài nguyên | ⏳ Chờ bạn cùng nhóm chụp 22 ảnh |
+| COST: Pricing Calculator, tối ưu chi phí, clean-up | ✅ Proposal mục 6, Workshop 5.8 (có bảng tối ưu chi phí), 5.9 |
+| Sơ đồ tự vẽ, icon AWS chính thức, không do GenAI tạo 100% | ⚠ Cả nhóm cần chỉnh tay trên draw.io |
+| Self-evaluation đúng 8 tiêu chí, Tốt/Khá/Trung bình + nhận xét | ✅ Đã đổi sang 8 tiêu chí (bản nháp, tự chỉnh) |
+| Feedback: cảm nhận, mức hài lòng, cần cải thiện, có giới thiệu không và vì sao | ⏳ Khung đủ, chờ ý kiến thật (mức hài lòng để trống) |
+| Troubleshooting & định hướng phát triển | ✅ 5.11, 5.9 |
+| **Nộp bài:** mỗi cá nhân nộp Workshop link + báo cáo trên FCAJ Portal; **trưởng nhóm** nộp thêm file summary `.md` và file kiến trúc `.xml` trên FCAJ Submission | ⏳ File `.xml` đã có (`static/images/5-Workshop/5.1-Workshop-overview/architecture.xml`); summary `.md` cần soạn theo mẫu của trang FCAJ Submission |

@@ -26,6 +26,29 @@ Kế hoạch có 20 ca. Ca nào cần phá hệ thống (tắt lịch, làm hỏ
 Ghi cả ca không đạt vào báo cáo. T11 là ca có giá trị nhất: nếu chỉ thử bằng `set-alarm-state`, nhóm đã không phát hiện ra alarm báo trễ.
 {{% /notice %}}
 
+#### Tự kiểm tra bằng lệnh
+
+Ngoài giao diện web, có thể kiểm tra hệ thống bằng `curl` (chạy được trong Git Bash):
+
+```bash
+# 1. Header bảo mật và cache của trang
+curl -sI https://d24mmvmp0on6hb.cloudfront.net/ | grep -iE "content-security-policy|strict-transport|x-frame-options|cache-control"
+
+# 2. Dữ liệu mới nhất: thời điểm tạo và số điểm
+curl -s https://d24mmvmp0on6hb.cloudfront.net/data/dashboard.json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const j=JSON.parse(s);console.log(j.generatedAt,j.cities.length)})"
+
+# 3. Đường dẫn không có trong web bucket
+curl -s -o /dev/null -w "%{http_code}\n" https://d24mmvmp0on6hb.cloudfront.net/raw/
+```
+
+| Lệnh | Kết quả mong đợi | Kết quả ngày 24/12/2026 |
+|---|---|---|
+| 1 | Có CSP `default-src 'self'`, HSTS, `X-Frame-Options: DENY`, HTML cache 60 giây | Đủ cả bốn header, `Cache-Control: public, max-age=60` |
+| 2 | `generatedAt` cách hiện tại dưới 1 giờ, 34 điểm | `2026-12-24T04:05:44Z 34` |
+| 3 | `403`: bucket không cho liệt kê hay đọc tệp ngoài website | `403` |
+
+Dữ liệu thô kiểm tra trên S3 (trang 5.4) và bằng truy vấn Athena (trang 5.6). Log và metric của từng lượt chạy xem ở CloudWatch (trang 5.7).
+
 #### Chi phí: dự toán so với thực tế
 
 ![AWS Pricing Calculator](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
@@ -54,6 +77,21 @@ Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm
 
 {{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
 
+#### Tối ưu chi phí
+
+| Cách làm | Tác dụng |
+|---|---|
+| Serverless, trả theo lượt dùng | Lambda chỉ chạy vài giây mỗi giờ; không có EC2 hay database chạy không tải |
+| Lambda Arm64 (Graviton) | Đơn giá theo GB-giây thấp hơn x86 |
+| Athena giới hạn 10 MB mỗi truy vấn, dữ liệu phân vùng theo `city`/`dt` | Truy vấn chỉ đọc đúng phân vùng cần, không thể lỡ tay quét lớn |
+| S3 Lifecycle: kết quả Athena tự xoá sau 7 ngày | Không tích tụ tệp kết quả |
+| CloudWatch Logs giữ 14 ngày | Không trả tiền lưu log cũ |
+| CloudFront `PriceClass_200`, cache `dashboard.json` 300 giây | Có edge châu Á mà không dùng nhóm giá đắt nhất; ít request về S3 |
+| Tận dụng Free Tier | Lambda, S3, CloudFront và phần lớn CloudWatch nằm trong hạn mức miễn phí ở quy mô này |
+| AWS Budget 10 USD, cảnh báo 5 và 10 USD | Biết sớm nếu chi phí tăng |
+
+Nếu cần cắt thêm khi hết Free Tier: bỏ CloudWatch dashboard (3 USD/tháng, gần một nửa dự toán), giữ lại các alarm.
+
 #### Bảo mật
 
 | Nguyên tắc | Áp dụng |
@@ -62,6 +100,7 @@ Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm
 | Không có khoá trong mã | Lambda dùng IAM role. CLI dùng thông tin xác thực ngắn hạn |
 | S3 private | Block Public Access, SSE-S3, `BucketOwnerEnforced`, policy từ chối request không dùng TLS |
 | Web | CloudFront OAC, chỉ HTTPS, CSP `default-src 'self'`, HSTS, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` |
+| Mạng | Không dùng VPC: không có máy chủ hay database cần mạng riêng. Lambda chỉ gọi ra Open-Meteo qua HTTPS; không tài nguyên nào nhận kết nối trực tiếp từ Internet ngoài CloudFront |
 | Chặn chi phí bất ngờ | Budget, Athena 10 MB/truy vấn, log 14 ngày, kết quả Athena 7 ngày |
 
 #### Đối chiếu Well-Architected

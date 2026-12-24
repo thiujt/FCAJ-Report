@@ -28,6 +28,10 @@ Our team split work by strengths and had clear rules for sharing one stack.
 **6. Intern policies**
 AWS credits meant interns did not have to worry about cost while practising.
 
+### Satisfaction
+
+**[FILL IN]/10.** [FILL IN a short reason]
+
 ### Other questions
 
 - **Most satisfying:** taking a system from idea to a live deployment on AWS myself.

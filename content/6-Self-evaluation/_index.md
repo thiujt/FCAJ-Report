@@ -10,20 +10,16 @@ pre: " <b> 6. </b> "
 
 Over 12 weeks in AWS Vietnam's **First Cloud AI Journey** (14 Oct – 31 Dec 2026), I moved from the foundations (IAM, VPC, EC2, S3) to serverless, monitoring and infrastructure as code. From week 8 I applied them in the team project **Vietnam Air Quality Pipeline**, where I was the project owner, owned the dashboard UI and fixed the Heartbeat alarm.
 
-| No. | Criterion | Description | Good | Fair | Average |
+| No. | Criterion | Good | Fair | Average | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **Professional knowledge and skills** | Used Lambda, S3, CloudFront, Athena, CloudWatch and SAM in a live system | ✅ | ☐ | ☐ |
-| 2 | **Ability to learn** | Studied how CloudWatch evaluates alarms with missing data to fix T11 | ✅ | ☐ | ☐ |
-| 3 | **Initiative** | Set the deploy-turn rule, integrated branches, spotted the web build missing in production | ✅ | ☐ | ☐ |
-| 4 | **Responsibility** | Every phase had an acceptance gate, though the report work piled up at the end | ☐ | ✅ | ☐ |
-| 5 | **Discipline** | Followed the shared-stack rules; never touched production out of turn | ☐ | ✅ | ☐ |
-| 6 | **Growth mindset** | Redid the UI over several rounds of feedback until it worked | ✅ | ☐ | ☐ |
-| 7 | **Communication** | Kept the project status clear, but should raise plan changes earlier | ☐ | ✅ | ☐ |
-| 8 | **Teamwork** | Reviewed and merged teammates' PRs; split work by strengths | ✅ | ☐ | ☐ |
-| 9 | **Professional conduct** | Respected teammates' work and team decisions | ✅ | ☐ | ☐ |
-| 10 | **Problem solving** | Found why the alarm was 4 hours late and verified the fix | ✅ | ☐ | ☐ |
-| 11 | **Contribution** | UI, monitoring, coordination and Workshop documentation | ✅ | ☐ | ☐ |
-| 12 | **Overall** | | ✅ | ☐ | ☐ |
+| 1 | **Professional knowledge** | ✅ | ☐ | ☐ | Used Lambda, S3, CloudFront, Athena, CloudWatch and SAM in a system running 24/7. Networking (VPC) is weaker since the project did not need it |
+| 2 | **Self-learning and research** | ✅ | ☐ | ☐ | Read up on how CloudWatch evaluates alarms with missing data to find the cause of the T11 failure |
+| 3 | **Initiative at work** | ✅ | ☐ | ☐ | Set the deploy-turn rule, merged branches into the integration branch, spotted the web build missing in production |
+| 4 | **Discipline and compliance** | ☐ | ✅ | ☐ | Followed the shared-stack rules and never touched production out of turn; the report work piled up at the end |
+| 5 | **Communication** | ☐ | ✅ | ☐ | Kept the project status clear, but should tell the team earlier when plans change |
+| 6 | **Teamwork** | ✅ | ☐ | ☐ | Reviewed and merged teammates' PRs; split work by each person's strengths |
+| 7 | **Problem solving** | ✅ | ☐ | ☐ | Found why the Heartbeat alarm was 4 hours late, proposed the fix and verified it on AWS |
+| 8 | **Contribution to the Workshop** | ✅ | ☐ | ☐ | Designed the dashboard UI, fixed the monitoring alarm, coordinated the team, wrote the bilingual Workshop |
 
 ### To improve
 

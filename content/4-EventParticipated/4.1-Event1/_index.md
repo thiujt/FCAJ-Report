@@ -8,6 +8,14 @@ pre: " <b> 4.1. </b> "
 
 # Report on "[FILL IN event name]"
 
+| Item | Details |
+| --- | --- |
+| Event name | [FILL IN] |
+| Date and time | [FILL IN] |
+| Location | [FILL IN] |
+| Organiser | [FILL IN] |
+| Role | Attendee |
+
 ### Purpose of the event
 
 - [FILL IN]
@@ -16,11 +24,11 @@ pre: " <b> 4.1. </b> "
 
 - [FILL IN]
 
-### Highlights
+### Key takeaways
 
 - [FILL IN]
 
-### What I learned and applied to the project
+### Lessons learned and applied to the project
 
 - [FILL IN]
 

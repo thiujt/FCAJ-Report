@@ -31,6 +31,19 @@ aws sts get-caller-identity --profile fcaj-workshop --region ap-southeast-2
 Never put access keys, `.env` or `samconfig.toml` into git or screenshots. Mask the Account ID before adding a screenshot to a report.
 {{% /notice %}}
 
+#### Required IAM permissions
+
+Whoever runs `sam deploy` needs permission to create the template's resources through CloudFormation:
+
+| Permission group | Used for |
+|---|---|
+| CloudFormation (create, describe, execute change sets) and the SAM transform | `sam deploy`, deleting the stack |
+| S3 | The SAM artifact bucket and the data and web buckets |
+| IAM: create roles, `iam:PassRole` for Lambda and Scheduler | The template creates 2 roles; deploying requires acknowledging `CAPABILITY_IAM` |
+| Lambda, EventBridge Scheduler, Glue, Athena, CloudFront, CloudWatch, CloudWatch Logs, SNS | Creating the remaining resources |
+
+These are the **deployer's** permissions. The system itself runs under two least-privilege roles created by the template (see Security on page 5.8). Reference: [Permissions for AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-permissions-cloudformation.html).
+
 #### Create a Budget before anything else
 
 Budget `fcaj-workshop-monthly` caps spending at **USD 10/month** and emails at USD 5 and USD 10 actual cost.

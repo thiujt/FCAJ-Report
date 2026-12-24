@@ -28,6 +28,10 @@ Nhóm chia việc theo thế mạnh và có quy tắc rõ ràng khi dùng chung 
 **6. Chính sách cho thực tập sinh**
 Credits AWS giúp thực tập sinh không phải lo chi phí khi thực hành.
 
+### Mức độ hài lòng
+
+**[ĐIỀN]/10.** [ĐIỀN lý do ngắn gọn]
+
 ### Một số câu hỏi khác
 
 - **Hài lòng nhất:** được tự tay đưa một hệ thống từ ý tưởng đến chạy thật trên AWS.
