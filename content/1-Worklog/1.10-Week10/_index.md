@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Week 10 goals (24/12/2026 – 31/12/2026)
+### Week 10 goals (16/12/2026 – 22/12/2026)
 
-* Sync acceptance evidence and write my personal report.
-* Remove AWS resources after the demo.
+* Fix what the live run revealed and re-verify on AWS.
+* Complete the 7-day continuous run and finalise the diagram.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Thu | - Merged the dashboard performance branch already in production into the integration branch (51/51 tests) <br> - Synced the Phase 7 acceptance documents and AWS evidence <br> - Wrote my personal report with the FCAJ template | 24/12/2026 | 24/12/2026 | FCAJ Workshop template |
-| Fri–Wed | - *(Planned)* Team demo, clean up the production stack with `cleanup.mjs`, capture evidence <br> - *(Planned)* Check Billing 24–48 hours after cleanup, add screenshots to Workshop 5.9 | 25/12/2026 | 30/12/2026 |  |
-| Thu | - *(Planned)* Final review and submit the report link on the FCAJ Portal; end of the journey | 31/12/2026 | 31/12/2026 |  |
+| Wed | - Found the cause: with missing data, CloudWatch falls back to older "good" datapoints <br> - Rewrote the rule with `FILL(age, 181)` over 9 × 15-minute periods <br> - Fixed Back/Forward and scrolling; cut the HTML/CSS/JS cache to 60 seconds <br> - Created the `integration/phase-7` branch | 16/12/2026 | 16/12/2026 | [CloudWatch metric math](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/using-metric-math.html) |
+| Thu–Fri | - Reviewed the T11 retest on the QA stack and the production rollout (23:13 on 17 Dec) | 17/12/2026 | 18/12/2026 |  |
+| Mon | - Checked the 7-day milestone: site still updating all 34 locations <br> - Found the UI fix was not in production yet; merged the team's commits <br> - Redrew the architecture diagram | 21/12/2026 | 21/12/2026 | <https://aws.amazon.com/architecture/icons/> |
 
 ### Achievements
 
-* The integration branch holds the Phase 7 acceptance documents and AWS evidence (218/218 slots, first-week cost USD 0.065).
-* Personal report completed: proposal, workshop, worklog, self-evaluation.
-* FCAJ journey completed on 31 Dec 2026.
+* T11 passes after the fix (2 h 15 min 17 s); the new rule runs in production.
+* The 7-day run completed without errors.
+* Redrew the 34-location architecture diagram with draw.io and AWS Architecture Icons.

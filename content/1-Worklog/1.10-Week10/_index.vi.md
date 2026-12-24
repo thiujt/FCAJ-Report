@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Mục tiêu tuần 10 (24/12/2026 – 31/12/2026)
+### Mục tiêu tuần 10 (16/12/2026 – 22/12/2026)
 
-* Đồng bộ bằng chứng nghiệm thu và viết báo cáo cá nhân.
-* Dọn tài nguyên AWS sau demo.
+* Sửa các lỗi lộ ra khi chạy thật và kiểm chứng lại trên AWS.
+* Hoàn thành đợt chạy liên tục 7 ngày và chốt sơ đồ kiến trúc.
 
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5 | - Gộp nhánh tối ưu dashboard đang chạy trên production vào nhánh tích hợp (51/51 test) <br> - Đồng bộ tài liệu nghiệm thu Phase 7 và bằng chứng AWS <br> - Viết báo cáo cá nhân theo template FCAJ | 24/12/2026 | 24/12/2026 | FCAJ Workshop template |
-| Thứ 6–Thứ 4 | - *(Kế hoạch)* Demo với nhóm, cleanup stack production bằng `cleanup.mjs`, chụp ảnh bằng chứng <br> - *(Kế hoạch)* Kiểm tra Billing 24–48 giờ sau cleanup, thêm ảnh vào Workshop 5.9 | 25/12/2026 | 30/12/2026 |  |
-| Thứ 5 | - *(Kế hoạch)* Rà soát lần cuối và nộp link báo cáo trên FCAJ Portal, kết thúc hành trình | 31/12/2026 | 31/12/2026 |  |
+| Thứ 4 | - Tìm ra nguyên nhân: khi thiếu dữ liệu, CloudWatch lùi về các điểm dữ liệu cũ còn "tốt" <br> - Viết lại rule bằng `FILL(age, 181)` với 9 kỳ 15 phút <br> - Sửa Back/Forward, lỗi cuộn trang, rút cache HTML/CSS/JS xuống 60 giây <br> - Tạo nhánh `integration/phase-7` | 16/12/2026 | 16/12/2026 | [CloudWatch metric math](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/using-metric-math.html) |
+| Thứ 5–Thứ 6 | - Review kết quả thử lại T11 trên stack QA và lần áp dụng rule mới lên production (23:13 ngày 17/12) | 17/12/2026 | 18/12/2026 |  |
+| Thứ 2 | - Kiểm tra mốc chạy liên tục 7 ngày: site vẫn cập nhật đủ 34 điểm <br> - Phát hiện bản sửa giao diện chưa lên production, gom commit của nhóm <br> - Vẽ lại sơ đồ kiến trúc | 21/12/2026 | 21/12/2026 | <https://aws.amazon.com/architecture/icons/> |
 
 ### Kết quả đạt được
 
-* Nhánh tích hợp có đủ tài liệu nghiệm thu Phase 7 và bằng chứng AWS (218/218 khung giờ, chi phí tuần đầu 0,065 USD).
-* Báo cáo cá nhân hoàn thành: đề xuất, workshop, worklog, tự đánh giá.
-* Hoàn tất hành trình FCAJ ngày 31/12/2026.
+* T11 đạt sau khi sửa (2 giờ 15 phút 17 giây). Rule mới chạy trên production.
+* Đợt chạy 7 ngày không lỗi.
+* Sơ đồ kiến trúc 34 điểm vẽ lại bằng draw.io và AWS Architecture Icons.

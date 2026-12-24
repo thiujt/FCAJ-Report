@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Position:** First Cloud AI Journey (FCAJ)
 
-&emsp; **Internship period:** 22 Oct 2026 to 31 Dec 2026
+&emsp; **Internship period:** 14 Oct 2026 to 31 Dec 2026
 
 ![Profile photo](/images/avatar.png)
 

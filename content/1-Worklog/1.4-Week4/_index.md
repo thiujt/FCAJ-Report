@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Week 4 goals (12/11/2026 – 18/11/2026)
+### Week 4 goals (04/11/2026 – 10/11/2026)
 
-* Write and run Lambda functions.
-* Trigger Lambda from events and on a schedule.
+* Understand S3 and its storage classes.
+* Serve a static website from a private S3 bucket through CloudFront.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Thu–Fri | - Lambda: runtimes, handlers, timeout, memory, execution role <br> - **Practice:** a Node.js 22 Lambda writing to S3 | 12/11/2026 | 13/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Mon | - **Practice:** an API Gateway HTTP API in front of Lambda | 16/11/2026 | 16/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue–Wed | - EventBridge rules and EventBridge Scheduler (cron, time zones) <br> - **Practice:** an hourly Lambda, logs in CloudWatch | 17/11/2026 | 18/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Buckets, objects, storage classes (Standard, IA, Glacier), versioning | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu | - Block Public Access, bucket policies, SSE-S3/SSE-KMS | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri–Mon | - **Practice:** static website on S3 <br> - **Practice:** CloudFront + OAC, invalidations, Cache-Control | 06/11/2026 | 09/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Lifecycle rules, S3 Event Notifications | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Achievements
 
-* A Node.js Lambda reading/writing S3 through an IAM role, no access keys.
-* A Lambda running hourly with EventBridge Scheduler in the Vietnam time zone.
-* Understood per-invocation pricing; Arm64 is cheaper.
+* A static site through CloudFront with Origin Access Control, bucket not public: the basis for the project dashboard.
+* Can use lifecycle rules and choose storage classes by cost.

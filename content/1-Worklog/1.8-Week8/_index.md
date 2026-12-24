@@ -6,20 +6,21 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Week 8 goals (10/12/2026 – 16/12/2026)
+### Week 8 goals (02/12/2026 – 08/12/2026)
 
-* Get the stack onto AWS and watch the first runs.
-* Fix what the live run reveals.
+* Settle the topic, approve the design and prepare deployment.
+* Bring the team's work onto the main branch and finish the UI.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | - Followed the first deployment: stack `CREATE_COMPLETE`, first two scheduled runs wrote all 34 locations, 3,060 backfill partitions | 14/12/2026 | 14/12/2026 |  |
-| Tue–Wed | - Analysed the failed T11 case: the Heartbeat alarm fired after about 4 hours instead of 2 <br> - Found the cause (CloudWatch falls back to older datapoints) and rewrote the rule with `FILL(age, 181)` over 9 × 15-minute periods <br> - Fixed Back/Forward, scrolling, 60-second cache <br> - Created the `integration/phase-7` branch | 15/12/2026 | 16/12/2026 | [CloudWatch alarm evaluation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html) |
+| Wed–Thu | - Chose **Air Quality Pipeline**: few services, yet covers ingest, analytics, web and monitoring (Website Health Monitor was too big) <br> - Finalised Master Plan v2.2: Node.js 22, S3 + CloudFront, no EC2, no API Gateway | 02/12/2026 | 03/12/2026 | <https://open-meteo.com/en/docs/air-quality-api> |
+| Fri | - Created the team repo `thiujt/AWS-Project`, took over the starter code (PR #1) <br> - First dashboard redesign; first bilingual Workshop draft <br> - Reviewed PR #2, approved Phase 1 and deployment <br> - Set the **deploy-turn** rule | 04/12/2026 | 04/12/2026 | `PROJECT-STATUS.md` |
+| Tue | - Reviewed and merged PR #3 (robust ingest), #4 (UI), #5 (**34 provinces and cities**) <br> - Added the **Hoàng Sa and Trường Sa archipelagos** to the map <br> - Tried several design directions, settled on **Sky**, addressed 10 review findings <br> - Handed the deploy turn to a teammate | 08/12/2026 | 08/12/2026 | GitHub PR #3–#5 |
 
 ### Achievements
 
-* Stack `aqi-pipeline` live in Sydney, public dashboard on CloudFront.
-* Found why the Heartbeat alarm was 4 hours late and rewrote the rule.
-* Fixed Back/Forward and scrolling; cut the HTML/CSS/JS cache to 60 seconds.
+* Master Plan v2.2 with a USD 6.21/month estimate; Phase 1 approved; `sam validate` and `sam build` pass.
+* The main branch has all 34 provinces and the Sky UI; 49/49 tests pass.
+* A deploy-turn process for sharing one AWS stack.

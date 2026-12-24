@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Mục tiêu tuần 1 (22/10/2026 – 28/10/2026)
+### Mục tiêu tuần 1 (14/10/2026 – 20/10/2026)
 
 * Làm quen với nhóm và cách làm việc của FCAJ.
 * Hiểu hạ tầng toàn cầu của AWS và thiết lập tài khoản an toàn ngay từ đầu.
@@ -15,10 +15,10 @@ pre: " <b> 1.1. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5 | - Ngày đầu: làm quen thành viên FCAJ, đọc nội quy chương trình <br> - Tìm hiểu Region, Availability Zone, Edge Location | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 6 | - Tạo tài khoản AWS, bật MFA cho root <br> - IAM: user, group, role, policy và nguyên tắc quyền tối thiểu | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 2–Thứ 3 | - Cài AWS CLI v2, cấu hình profile <br> - **Thực hành:** `aws sts get-caller-identity`, `aws s3 ls`, `aws iam list-users` | 26/10/2026 | 27/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 4 | - Billing, Free Tier, Cost Explorer <br> - **Thực hành:** tạo AWS Budget có cảnh báo email | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 4 | - Ngày đầu: làm quen thành viên FCAJ, đọc nội quy chương trình <br> - Tìm hiểu Region, Availability Zone, Edge Location | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 5–Thứ 6 | - Tạo tài khoản AWS, bật MFA cho root <br> - IAM: user, group, role, policy và nguyên tắc quyền tối thiểu | 15/10/2026 | 16/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 2 | - Cài AWS CLI v2, cấu hình profile <br> - **Thực hành:** `aws sts get-caller-identity`, `aws s3 ls`, `aws iam list-users` | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 3 | - Billing, Free Tier, Cost Explorer <br> - **Thực hành:** tạo AWS Budget có cảnh báo email | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được
 

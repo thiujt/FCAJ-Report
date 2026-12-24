@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Mục tiêu tuần 4 (12/11/2026 – 18/11/2026)
+### Mục tiêu tuần 4 (04/11/2026 – 10/11/2026)
 
-* Viết và chạy hàm Lambda.
-* Kích hoạt Lambda theo sự kiện và theo lịch.
+* Hiểu S3 và các lớp lưu trữ.
+* Đưa một website tĩnh lên S3 private qua CloudFront.
 
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5–Thứ 6 | - Lambda: runtime, handler, timeout, memory, execution role <br> - **Thực hành:** Lambda Node.js 22 ghi tệp vào S3 | 12/11/2026 | 13/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 2 | - **Thực hành:** API Gateway HTTP API gọi Lambda | 16/11/2026 | 16/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 3–Thứ 4 | - EventBridge rule và EventBridge Scheduler (cron, múi giờ) <br> - **Thực hành:** chạy Lambda mỗi giờ, xem log trong CloudWatch | 17/11/2026 | 18/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 4 | - Bucket, object, storage class (Standard, IA, Glacier), versioning | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 5 | - Block Public Access, bucket policy, mã hoá SSE-S3/SSE-KMS | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 6–Thứ 2 | - **Thực hành:** website tĩnh trên S3 <br> - **Thực hành:** CloudFront + OAC, invalidation, Cache-Control | 06/11/2026 | 09/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 3 | - Lifecycle rule, S3 Event Notification | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được
 
-* Lambda Node.js đọc/ghi S3 bằng IAM role, không dùng access key.
-* Lambda chạy mỗi giờ bằng EventBridge Scheduler theo múi giờ Việt Nam.
-* Hiểu cách tính tiền theo lần chạy, chọn Arm64 để rẻ hơn.
+* Website tĩnh chạy qua CloudFront với Origin Access Control, bucket không public. Đây là nền cho dashboard của dự án.
+* Biết dùng lifecycle rule và chọn lớp lưu trữ theo chi phí.

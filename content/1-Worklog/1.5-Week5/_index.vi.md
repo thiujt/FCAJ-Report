@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Mục tiêu tuần 5 (19/11/2026 – 25/11/2026)
+### Mục tiêu tuần 5 (11/11/2026 – 17/11/2026)
 
-* Theo dõi ứng dụng đang chạy và nhận cảnh báo khi có sự cố.
-* Mô tả hạ tầng bằng mã thay vì bấm tay trên Console.
+* Biết chọn loại cơ sở dữ liệu theo bài toán.
+* Viết và chạy hàm Lambda.
 
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5–Thứ 6 | - CloudWatch Logs, Logs Insights, metric, Embedded Metric Format <br> - **Thực hành:** alarm gửi email qua SNS, thử bằng `set-alarm-state` <br> - CloudTrail | 19/11/2026 | 20/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 2–Thứ 3 | - CloudFormation: stack, parameter, output, change set <br> - **Thực hành:** template tạo S3 bucket và IAM role | 23/11/2026 | 24/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thứ 4 | - AWS SAM: `sam build`, `sam deploy`, `sam delete` <br> - Git và GitHub cho nhóm: branch, Pull Request, review | 25/11/2026 | 25/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 4–Thứ 5 | - RDS: Multi-AZ, read replica, backup <br> - **Thực hành:** RDS MySQL trong subnet private, kết nối từ EC2 | 11/11/2026 | 12/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 6 | - **Thực hành:** DynamoDB (partition key, sort key, on-demand) | 13/11/2026 | 13/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ 2–Thứ 3 | - Lambda: runtime, handler, timeout, memory, execution role <br> - **Thực hành:** Lambda Node.js 22 ghi tệp vào S3 | 16/11/2026 | 17/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Kết quả đạt được
 
-* Tạo metric, alarm và dashboard CloudWatch, nhận email qua SNS.
-* Viết template CloudFormation và đọc change set trước khi deploy.
-* Dùng SAM build/deploy/delete cho ứng dụng Lambda + S3.
+* Tạo RDS MySQL trong subnet private và một bảng DynamoDB on-demand.
+* Lambda Node.js đọc/ghi S3 bằng IAM role, không dùng access key.
+* Nhận ra với dữ liệu chỉ ghi thêm, dùng để phân tích, thì S3 + Athena rẻ hơn RDS.

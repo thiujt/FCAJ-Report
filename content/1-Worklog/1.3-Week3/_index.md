@@ -6,22 +6,22 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Week 3 goals (05/11/2026 – 11/11/2026)
+### Week 3 goals (28/10/2026 – 03/11/2026)
 
-* Serve a static website from a private S3 bucket through CloudFront.
-* Choose a database type for a given problem.
+* Learn the building blocks of EC2.
+* Run a web server on EC2 and know when EC2 is the wrong choice.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Thu | - S3: buckets, storage classes, versioning, lifecycle, Block Public Access, SSE-S3 | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri–Mon | - **Practice:** static website on S3 behind CloudFront + OAC <br> - Cache-Control and CloudFront invalidations | 06/11/2026 | 09/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue | - **Practice:** RDS MySQL in a private subnet, connected from EC2 | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed | - **Practice:** DynamoDB (partition key, sort key, on-demand) <br> - Compared costs, cleaned up the lab | 11/11/2026 | 11/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Instance types, AMIs, EBS, key pairs | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu–Fri | - **Practice:** launched EC2, SSH, attached an EBS volume, Elastic IP <br> - Connected with Systems Manager Session Manager instead of opening port 22 | 29/10/2026 | 30/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon | - User data web server; created an AMI from the instance | 02/11/2026 | 02/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Auto Scaling Groups and Application Load Balancers <br> - Cleaned up the lab | 03/11/2026 | 03/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Achievements
 
-* A static site through CloudFront with Origin Access Control, bucket not public: the basis for the project dashboard.
-* Created RDS MySQL in a private subnet and an on-demand DynamoDB table.
-* Realised that for append-only data read for analytics, S3 + Athena is cheaper than RDS.
+* Launched EC2 and connected with SSH and Session Manager.
+* Used user data to install a web server automatically.
+* Understood the 24/7 cost of EC2, later the reason the project avoids it.

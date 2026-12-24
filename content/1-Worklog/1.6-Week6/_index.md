@@ -6,21 +6,21 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Week 6 goals (26/11/2026 – 02/12/2026)
+### Week 6 goals (18/11/2026 – 24/11/2026)
 
-* Learn Athena and Glue to analyse data in S3.
-* Estimate cost and choose the team project topic.
+* Trigger Lambda from events and on a schedule.
+* Observe an application and get alerted when it breaks.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Thu–Fri | - Glue Data Catalog, Athena, partitions, workgroups <br> - **Practice:** an Athena table on JSON data in S3 | 26/11/2026 | 27/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Mon | - AWS Well-Architected Framework (6 pillars), AWS Pricing Calculator | 30/11/2026 | 30/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue–Wed | - Compared ideas (Website Health Monitor, Air Quality Pipeline…) and chose **Air Quality Pipeline**: few services, yet covers ingest, analytics, web and monitoring <br> - Finalised Master Plan v2.2: Node.js 22, S3 + CloudFront, no EC2, no API Gateway | 01/12/2026 | 02/12/2026 | Master Plan v2.2 |
+| Wed | - **Practice:** an API Gateway HTTP API in front of Lambda | 18/11/2026 | 18/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu–Fri | - EventBridge rules and EventBridge Scheduler (cron, time zones) <br> - **Practice:** an hourly Lambda | 19/11/2026 | 20/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon–Tue | - CloudWatch Logs, Logs Insights, metrics, Embedded Metric Format <br> - **Practice:** an alarm emailing through SNS, tested with `set-alarm-state` <br> - CloudTrail | 23/11/2026 | 24/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Achievements
 
-* Ran Athena queries on S3 data; understood pay-per-scan pricing.
-* Estimated an architecture with AWS Pricing Calculator.
-* The team chose **Vietnam Air Quality Pipeline** and finalised Master Plan v2.2.
+* A Lambda running hourly with EventBridge Scheduler in the Vietnam time zone.
+* Created CloudWatch metrics, alarms and a dashboard; email through SNS.
+* Learned Embedded Metric Format, emitting metrics without API calls.

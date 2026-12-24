@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Week 1 goals (22/10/2026 – 28/10/2026)
+### Week 1 goals (14/10/2026 – 20/10/2026)
 
 * Meet the team and learn how FCAJ works.
 * Understand AWS global infrastructure and set up a safe account from day one.
@@ -15,10 +15,10 @@ pre: " <b> 1.1. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Thu | - First day: met the FCAJ members, read the programme rules <br> - Regions, Availability Zones, Edge Locations | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri | - Created an AWS account, enabled MFA on root <br> - IAM: users, groups, roles, policies and least privilege | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Mon–Tue | - Installed AWS CLI v2, configured a profile <br> - **Practice:** `aws sts get-caller-identity`, `aws s3 ls`, `aws iam list-users` | 26/10/2026 | 27/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed | - Billing, Free Tier, Cost Explorer <br> - **Practice:** created an AWS Budget with email alerts | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - First day: met the FCAJ members, read the programme rules <br> - Regions, Availability Zones, Edge Locations | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu–Fri | - Created an AWS account, enabled MFA on root <br> - IAM: users, groups, roles, policies and least privilege | 15/10/2026 | 16/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon | - Installed AWS CLI v2, configured a profile <br> - **Practice:** `aws sts get-caller-identity`, `aws s3 ls`, `aws iam list-users` | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Billing, Free Tier, Cost Explorer <br> - **Practice:** created an AWS Budget with email alerts | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Achievements
 

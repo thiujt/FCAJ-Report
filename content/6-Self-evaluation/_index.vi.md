@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 <!-- BẢN NHÁP: tự chỉnh mức đánh giá và lời nhận xét cho đúng cảm nhận của bạn -->
 
-Trong 10 tuần thực tập tại chương trình **First Cloud AI Journey** của AWS Việt Nam (22/10 – 31/12/2026), tôi đi từ những dịch vụ nền tảng (IAM, VPC, EC2, S3) đến serverless, giám sát và hạ tầng dạng mã. Từ tuần 7, tôi đưa các kiến thức đó vào dự án nhóm **Vietnam Air Quality Pipeline**. Trong dự án, tôi giữ vai trò chủ dự án, phụ trách giao diện dashboard và sửa cơ chế cảnh báo Heartbeat.
+Trong 12 tuần thực tập tại chương trình **First Cloud AI Journey** của AWS Việt Nam (14/10 – 31/12/2026), tôi đi từ những dịch vụ nền tảng (IAM, VPC, EC2, S3) đến serverless, giám sát và hạ tầng dạng mã. Từ tuần 8, tôi đưa các kiến thức đó vào dự án nhóm **Vietnam Air Quality Pipeline**. Trong dự án, tôi giữ vai trò chủ dự án, phụ trách giao diện dashboard và sửa cơ chế cảnh báo Heartbeat.
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 | --- | --- | --- | --- | --- | --- |

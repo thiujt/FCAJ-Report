@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Vị trí thực tập:** First Cloud AI Journey (FCAJ)
 
-&emsp; **Thời gian thực tập:** Từ ngày 22/10/2026 đến ngày 31/12/2026
+&emsp; **Thời gian thực tập:** Từ ngày 14/10/2026 đến ngày 31/12/2026
 
 ![Ảnh đại diện](/images/avatar.png)
 

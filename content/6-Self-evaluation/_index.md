@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 <!-- DRAFT: adjust the ratings and comments to your own view -->
 
-Over 10 weeks in AWS Vietnam's **First Cloud AI Journey** (22 Oct – 31 Dec 2026), I moved from the foundations (IAM, VPC, EC2, S3) to serverless, monitoring and infrastructure as code. From week 7 I applied them in the team project **Vietnam Air Quality Pipeline**, where I was the project owner, owned the dashboard UI and fixed the Heartbeat alarm.
+Over 12 weeks in AWS Vietnam's **First Cloud AI Journey** (14 Oct – 31 Dec 2026), I moved from the foundations (IAM, VPC, EC2, S3) to serverless, monitoring and infrastructure as code. From week 8 I applied them in the team project **Vietnam Air Quality Pipeline**, where I was the project owner, owned the dashboard UI and fixed the Heartbeat alarm.
 
 | No. | Criterion | Description | Good | Fair | Average |
 | --- | --- | --- | --- | --- | --- |

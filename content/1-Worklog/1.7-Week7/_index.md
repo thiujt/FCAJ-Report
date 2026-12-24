@@ -6,20 +6,22 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Week 7 goals (03/12/2026 – 09/12/2026)
+### Week 7 goals (25/11/2026 – 01/12/2026)
 
-* Approve the design and prepare deployment.
-* Bring the team's work onto the main branch and finish the UI.
+* Describe infrastructure as code.
+* Analyse S3 data with Athena.
 
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Fri | - Created the team repo `thiujt/AWS-Project`, took over the starter code (PR #1) <br> - First dashboard redesign; first bilingual Workshop draft <br> - Reviewed PR #2, approved Phase 1 and deployment <br> - Set the **deploy-turn** rule | 04/12/2026 | 04/12/2026 | `PROJECT-STATUS.md` |
-| Mon | - Reviewed and merged PR #3 (robust ingest), #4 (UI), #5 (**34 provinces and cities**) <br> - Added the **Hoàng Sa and Trường Sa archipelagos** to the map <br> - Tried several design directions, settled on **Sky**, addressed 10 review findings <br> - Handed the deploy turn to a teammate | 07/12/2026 | 07/12/2026 | GitHub PR #3–#5 |
+| Wed–Thu | - CloudFormation: stacks, parameters, outputs, change sets <br> - AWS SAM: `sam build`, `sam deploy`, `sam delete` | 25/11/2026 | 26/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri | - Glue Data Catalog, Athena, partitions, workgroups <br> - **Practice:** an Athena table on JSON data in S3 | 27/11/2026 | 27/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon | - AWS Well-Architected Framework (6 pillars), AWS Pricing Calculator | 30/11/2026 | 30/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | - Git and GitHub for a team: branches, pull requests, reviews <br> - Team meeting: proposed project ideas (Website Health Monitor, Air Quality Pipeline…) | 01/12/2026 | 01/12/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Achievements
 
-* Phase 1 approved; `sam validate` and `sam build` pass.
-* The main branch has all 34 provinces and the Sky UI; 49/49 tests pass.
-* A deploy-turn process for sharing one AWS stack.
+* Used CloudFormation/SAM to build, deploy and delete a Lambda + S3 application.
+* Ran Athena queries on S3 data; understood pay-per-scan pricing.
+* Estimated an architecture with AWS Pricing Calculator.

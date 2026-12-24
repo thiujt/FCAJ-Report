@@ -6,20 +6,20 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### Mục tiêu tuần 9 (17/12/2026 – 23/12/2026)
+### Mục tiêu tuần 9 (09/12/2026 – 15/12/2026)
 
-* Kiểm chứng bản sửa trên AWS và hoàn thành đợt chạy liên tục 7 ngày.
-* Chốt sơ đồ kiến trúc.
+* Đưa stack lên AWS và theo dõi những lượt chạy đầu.
+* Kiểm thử các ca lỗi trên stack QA.
 
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5–Thứ 6 | - Review kết quả thử lại T11 trên stack QA và lần áp dụng rule mới lên production (23:13 ngày 17/12) | 17/12/2026 | 18/12/2026 |  |
-| Thứ 2 | - Kiểm tra mốc chạy liên tục 7 ngày (21/12): site vẫn cập nhật đủ 34 điểm <br> - Phát hiện bản sửa giao diện chưa lên production, gom commit của nhóm <br> - Vẽ lại sơ đồ kiến trúc | 21/12/2026 | 21/12/2026 | <https://aws.amazon.com/architecture/icons/> |
+| Thứ 2 | - Theo dõi lần deploy đầu: stack `CREATE_COMPLETE`, hai lượt Scheduler 21:05 và 22:05 ghi đủ 34 điểm, backfill 3.060 phân vùng | 14/12/2026 | 14/12/2026 |  |
+| Thứ 3 | - Theo dõi kết quả kiểm thử trên stack QA (T03, T13, T18, T20 đạt) <br> - Ca T11 không đạt: tắt lịch lúc 10:49, alarm Heartbeat đến 14:50 mới bật. Bắt đầu tìm nguyên nhân | 15/12/2026 | 15/12/2026 | [CloudWatch alarm evaluation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html) |
 
 ### Kết quả đạt được
 
-* T11 đạt sau khi sửa (2 giờ 15 phút 17 giây). Rule mới chạy trên production.
-* Đợt chạy 7 ngày không lỗi.
-* Sơ đồ kiến trúc 34 điểm vẽ lại bằng draw.io và AWS Architecture Icons.
+* Stack `aqi-pipeline` chạy thật tại Sydney, dashboard công khai qua CloudFront.
+* Backfill đủ 3.060 phân vùng.
+* Ca T11 lộ lỗi: alarm Heartbeat bật trễ khoảng 4 giờ.
