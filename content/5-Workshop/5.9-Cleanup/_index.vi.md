@@ -29,6 +29,19 @@ Stack production được giữ đến hết hành trình FCAJ (31/12/2026) đ�
 
 Kiểm tra thủ công sau khi xoá: CloudFormation không còn `aqi-pipeline`; S3 không còn hai bucket; CloudFront không còn distribution; CloudWatch không còn alarm `aqi-pipeline-*` và dashboard `aqi-pipeline-ops`. Nếu không dùng SAM nữa thì xoá cả stack `aws-sam-cli-managed-default`. Sau 24–48 giờ, mở **Billing → Bills** để chắc không còn phát sinh chi phí.
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **CloudFormation → Stacks**, bộ lọc **Deleted**: stack QA ở trạng thái `DELETE_COMPLETE`.
+
+{{< console file="5.9-cfn-deleted.png" alt="CloudFormation → Stacks, bộ lọc Deleted" >}}
+
+2. Sau khi nộp báo cáo (31/12), cùng màn hình đó: stack production `aqi-pipeline` ở trạng thái `DELETE_COMPLETE`.
+
+{{< console file="5.9-cfn-deleted-prod.png" alt="Stack production aqi-pipeline đã xoá" >}}
+
+
 #### Kết quả đạt được
 
 + Chạy liên tục **218/218 khung giờ** (14/12–23/12/2026) cho 34 điểm, không lượt nào thiếu điểm.

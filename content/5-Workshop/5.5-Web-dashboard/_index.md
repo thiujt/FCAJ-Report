@@ -66,6 +66,22 @@ After uploading it invalidates `/`, `/index.html`, `/about.html` and `/assets/*`
 **Lesson.** The first version cached every file for 24 hours. When the team fixed the browser Back/Forward behaviour, visitors kept the old `app.js` until an invalidation. I cut the HTML/CSS/JS cache to 60 seconds. A teammate later made readings appear first and charts load only when scrolled into view; that version went to production on 23 Dec.
 {{% /notice %}}
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **CloudFront → Distributions** → the stack distribution → **Origins**: the web bucket with Origin Access Control.
+
+{{< console file="5.5-cloudfront-origin.png" alt="CloudFront → Distributions → the stack distribution → Origins" >}}
+
+2. **S3** → web bucket → **Permissions**: Block all public access = On; the bucket policy only lets CloudFront read.
+
+{{< console file="5.5-s3-block-public.png" alt="S3 → web bucket → Permissions" >}}
+
+3. **CloudFront → Policies → Response headers**: the policy with `Content-Security-Policy`.
+
+{{< console file="5.5-csp-policy.png" alt="CloudFront → Policies → Response headers" >}}
+
 #### Web security checks
 
 ```bash

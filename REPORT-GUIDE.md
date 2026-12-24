@@ -26,70 +26,54 @@ Bài mẫu tạo từng dịch vụ **bằng tay trên AWS Console**. Bước n�
 * **5.6 Demo**, có kịch bản quay video 7–9 phút.
 * **5.7 Troubleshooting**, ghi các sự cố đã gặp, cách xử lý và bài học.
 
-Dự án của mình triển khai bằng **AWS SAM** (một lệnh `sam deploy` tạo cả 26 tài nguyên), nên không cần bấm tạo từng dịch vụ trên Console. Nếu viết lại thành các bước bấm Console thì sẽ không đúng với cách nhóm đã làm. Cách vừa trung thực vừa đủ ảnh Console: **giữ SAM, nhưng mỗi trang thêm mục "Kiểm tra trên AWS Console"** kèm ảnh chụp thật, liệt kê trong [SCREENSHOTS.md](SCREENSHOTS.md) (23 ảnh). Lúc đó Workshop có khoảng 50 ảnh, trong đó khoảng 23 ảnh là Console thật.
+Dự án của mình triển khai bằng **AWS SAM** (một lệnh `sam deploy` tạo cả 26 tài nguyên), nên không cần bấm tạo từng dịch vụ trên Console. Nếu viết lại thành các bước bấm Console thì sẽ không đúng với cách nhóm đã làm. Cách vừa trung thực vừa đủ ảnh Console: **giữ SAM, mỗi trang có mục "Kiểm tra trên AWS Console"** (đã thêm sẵn) với ảnh chụp thật do bạn cùng nhóm chụp, liệt kê trong [SCREENSHOTS.md](SCREENSHOTS.md) (22 ảnh). Bài mẫu còn có trang Troubleshooting; bài mình đã thêm trang 5.11.
 
 Hiện tất cả ảnh trong `static/images/5-Workshop/` là kết quả lệnh CLI/API dựng thành hình, không phải ảnh Console. Barem trừ **0,3 điểm cho mỗi phần thiếu ảnh AWS Console**.
 
-## 3. Việc cần làm, theo thứ tự
+## 3. Chia việc
 
-### Bước 1: Chụp ảnh AWS Console (làm sớm nhất, trước khi xoá stack ngày 31/12)
+Theo cách nhóm thống nhất ngày 24/12: **phần chung** làm một lần, dùng cho cả hai bài. **Phần cá nhân** mỗi người tự viết; bạn cùng nhóm viết bài của mình dựa trên bài này theo hướng ngược lại (phần mình làm gì thì bạn ấy ghi phần còn lại).
 
-1. Đăng nhập Console bằng IAM user của dự án, chọn Region **Asia Pacific (Sydney)**.
-2. Đi lần lượt 23 màn hình trong [SCREENSHOTS.md](SCREENSHOTS.md). Dùng **Win + Shift + S**, chụp cả thanh dịch vụ AWS phía trên.
-3. **Che Account ID** (góc phải trên) và email: dán ảnh vào Paint, tô đè một hình chữ nhật rồi lưu PNG.
-4. Lưu vào `static/images/5-Workshop/console/` với **đúng tên file** trong danh sách.
-5. Báo Claude để chèn ảnh vào các trang 5.2–5.10, kèm chú thích.
+| Phần | Loại | Ai làm | Trạng thái |
+|---|---|---|---|
+| Proposal (8 mục, timeline, chi phí từng dịch vụ) | Chung | Hùng (Claude soạn), bạn cùng nhóm rà | Đã xong bản đầy đủ |
+| Sơ đồ kiến trúc | Chung | Cả nhóm cùng chỉnh tay trên draw.io | Cần chỉnh (tránh bị coi là do AI tạo, −1 điểm) |
+| Workshop 5.1–5.11 | Chung | Hùng viết nội dung | Đã có chỗ chèn ảnh Console ở mỗi trang |
+| Ảnh AWS Console (22 ảnh) | Chung | **Bạn cùng nhóm** (tài khoản AWS của bạn ấy) | Gửi [SCREENSHOTS.md](SCREENSHOTS.md) cho bạn ấy |
+| Demo (link + video) | Chung | Video bạn cùng nhóm đã quay; link CloudFront chạy đến 31/12 | Đã có trang 5.10 |
+| Worklog | Cá nhân | Hùng | Tuần 1–7 cần sửa cho khớp thực tế |
+| Sự kiện (3) | Cá nhân | Hùng | Chờ thông tin và ảnh |
+| Blog (+0,6, không bắt buộc) | Cá nhân | Hùng tự viết | Tuỳ chọn |
+| Tự đánh giá, Feedback | Cá nhân | Hùng | Chờ ý kiến |
+| Thông tin cá nhân, avatar | Cá nhân | Hùng | Thiếu avatar |
 
-### Bước 2: Sự kiện (3 sự kiện)
+## 4. Việc tiếp theo
 
-Mỗi sự kiện, gửi Claude:
+### Việc của bạn cùng nhóm
 
-* Tên sự kiện, ngày giờ, địa điểm, đơn vị tổ chức, vai trò (người tham dự, tình nguyện viên…).
-* Diễn giả (nếu nhớ), 3–5 nội dung chính bạn nghe được.
-* Điều bạn học được và áp dụng được gì vào dự án Air Quality.
-* Ảnh check-in **rõ mặt**, lưu thành `static/images/4-Event/event1.jpg`, `event2.jpg`, `event3.jpg`.
+1. Chụp 22 ảnh Console theo [SCREENSHOTS.md](SCREENSHOTS.md), che Account ID, đặt đúng tên file.
+2. Đưa ảnh lên repo nhóm (`workshop/static/images/5-Workshop/console/`) hoặc gửi cho Hùng. Hùng chép vào `static/images/5-Workshop/console/` của báo cáo này, ảnh tự hiện ở các trang.
+3. Rà Proposal và Workshop (phần chung). Nếu thấy sai số liệu thì báo để sửa ở cả hai bài.
 
-Claude viết thành bài thu hoạch theo bố cục của bài mẫu (bảng thông tin → bối cảnh → nội dung → bài học → ứng dụng vào dự án → đánh giá → ảnh). Không tự bịa sự kiện, vì barem cho 0 điểm Thái độ nếu khai gian.
+### Việc của Hùng
 
-### Bước 3: Thông tin cá nhân
+1. **Sự kiện:** mỗi sự kiện gửi Claude tên, ngày giờ, địa điểm, đơn vị tổ chức, vai trò, nội dung chính, điều học được, áp dụng vào dự án; ảnh check-in rõ mặt lưu thành `static/images/4-Event/event1.jpg`… `event3.jpg`. Không bịa sự kiện, vì khai gian làm Thái độ = 0.
+2. **Avatar:** thay `static/images/avatar.png` bằng ảnh thẻ (giữ tên file). Mã số sinh viên nếu muốn ghi.
+3. **Worklog tuần 1–7:** sửa cho khớp những gì đã học thật (lab đã làm, ngày nghỉ).
+4. **Tự đánh giá và Feedback:** kể cho Claude: môi trường FCAJ, mentor, liên hệ với ngành IT, kỹ năng tiến bộ và còn yếu, làm việc nhóm, mức hài lòng 1–10, góp ý, có giới thiệu bạn bè không, hướng đi sau FCAJ.
+5. **Sơ đồ kiến trúc:** cùng bạn cùng nhóm mở `static/images/5-Workshop/5.1-Workshop-overview/architecture.drawio` trên draw.io, tự chỉnh bố cục, nhãn, màu; xuất PNG đè lên `architecture.png` (cả ở `2-Proposal/`).
+6. (Tuỳ chọn) Blog cá nhân tự viết, đăng tên thật.
 
-* Thay `static/images/avatar.png` bằng ảnh thẻ của bạn (giữ tên file).
-* Gửi **mã số sinh viên** Greenwich nếu muốn ghi như bài mẫu (không bắt buộc).
-* Quyết định có công khai số điện thoại không. Bài mẫu có công khai.
+### Lịch đề xuất đến 31/12
 
-### Bước 4: Worklog tuần 1–7
-
-Tuần 1–7 hiện soạn theo lộ trình FCAJ chung. Mở từng tuần trong `content/1-Worklog/` và sửa cho khớp những gì bạn thật sự đã học, lab nào đã làm, ngày nào nghỉ. Có thể dựa vào lịch sử lab trên FCAJ Portal, ảnh chụp cũ, tin nhắn nhóm. Nếu muốn dài như bài mẫu, mỗi tuần thêm một mục ngắn "Liên hệ với dự án": kiến thức tuần đó được dùng ở đâu trong Air Quality Pipeline.
-
-### Bước 5: Sơ đồ kiến trúc
-
-Mở `static/images/5-Workshop/5.1-Workshop-overview/architecture.drawio` bằng draw.io (app hoặc app.diagrams.net), tự sắp lại bố cục, nhãn, màu theo ý bạn, rồi xuất PNG đè lên `architecture.png` (cả ở `2-Proposal/`). Barem trừ **1 điểm** nếu sơ đồ hoàn toàn do AI tạo.
-
-### Bước 6: Tự đánh giá và Feedback
-
-Đây là ý kiến cá nhân, nên bạn cần viết hoặc ít nhất kể cho Claude nghe. Gợi ý câu hỏi theo bố cục bài mẫu:
-
-* Môi trường FCAJ thế nào? Mentor và ban tổ chức hỗ trợ ra sao?
-* Kiến thức nào liên quan ngành IT ở trường?
-* Kỹ năng nào tiến bộ nhất, kỹ năng nào còn yếu?
-* Làm việc nhóm với bạn cùng nhóm thế nào?
-* Mức hài lòng (1–10), điều muốn FCAJ cải thiện, có giới thiệu cho bạn bè không, sau FCAJ định làm gì.
-
-### Bước 7 (không bắt buộc, +0,6): Blog cá nhân
-
-Tự viết một bài, ví dụ về lỗi alarm Heartbeat báo trễ 4 giờ (trang 5.7). Không dịch, đăng tên thật lên AWS Study Group hoặc blog cá nhân, rồi gửi link và ảnh chụp bài đăng.
-
-## 4. Lịch đề xuất đến 31/12
-
-| Ngày | Việc |
-|---|---|
-| 25/12 | Bước 1: chụp ảnh Console. Bước 3: avatar, mã số sinh viên |
-| 26/12 | Bước 2: gửi thông tin và ảnh 3 sự kiện |
-| 27/12 | Bước 4: sửa worklog tuần 1–7. Bước 6: ý kiến cho Tự đánh giá và Feedback |
-| 28/12 | Bước 5: chỉnh sơ đồ kiến trúc |
-| 29/12 | Demo với nhóm. Rà toàn bộ site (VI và EN) |
-| 30/12 | Sửa lần cuối, push |
-| 31/12 | Nộp link `https://thiujt.github.io/FCAJ-Report/`. Sau khi nộp: xoá stack bằng `cleanup.mjs`, chụp CloudFormation (Deleted) bổ sung vào 5.9 |
+| Ngày | Bạn cùng nhóm | Hùng |
+|---|---|---|
+| 25/12 | Chụp ảnh Console | Avatar, gửi thông tin sự kiện |
+| 26/12 | Gửi ảnh, rà Proposal/Workshop | Sửa worklog tuần 1–7, ý kiến cho Tự đánh giá/Feedback |
+| 27–28/12 | Cùng chỉnh sơ đồ kiến trúc | Cùng chỉnh sơ đồ kiến trúc; Claude chèn ảnh, viết sự kiện |
+| 29/12 | Demo nhóm | Rà toàn bộ site (VI và EN) |
+| 30/12 | | Sửa lần cuối, push |
+| 31/12 | Xoá stack sau khi cả hai đã nộp | Nộp link `https://thiujt.github.io/FCAJ-Report/` |
 
 ## 5. Xem trước và đưa lên
 

@@ -42,6 +42,18 @@ Ghi cả ca không đạt vào báo cáo. T11 là ca có giá trị nhất: nế
 
 Số thực tế thấp hơn nhiều so với dự toán, vì dự toán dùng giá niêm yết với tải giả định. Số đo là số của cả tài khoản (gồm cả stack QA), nên chưa tách được riêng cho từng stack. Trong dự toán, khoản lớn nhất là CloudWatch (khoảng 96%). Muốn cắt chi phí thì bỏ CloudWatch dashboard trước, giữ lại các alarm.
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **Billing and Cost Management → Cost Explorer**: chi phí theo ngày 15–21/12/2026.
+
+{{< console file="5.8-cost-explorer.png" alt="Billing and Cost Management → Cost Explorer" >}}
+
+2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
+
+{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
+
 #### Bảo mật
 
 | Nguyên tắc | Áp dụng |

@@ -60,3 +60,20 @@ Lịch `aqi-pipeline-hourly` dùng biểu thức `cron(5 * * * ? *)` với múi 
 ![EventBridge Scheduler](/images/5-Workshop/5.4-Publish-and-load-data/scheduler.png)
 
 Trong đợt chạy thật, CloudWatch ghi nhận **218/218 khung giờ** từ 21:05 ngày 14/12 đến 22:05 ngày 23/12/2026. Lượt nào cũng đủ 34 điểm và 68 tệp.
+
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **Lambda → Functions** → hàm ingest → **Configuration**: runtime Node.js 22, kiến trúc arm64, 256 MB, timeout 120 giây.
+
+{{< console file="5.4-lambda.png" alt="Lambda → Functions → hàm ingest → Configuration" >}}
+
+2. **EventBridge → Scheduler → Schedules**: biểu thức `cron(5 * * * ? *)`, múi giờ `Asia/Ho_Chi_Minh`, trạng thái Enabled.
+
+{{< console file="5.4-scheduler.png" alt="EventBridge → Scheduler → Schedules" >}}
+
+3. **S3** → data bucket → `raw/`: các thư mục `city=…/dt=…`.
+
+{{< console file="5.4-s3-raw.png" alt="S3 → data bucket → raw/" >}}
+

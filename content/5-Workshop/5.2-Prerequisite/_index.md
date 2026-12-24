@@ -19,7 +19,7 @@ On Windows, every command in this workshop runs in Git Bash.
 
 #### Account and Region
 
-The team used one shared AWS project in **Asia Pacific (Sydney) `ap-southeast-2`**, with a CLI profile named `fcaj-workshop` using short-lived credentials (`aws login`). Confirm the account before doing anything:
+The team shared one AWS account (a teammate's) in **Asia Pacific (Sydney) `ap-southeast-2`**, with a CLI profile named `fcaj-workshop` using short-lived credentials (`aws login`). Confirm the account before doing anything:
 
 ```bash
 aws sts get-caller-identity --profile fcaj-workshop --region ap-southeast-2
@@ -36,6 +36,14 @@ Never put access keys, `.env` or `samconfig.toml` into git or screenshots. Mask 
 Budget `fcaj-workshop-monthly` caps spending at **USD 10/month** and emails at USD 5 and USD 10 actual cost.
 
 ![AWS Budget](/images/5-Workshop/5.2-Prerequisite/budget.png)
+
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **Billing and Cost Management → Budgets**: the USD 10/month budget, current spend and the USD 5 and USD 10 alert thresholds.
+
+{{< console file="5.2-budget.png" alt="Billing and Cost Management → Budgets" >}}
 
 #### Run everything locally first
 

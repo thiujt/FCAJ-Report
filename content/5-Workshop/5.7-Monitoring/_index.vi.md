@@ -43,6 +43,22 @@ Mọi alarm gửi email qua SNS cả khi chuyển sang `ALARM` lẫn khi về `O
 
 ![Email ALARM](/images/5-Workshop/5.6-Monitoring-and-alarms/alarm-email.png)
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **CloudWatch → Alarms**: tám alarm của stack và trạng thái hiện tại.
+
+{{< console file="5.7-alarms.png" alt="CloudWatch → Alarms" >}}
+
+2. **CloudWatch → Dashboards** → dashboard vận hành của stack.
+
+{{< console file="5.7-ops-dashboard.png" alt="CloudWatch → Dashboards → dashboard vận hành của stack." >}}
+
+3. **CloudWatch → Log groups** → log của Lambda: một lượt chạy thành công đủ 34 điểm.
+
+{{< console file="5.7-logs.png" alt="CloudWatch → Log groups → log của Lambda" >}}
+
 #### Bài học: vì sao alarm Heartbeat báo trễ 4 giờ
 
 Alarm khó nhất là alarm phát hiện **pipeline ngừng chạy**. Khi pipeline ngừng thì không có metric nào được gửi. "Không có số liệu" lại rất dễ bị hiểu nhầm là "mọi thứ ổn".
@@ -77,6 +93,12 @@ Kỳ ngắn 15 phút làm thời điểm báo động chính xác hơn. Cần 9/
 {{% notice tip %}}
 Bài học rút ra: với alarm kiểu "im lặng là có chuyện", đừng chỉ dựa vào `TreatMissingData`. Hãy **thử thật bằng cách tắt nguồn dữ liệu** rồi đo thời gian, vì `set-alarm-state` chỉ kiểm tra được email chứ không kiểm tra được logic của alarm.
 {{% /notice %}}
+
+##### Xem trên AWS Console
+
+1. Alarm **Heartbeat**: biểu đồ và biểu thức metric math `FILL(age,181)`.
+
+{{< console file="5.7-heartbeat.png" alt="Alarm Heartbeat" >}}
 
 #### Tự thử
 

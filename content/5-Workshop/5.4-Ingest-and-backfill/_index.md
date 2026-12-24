@@ -60,3 +60,20 @@ Schedule `aqi-pipeline-hourly` uses `cron(5 * * * ? *)` in the `Asia/Ho_Chi_Minh
 ![EventBridge Scheduler](/images/5-Workshop/5.4-Publish-and-load-data/scheduler.png)
 
 During the real run, CloudWatch recorded **218/218 hourly slots** from 21:05 on 14 Dec to 22:05 on 23 Dec 2026, each with all 34 locations and 68 files.
+
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **Lambda → Functions** → the ingest function → **Configuration**: Node.js 22, arm64, 256 MB, 120-second timeout.
+
+{{< console file="5.4-lambda.png" alt="Lambda → Functions → the ingest function → Configuration" >}}
+
+2. **EventBridge → Scheduler → Schedules**: `cron(5 * * * ? *)`, time zone `Asia/Ho_Chi_Minh`, Enabled.
+
+{{< console file="5.4-scheduler.png" alt="EventBridge → Scheduler → Schedules" >}}
+
+3. **S3** → data bucket → `raw/`: the `city=…/dt=…` folders.
+
+{{< console file="5.4-s3-raw.png" alt="S3 → data bucket → raw/" >}}
+

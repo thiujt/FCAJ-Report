@@ -42,6 +42,18 @@ Report the failed case too. T11 was the most valuable test: testing only with `s
 
 The real cost is far below the estimate, which uses list prices and an assumed load. The measurement covers the whole account (QA stack included), so it cannot yet be split per stack. In the estimate CloudWatch is the largest item (about 96%); to cut cost, drop the CloudWatch dashboard first and keep the alarms.
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **Billing and Cost Management → Cost Explorer**: daily cost 15–21 Dec 2026.
+
+{{< console file="5.8-cost-explorer.png" alt="Billing and Cost Management → Cost Explorer" >}}
+
+2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
+
+{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
+
 #### Security
 
 | Principle | Applied as |

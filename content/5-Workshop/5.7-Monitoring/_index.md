@@ -43,6 +43,22 @@ Every alarm emails through SNS both on `ALARM` and on return to `OK`.
 
 ![ALARM email](/images/5-Workshop/5.6-Monitoring-and-alarms/alarm-email.png)
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **CloudWatch → Alarms**: the stack's eight alarms and their state.
+
+{{< console file="5.7-alarms.png" alt="CloudWatch → Alarms" >}}
+
+2. **CloudWatch → Dashboards** → the stack operations dashboard.
+
+{{< console file="5.7-ops-dashboard.png" alt="CloudWatch → Dashboards → the stack operations dashboard." >}}
+
+3. **CloudWatch → Log groups** → the Lambda log: one successful run with all 34 locations.
+
+{{< console file="5.7-logs.png" alt="CloudWatch → Log groups → the Lambda log" >}}
+
 #### Lesson: why the Heartbeat alarm was 4 hours late
 
 The hardest alarm is the one that detects a **stopped pipeline**. A stopped pipeline sends no metrics, and "no data" is easy to mistake for "all fine".
@@ -77,6 +93,12 @@ The short 15-minute period makes the timing precise. With 9 of 9 required, **one
 {{% notice tip %}}
 For "silence means trouble" alarms, do not rely on `TreatMissingData` alone. **Test for real by stopping the data source** and timing it. `set-alarm-state` only tests the email, not the alarm logic.
 {{% /notice %}}
+
+##### On the AWS Console
+
+1. The **Heartbeat** alarm: its graph and the `FILL(age,181)` metric math.
+
+{{< console file="5.7-heartbeat.png" alt="The Heartbeat alarm" >}}
 
 #### Try it yourself
 

@@ -51,3 +51,20 @@ WHERE city IN ('hanoi', 'hcm', 'danang', 'haiphong', 'cantho', 'hue', 'cao_bang'
 Luôn lọc theo `dt` (và `city` nếu được). Truy vấn một ngày của Hà Nội quét khoảng 8 KB, còn lấy toàn bộ lịch sử Hà Nội quét khoảng 716 KB. Đây là ca kiểm thử T09.
 
 ![Một kết quả phân tích](/images/5-Workshop/analysis.png)
+
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **Athena → Query editor**: chạy một truy vấn mẫu, thấy kết quả và dòng **Data scanned**.
+
+{{< console file="5.6-athena-query.png" alt="Athena → Query editor" >}}
+
+2. **Athena → Workgroups** → workgroup của dự án: giới hạn dữ liệu quét 10 MB mỗi truy vấn.
+
+{{< console file="5.6-athena-workgroup.png" alt="Athena → Workgroups → workgroup của dự án" >}}
+
+3. **Glue → Data Catalog → Tables** → bảng dữ liệu: phần **Table properties** có các khoá `projection.*`.
+
+{{< console file="5.6-glue-table.png" alt="Glue → Data Catalog → Tables → bảng dữ liệu" >}}
+

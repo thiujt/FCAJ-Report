@@ -19,7 +19,7 @@ Trên Windows, mọi lệnh trong workshop chạy được bằng Git Bash.
 
 #### Tài khoản và Region
 
-Nhóm dùng một project AWS chung, Region **Asia Pacific (Sydney) `ap-southeast-2`**, với profile CLI tên `fcaj-workshop` dùng thông tin xác thực ngắn hạn (`aws login`). Kiểm tra đang đứng đúng tài khoản trước mọi thao tác:
+Nhóm dùng chung một tài khoản AWS (của bạn cùng nhóm), Region **Asia Pacific (Sydney) `ap-southeast-2`**, với profile CLI tên `fcaj-workshop` dùng thông tin xác thực ngắn hạn (`aws login`). Kiểm tra đang đứng đúng tài khoản trước mọi thao tác:
 
 ```bash
 aws sts get-caller-identity --profile fcaj-workshop --region ap-southeast-2
@@ -36,6 +36,14 @@ Không đưa access key, `.env` hay `samconfig.toml` vào git hoặc ảnh chụ
 Budget `fcaj-workshop-monthly` giới hạn **10 USD/tháng**, gửi email khi chi phí thực tế chạm 5 USD và 10 USD.
 
 ![AWS Budget](/images/5-Workshop/5.2-Prerequisite/budget.png)
+
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **Billing and Cost Management → Budgets**: budget 10 USD/tháng, mức đã dùng và hai ngưỡng cảnh báo 5 USD, 10 USD.
+
+{{< console file="5.2-budget.png" alt="Billing and Cost Management → Budgets" >}}
 
 #### Chạy thử hoàn toàn trên máy
 

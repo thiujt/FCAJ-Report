@@ -66,6 +66,22 @@ Sau khi upload, script invalidate `/`, `/index.html`, `/about.html` và `/assets
 **Bài học.** Bản đầu để mọi tệp cache 24 giờ. Khi nhóm sửa lỗi nút Back/Forward của trình duyệt, người xem vẫn nhận `app.js` cũ cho đến khi invalidate. Tôi rút thời gian cache của HTML/CSS/JS xuống 60 giây. Sau đó bạn cùng nhóm tối ưu thêm: ưu tiên hiện số AQI trước, chỉ tải biểu đồ khi cuộn tới. Bản này được deploy lên production ngày 23/12.
 {{% /notice %}}
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **CloudFront → Distributions** → distribution của stack → **Origins**: origin là web bucket, dùng Origin Access Control.
+
+{{< console file="5.5-cloudfront-origin.png" alt="CloudFront → Distributions → distribution của stack → Origins" >}}
+
+2. **S3** → web bucket → **Permissions**: Block all public access = On; bucket policy chỉ cho phép CloudFront đọc.
+
+{{< console file="5.5-s3-block-public.png" alt="S3 → web bucket → Permissions" >}}
+
+3. **CloudFront → Policies → Response headers**: policy có `Content-Security-Policy`.
+
+{{< console file="5.5-csp-policy.png" alt="CloudFront → Policies → Response headers" >}}
+
 #### Kiểm tra bảo mật phía web
 
 ```bash

@@ -29,6 +29,19 @@ The production stack stays up until the end of the FCAJ journey (31 Dec 2026) as
 
 Check by hand afterwards: no `aqi-pipeline` stack in CloudFormation, no buckets in S3, no distribution in CloudFront, no `aqi-pipeline-*` alarms or `aqi-pipeline-ops` dashboard in CloudWatch. If you are done with SAM, delete the `aws-sam-cli-managed-default` stack too. After 24–48 hours, open **Billing → Bills** to confirm nothing is still being charged.
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **CloudFormation → Stacks**, **Deleted** filter: the QA stack in `DELETE_COMPLETE`.
+
+{{< console file="5.9-cfn-deleted.png" alt="CloudFormation → Stacks, Deleted filter" >}}
+
+2. After submitting the report (31 Dec), the same screen: the production stack `aqi-pipeline` in `DELETE_COMPLETE`.
+
+{{< console file="5.9-cfn-deleted-prod.png" alt="Production stack aqi-pipeline deleted" >}}
+
+
 #### Results
 
 + **218/218 hourly slots** (14–23 Dec 2026) for 34 locations, none incomplete.

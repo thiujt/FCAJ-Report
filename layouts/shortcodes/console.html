@@ -1,0 +1,9 @@
+{{- /* Show an AWS Console screenshot from static/images/5-Workshop/console/ only once the file exists, so the page never shows a broken image. */ -}}
+{{- $file := .Get "file" -}}
+{{- $path := printf "images/5-Workshop/console/%s" $file -}}
+{{- if fileExists (printf "static/%s" $path) -}}
+<figure class="console-shot">
+  <img src="{{ $path | absURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+  <figcaption>{{ .Get "alt" }}</figcaption>
+</figure>
+{{- end -}}

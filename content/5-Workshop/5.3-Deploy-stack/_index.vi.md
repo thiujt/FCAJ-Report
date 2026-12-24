@@ -60,3 +60,24 @@ Mở email "AWS Notification - Subscription Confirmation" và bấm **Confirm su
 {{% notice info %}}
 **Quy tắc giữ lượt.** Nhóm chỉ có một stack dùng chung. Trước khi chạy `sam deploy`, thành viên phải ghi tên mình vào mục "Lượt hiện tại" trong `PROJECT-STATUS.md` trên nhánh chính. Tôi đặt quy tắc này ngày 04/12 để hai người không deploy hai bản template khác nhau đè lên nhau.
 {{% /notice %}}
+
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+
+1. **CloudFormation → Stacks**: stack `aqi-pipeline` ở trạng thái `CREATE_COMPLETE` hoặc `UPDATE_COMPLETE`.
+
+{{< console file="5.3-cfn-stack.png" alt="CloudFormation → Stacks" >}}
+
+2. Stack `aqi-pipeline` → tab **Resources**: 26 tài nguyên, tất cả `CREATE_COMPLETE`.
+
+{{< console file="5.3-cfn-resources.png" alt="Stack aqi-pipeline → tab Resources" >}}
+
+3. Tab **Outputs**: link CloudFront và tên các bucket.
+
+{{< console file="5.3-cfn-outputs.png" alt="Tab Outputs" >}}
+
+4. **SNS → Topics** → topic của stack → **Subscriptions**: email ở trạng thái `Confirmed`.
+
+{{< console file="5.3-sns-confirmed.png" alt="SNS → Topics → topic của stack → Subscriptions" >}}
+

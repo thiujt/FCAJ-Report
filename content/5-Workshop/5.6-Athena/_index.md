@@ -51,3 +51,20 @@ WHERE city IN ('hanoi', 'hcm', 'danang', 'haiphong', 'cantho', 'hue', 'cao_bang'
 Always filter on `dt` (and `city` when possible). One day of Hanoi scans about 8 KB; all of Hanoi's history scans about 716 KB. This is test case T09.
 
 ![An analysis result](/images/5-Workshop/analysis.png)
+
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **Athena → Query editor**: run a sample query and see the results and **Data scanned**.
+
+{{< console file="5.6-athena-query.png" alt="Athena → Query editor" >}}
+
+2. **Athena → Workgroups** → the project workgroup: the 10 MB per-query scan limit.
+
+{{< console file="5.6-athena-workgroup.png" alt="Athena → Workgroups → the project workgroup" >}}
+
+3. **Glue → Data Catalog → Tables** → the data table: **Table properties** with the `projection.*` keys.
+
+{{< console file="5.6-glue-table.png" alt="Glue → Data Catalog → Tables → the data table" >}}
+

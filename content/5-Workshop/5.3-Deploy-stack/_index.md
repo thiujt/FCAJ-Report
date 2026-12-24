@@ -60,3 +60,24 @@ Open "AWS Notification - Subscription Confirmation" and click **Confirm subscrip
 {{% notice info %}}
 **Deploy-turn rule.** The team had a single shared stack. Before running `sam deploy`, a member had to write their name under "current turn" in `PROJECT-STATUS.md` on the main branch. I set this rule on 4 December so that two people would not deploy two different templates over each other.
 {{% /notice %}}
+
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+
+1. **CloudFormation → Stacks**: stack `aqi-pipeline` in `CREATE_COMPLETE` or `UPDATE_COMPLETE`.
+
+{{< console file="5.3-cfn-stack.png" alt="CloudFormation → Stacks" >}}
+
+2. Stack `aqi-pipeline` → **Resources** tab: 26 resources, all `CREATE_COMPLETE`.
+
+{{< console file="5.3-cfn-resources.png" alt="Stack aqi-pipeline → Resources tab" >}}
+
+3. **Outputs** tab: the CloudFront link and the bucket names.
+
+{{< console file="5.3-cfn-outputs.png" alt="Outputs tab" >}}
+
+4. **SNS → Topics** → the stack topic → **Subscriptions**: the email is `Confirmed`.
+
+{{< console file="5.3-sns-confirmed.png" alt="SNS → Topics → the stack topic → Subscriptions" >}}
+

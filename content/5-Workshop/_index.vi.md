@@ -37,5 +37,6 @@ Workshop đi theo thứ tự dữ liệu chảy qua hệ thống: **lấy về �
 8. [Kiểm thử, chi phí và bảo mật](5.8-Testing-cost-security/)
 9. [Dọn dẹp và kết luận](5.9-Cleanup/)
 10. [Demo](5.10-Demo/)
+11. [Sự cố và cách xử lý](5.11-Troubleshooting/)
 
 **Chi phí (COST):** dự toán ≈ 7,19 USD cho 30 ngày; Cost Explorer đo được 0,06514 USD cho 7 ngày đầu, trước credits. Chi tiết ở [trang 5.8](5.8-Testing-cost-security/).
