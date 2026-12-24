@@ -8,26 +8,26 @@ pre: " <b> 1. </b> "
 
 The internship lasts 12 weeks, from 14 Oct 2026 to 31 Dec 2026. In weeks 1–7 I studied and practised AWS services on the FCAJ path. In weeks 8–11 I worked on the team project **Vietnam Air Quality Pipeline**. Week 12 is for finalising and submitting the records.
 
-**Week 1****:** [Getting started: a safe AWS account and cost control](1.1-week1/)
+**Week 1:** [Getting started: a safe AWS account and cost control](1.1-week1/)
 
-**Week 2****:** [Networking on AWS: Amazon VPC](1.2-week2/)
+**Week 2:** [Networking on AWS: Amazon VPC](1.2-week2/)
 
-**Week 3****:** [Virtual servers: Amazon EC2](1.3-week3/)
+**Week 3:** [Virtual servers: Amazon EC2](1.3-week3/)
 
-**Week 4****:** [Storage: Amazon S3 and CloudFront](1.4-week4/)
+**Week 4:** [Storage: Amazon S3 and CloudFront](1.4-week4/)
 
-**Week 5****:** [Databases and serverless: RDS, DynamoDB, Lambda](1.5-week5/)
+**Week 5:** [Databases and serverless: RDS, DynamoDB, Lambda](1.5-week5/)
 
-**Week 6****:** [Events and scheduling: API Gateway, EventBridge, CloudWatch, SNS](1.6-week6/)
+**Week 6:** [Events and scheduling: API Gateway, EventBridge, CloudWatch, SNS](1.6-week6/)
 
-**Week 7****:** [Infrastructure as code, analytics and Well-Architected](1.7-week7/)
+**Week 7:** [Infrastructure as code, analytics and Well-Architected](1.7-week7/)
 
-**Week 8****:** [Project: topic, Phase 1 approval, 34-province code, Sky UI](1.8-week8/)
+**Week 8:** [Project: topic, Phase 1 approval, 34-province code, Sky UI](1.8-week8/)
 
-**Week 9****:** [Project: deploying to Sydney and finding the Heartbeat alarm bug](1.9-week9/)
+**Week 9:** [Project: deploying to Sydney and finding the Heartbeat alarm bug](1.9-week9/)
 
-**Week 10****:** [Project: Heartbeat fix, Phase 7 verification, architecture diagram](1.10-week10/)
+**Week 10:** [Project: Heartbeat fix, Phase 7 verification, architecture diagram](1.10-week10/)
 
-**Week 11****:** [Project: acceptance records, report and demo](1.11-week11/)
+**Week 11:** [Project: acceptance records, report and demo](1.11-week11/)
 
-**Week 12****:** [Finalise and submit the internship records](1.12-week12/)
+**Week 12:** [Finalise and submit the internship records](1.12-week12/)
