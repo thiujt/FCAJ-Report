@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Mục tiêu tuần 1 (14/10/2026 – 20/10/2026)
+### Mục tiêu tuần 1
 
 * Làm quen với nhóm và cách làm việc của FCAJ.
 * Hiểu hạ tầng toàn cầu của AWS và thiết lập tài khoản an toàn ngay từ đầu.

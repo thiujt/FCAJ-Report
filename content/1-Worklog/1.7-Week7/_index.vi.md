@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Mục tiêu tuần 7 (25/11/2026 – 01/12/2026)
+### Mục tiêu tuần 7
 
 * Mô tả hạ tầng bằng mã.
 * Phân tích dữ liệu trên S3 bằng Athena.

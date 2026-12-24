@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Week 10 goals (16/12/2026 – 22/12/2026)
+### Week 10 goals
 
 * Fix what the live run revealed and re-verify on AWS.
 * Complete the 7-day continuous run and finalise the diagram.

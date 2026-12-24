@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Week 2 goals (21/10/2026 – 27/10/2026)
+### Week 2 goals
 
 * Understand how AWS organises private networks.
 * Build a VPC with public and private subnets.

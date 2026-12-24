@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Mục tiêu tuần 8 (02/12/2026 – 08/12/2026)
+### Mục tiêu tuần 8
 
 * Chốt đề tài, duyệt thiết kế và chuẩn bị deploy.
 * Gom phần việc của nhóm vào nhánh chính, hoàn thiện giao diện.

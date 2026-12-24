@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Week 8 goals (02/12/2026 – 08/12/2026)
+### Week 8 goals
 
 * Settle the topic, approve the design and prepare deployment.
 * Bring the team's work onto the main branch and finish the UI.

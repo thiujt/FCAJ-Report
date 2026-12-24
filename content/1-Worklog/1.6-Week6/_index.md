@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Week 6 goals (18/11/2026 – 24/11/2026)
+### Week 6 goals
 
 * Trigger Lambda from events and on a schedule.
 * Observe an application and get alerted when it breaks.

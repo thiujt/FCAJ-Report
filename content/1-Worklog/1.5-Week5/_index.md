@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Week 5 goals (11/11/2026 – 17/11/2026)
+### Week 5 goals
 
 * Choose a database type for a given problem.
 * Write and run Lambda functions.

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Week 11 goals (23/12/2026 – 29/12/2026)
+### Week 11 goals
 
 * Sync acceptance evidence and write my personal report.
 * Demo the live system.

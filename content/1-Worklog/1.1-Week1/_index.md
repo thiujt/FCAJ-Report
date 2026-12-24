@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Week 1 goals (14/10/2026 – 20/10/2026)
+### Week 1 goals
 
 * Meet the team and learn how FCAJ works.
 * Understand AWS global infrastructure and set up a safe account from day one.

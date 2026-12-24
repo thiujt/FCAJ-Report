@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Mục tiêu tuần 2 (21/10/2026 – 27/10/2026)
+### Mục tiêu tuần 2
 
 * Hiểu cách AWS tổ chức mạng riêng.
 * Tự dựng được một VPC có subnet public và private.

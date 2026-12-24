@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### Mục tiêu tuần 9 (09/12/2026 – 15/12/2026)
+### Mục tiêu tuần 9
 
 * Đưa stack lên AWS và theo dõi những lượt chạy đầu.
 * Kiểm thử các ca lỗi trên stack QA.

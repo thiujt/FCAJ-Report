@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Mục tiêu tuần 4 (04/11/2026 – 10/11/2026)
+### Mục tiêu tuần 4
 
 * Hiểu S3 và các lớp lưu trữ.
 * Đưa một website tĩnh lên S3 private qua CloudFront.

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-### Week 9 goals (09/12/2026 – 15/12/2026)
+### Week 9 goals
 
 * Get the stack onto AWS and watch the first runs.
 * Test failure cases on a QA stack.

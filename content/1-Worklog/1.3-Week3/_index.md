@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Week 3 goals (28/10/2026 – 03/11/2026)
+### Week 3 goals
 
 * Learn the building blocks of EC2.
 * Run a web server on EC2 and know when EC2 is the wrong choice.

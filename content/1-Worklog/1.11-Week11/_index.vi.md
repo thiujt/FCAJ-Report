@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu tuần 11 (23/12/2026 – 29/12/2026)
+### Mục tiêu tuần 11
 
 * Đồng bộ bằng chứng nghiệm thu và viết báo cáo cá nhân.
 * Demo hệ thống đang chạy.

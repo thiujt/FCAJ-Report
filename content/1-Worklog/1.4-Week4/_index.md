@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Week 4 goals (04/11/2026 – 10/11/2026)
+### Week 4 goals
 
 * Understand S3 and its storage classes.
 * Serve a static website from a private S3 bucket through CloudFront.

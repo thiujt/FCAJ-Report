@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Mục tiêu tuần 10 (16/12/2026 – 22/12/2026)
+### Mục tiêu tuần 10
 
 * Sửa các lỗi lộ ra khi chạy thật và kiểm chứng lại trên AWS.
 * Hoàn thành đợt chạy liên tục 7 ngày và chốt sơ đồ kiến trúc.

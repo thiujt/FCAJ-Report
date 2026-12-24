@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Week 7 goals (25/11/2026 – 01/12/2026)
+### Week 7 goals
 
 * Describe infrastructure as code.
 * Analyse S3 data with Athena.

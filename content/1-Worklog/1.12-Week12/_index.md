@@ -10,7 +10,7 @@ pre: " <b> 1.12. </b> "
 This week comes after the report was written (24 Dec). The table below is a **plan**.
 {{% /notice %}}
 
-### Week 12 goals (30/12/2026 – 31/12/2026)
+### Week 12 goals
 
 * Review and submit the FCAJ records before the journey ends.
 

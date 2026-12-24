@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Mục tiêu tuần 5 (11/11/2026 – 17/11/2026)
+### Mục tiêu tuần 5
 
 * Biết chọn loại cơ sở dữ liệu theo bài toán.
 * Viết và chạy hàm Lambda.

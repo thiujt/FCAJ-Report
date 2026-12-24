@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Mục tiêu tuần 3 (28/10/2026 – 03/11/2026)
+### Mục tiêu tuần 3
 
 * Nắm các thành phần của EC2.
 * Chạy được web server trên EC2 và biết khi nào không nên dùng EC2.

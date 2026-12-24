@@ -10,7 +10,7 @@ pre: " <b> 1.12. </b> "
 Tuần này diễn ra sau thời điểm viết báo cáo (24/12). Bảng dưới là **kế hoạch**.
 {{% /notice %}}
 
-### Mục tiêu tuần 12 (30/12/2026 – 31/12/2026)
+### Mục tiêu tuần 12
 
 * Rà soát và nộp hồ sơ FCAJ trước khi kết thúc hành trình.
 

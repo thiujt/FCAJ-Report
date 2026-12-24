@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Mục tiêu tuần 6 (18/11/2026 – 24/11/2026)
+### Mục tiêu tuần 6
 
 * Kích hoạt Lambda theo sự kiện và theo lịch.
 * Theo dõi ứng dụng và nhận cảnh báo khi có sự cố.
