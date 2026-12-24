@@ -6,6 +6,4 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-<!-- TODO: dán nội dung hoặc link bài blog 1 đã đăng -->
-
-[ĐIỀN]
+Bài viết chưa đăng. Khi đăng, phần này sẽ có link bài, ngày đăng và tóm tắt.

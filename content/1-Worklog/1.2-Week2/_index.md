@@ -15,10 +15,10 @@ pre: " <b> 1.2. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - VPC, CIDR, subnets, route tables | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu–Fri | - **Practice:** a VPC with public/private subnets in 2 AZs, Internet Gateway, NAT Gateway | 22/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Mon | - Security Groups and Network ACLs <br> - VPC Flow Logs | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue | - VPC Peering, VPC endpoints (Gateway endpoint for S3) <br> - Cleaned up the lab | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - VPC, CIDR, subnets, route tables | 21/10/2026 | 21/10/2026 | [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html) |
+| Thu–Fri | - **Practice:** a VPC with public/private subnets in 2 AZs, Internet Gateway, NAT Gateway | 22/10/2026 | 23/10/2026 | [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html) |
+| Mon | - Security Groups and Network ACLs <br> - VPC Flow Logs | 26/10/2026 | 26/10/2026 | [VPC security](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html), [Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html) |
+| Tue | - VPC Peering, VPC endpoints (Gateway endpoint for S3) <br> - Cleaned up the lab | 27/10/2026 | 27/10/2026 | [Gateway endpoints for S3](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html) |
 
 ### Achievements
 

@@ -6,6 +6,4 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-<!-- TODO: paste the content or link of blog 1 -->
-
-[FILL IN]
+Not published yet. Once published, this page will hold the link, the publication date and a summary.

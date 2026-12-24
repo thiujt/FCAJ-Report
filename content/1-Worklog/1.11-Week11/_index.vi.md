@@ -15,8 +15,8 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 5 | - Gộp nhánh tối ưu dashboard đang chạy trên production vào nhánh tích hợp (51/51 test) <br> - Đồng bộ tài liệu nghiệm thu Phase 7 và bằng chứng AWS <br> - Viết báo cáo cá nhân theo template FCAJ | 24/12/2026 | 24/12/2026 | FCAJ Workshop template |
-| Thứ 6–Thứ 3 | - *(Kế hoạch)* Demo với nhóm trên link CloudFront đang chạy <br> - *(Kế hoạch)* Hoàn thiện thông tin cá nhân, sự kiện, blog trong báo cáo | 25/12/2026 | 29/12/2026 |  |
+| Thứ 5 | - Gộp nhánh tối ưu dashboard đang chạy trên production vào nhánh tích hợp (51/51 test) <br> - Đồng bộ tài liệu nghiệm thu Phase 7 và bằng chứng AWS <br> - Viết báo cáo cá nhân theo template FCAJ | 24/12/2026 | 24/12/2026 | [PHASE-6-7-CHECKLIST.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/PHASE-6-7-CHECKLIST.md), [Hugo](https://gohugo.io/documentation/) |
+| Thứ 6–Thứ 3 | - *(Kế hoạch)* Demo với nhóm trên link CloudFront đang chạy <br> - *(Kế hoạch)* Hoàn thiện thông tin cá nhân, sự kiện, blog trong báo cáo | 25/12/2026 | 29/12/2026 | [Live demo](https://d24mmvmp0on6hb.cloudfront.net/) |
 
 ### Kết quả đạt được
 

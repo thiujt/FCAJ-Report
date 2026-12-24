@@ -37,7 +37,7 @@ Nhóm **nice** xây dựng **pipeline dữ liệu chất lượng không khí ch
 
 1. [Nhật ký công việc](1-Worklog/)
 2. [Bản đề xuất](2-Proposal/)
-3. [Các bài blog đã đăng](3-BlogsPosted/)
+3. [Blog](3-BlogsPosted/)
 4. [Các sự kiện đã tham gia](4-EventParticipated/)
 5. [Workshop](5-Workshop/)
 6. [Tự đánh giá](6-Self-evaluation/)

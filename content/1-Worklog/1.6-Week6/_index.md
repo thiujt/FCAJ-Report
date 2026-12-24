@@ -15,9 +15,9 @@ pre: " <b> 1.6. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - **Practice:** an API Gateway HTTP API in front of Lambda | 18/11/2026 | 18/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu–Fri | - EventBridge rules and EventBridge Scheduler (cron, time zones) <br> - **Practice:** an hourly Lambda | 19/11/2026 | 20/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Mon–Tue | - CloudWatch Logs, Logs Insights, metrics, Embedded Metric Format <br> - **Practice:** an alarm emailing through SNS, tested with `set-alarm-state` <br> - CloudTrail | 23/11/2026 | 24/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - **Practice:** an API Gateway HTTP API in front of Lambda | 18/11/2026 | 18/11/2026 | [API Gateway HTTP APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html) |
+| Thu–Fri | - EventBridge rules and EventBridge Scheduler (cron, time zones) <br> - **Practice:** an hourly Lambda | 19/11/2026 | 20/11/2026 | [EventBridge Scheduler](https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html) |
+| Mon–Tue | - CloudWatch Logs, Logs Insights, metrics, Embedded Metric Format <br> - **Practice:** an alarm emailing through SNS, tested with `set-alarm-state` <br> - CloudTrail | 23/11/2026 | 24/11/2026 | [Embedded Metric Format](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Embedded_Metric_Format.html) |
 
 ### Achievements
 

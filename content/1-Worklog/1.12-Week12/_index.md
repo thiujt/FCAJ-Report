@@ -18,8 +18,8 @@ This week comes after the report was written (24 Dec). The table below is a **pl
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - Review the worklog, self-evaluation, feedback and evidence images | 30/12/2026 | 30/12/2026 |  |
-| Thu | - Submit the report link on the FCAJ Portal; end of the journey <br> - Remove the production stack with `cleanup.mjs` after submitting | 31/12/2026 | 31/12/2026 |  |
+| Wed | - Review the worklog, self-evaluation, feedback and evidence images | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Report/) |
+| Thu | - Submit the report link on the FCAJ Portal; end of the journey <br> - Remove the production stack with `cleanup.mjs` after submitting | 31/12/2026 | 31/12/2026 | [cleanup.mjs](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/scripts/cleanup.mjs), [CloudFormation delete](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html) |
 
 ### Achievements
 

@@ -36,3 +36,6 @@ Workshop đi theo thứ tự dữ liệu chảy qua hệ thống: **lấy về �
 7. [Giám sát và bài học từ alarm Heartbeat](5.7-Monitoring/)
 8. [Kiểm thử, chi phí và bảo mật](5.8-Testing-cost-security/)
 9. [Dọn dẹp và kết luận](5.9-Cleanup/)
+10. [Demo](5.10-Demo/)
+
+**Chi phí (COST):** dự toán ≈ 7,19 USD cho 30 ngày; Cost Explorer đo được 0,06514 USD cho 7 ngày đầu, trước credits. Chi tiết ở [trang 5.8](5.8-Testing-cost-security/).

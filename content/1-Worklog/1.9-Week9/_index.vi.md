@@ -15,7 +15,7 @@ pre: " <b> 1.9. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | - Theo dõi lần deploy đầu: stack `CREATE_COMPLETE`, hai lượt Scheduler 21:05 và 22:05 ghi đủ 34 điểm, backfill 3.060 phân vùng | 14/12/2026 | 14/12/2026 |  |
+| Thứ 2 | - Theo dõi lần deploy đầu: stack `CREATE_COMPLETE`, hai lượt Scheduler 21:05 và 22:05 ghi đủ 34 điểm, backfill 3.060 phân vùng | 14/12/2026 | 14/12/2026 | [sam deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html), [COST.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/COST.md) |
 | Thứ 3 | - Theo dõi kết quả kiểm thử trên stack QA (T03, T13, T18, T20 đạt) <br> - Ca T11 không đạt: tắt lịch lúc 10:49, alarm Heartbeat đến 14:50 mới bật. Bắt đầu tìm nguyên nhân | 15/12/2026 | 15/12/2026 | [CloudWatch alarm evaluation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html) |
 
 ### Kết quả đạt được

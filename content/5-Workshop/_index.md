@@ -36,3 +36,6 @@ The chapters follow the path of the data: **fetch → store → display → anal
 7. [Monitoring and the Heartbeat alarm lesson](5.7-Monitoring/)
 8. [Testing, cost and security](5.8-Testing-cost-security/)
 9. [Cleanup and conclusion](5.9-Cleanup/)
+10. [Demo](5.10-Demo/)
+
+**Cost:** estimate ≈ USD 7.19 for 30 days; Cost Explorer measured USD 0.06514 for the first 7 days, before credits. Details on [page 5.8](5.8-Testing-cost-security/).

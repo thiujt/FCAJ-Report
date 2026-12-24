@@ -15,10 +15,10 @@ pre: " <b> 1.4. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - Buckets, objects, storage classes (Standard, IA, Glacier), versioning | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu | - Block Public Access, bucket policies, SSE-S3/SSE-KMS | 05/11/2026 | 05/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri–Mon | - **Practice:** static website on S3 <br> - **Practice:** CloudFront + OAC, invalidations, Cache-Control | 06/11/2026 | 09/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue | - Lifecycle rules, S3 Event Notifications | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | - Buckets, objects, storage classes (Standard, IA, Glacier), versioning | 04/11/2026 | 04/11/2026 | [S3 storage classes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html) |
+| Thu | - Block Public Access, bucket policies, SSE-S3/SSE-KMS | 05/11/2026 | 05/11/2026 | [S3 Block Public Access](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html) |
+| Fri–Mon | - **Practice:** static website on S3 <br> - **Practice:** CloudFront + OAC, invalidations, Cache-Control | 06/11/2026 | 09/11/2026 | [CloudFront OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html) |
+| Tue | - Lifecycle rules, S3 Event Notifications | 10/11/2026 | 10/11/2026 | [S3 Lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) |
 
 ### Achievements
 

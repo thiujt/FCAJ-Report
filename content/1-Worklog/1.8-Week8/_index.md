@@ -16,8 +16,8 @@ pre: " <b> 1.8. </b> "
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
 | Wed–Thu | - Chose **Air Quality Pipeline**: few services, yet covers ingest, analytics, web and monitoring (Website Health Monitor was too big) <br> - Finalised Master Plan v2.2: Node.js 22, S3 + CloudFront, no EC2, no API Gateway | 02/12/2026 | 03/12/2026 | <https://open-meteo.com/en/docs/air-quality-api> |
-| Fri | - Created the team repo `thiujt/AWS-Project`, took over the starter code (PR #1) <br> - First dashboard redesign; first bilingual Workshop draft <br> - Reviewed PR #2, approved Phase 1 and deployment <br> - Set the **deploy-turn** rule | 04/12/2026 | 04/12/2026 | `PROJECT-STATUS.md` |
-| Tue | - Reviewed and merged PR #3 (robust ingest), #4 (UI), #5 (**34 provinces and cities**) <br> - Added the **Hoàng Sa and Trường Sa archipelagos** to the map <br> - Tried several design directions, settled on **Sky**, addressed 10 review findings <br> - Handed the deploy turn to a teammate | 08/12/2026 | 08/12/2026 | GitHub PR #3–#5 |
+| Fri | - Created the team repo `thiujt/AWS-Project`, took over the starter code (PR #1) <br> - First dashboard redesign; first bilingual Workshop draft <br> - Reviewed PR #2, approved Phase 1 and deployment <br> - Set the **deploy-turn** rule | 04/12/2026 | 04/12/2026 | [PROJECT-STATUS.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/PROJECT-STATUS.md), [PR #1](https://github.com/thiujt/AWS-Project/pull/1), [PR #2](https://github.com/thiujt/AWS-Project/pull/2) |
+| Tue | - Reviewed and merged PR #3 (robust ingest), #4 (UI), #5 (**34 provinces and cities**) <br> - Added the **Hoàng Sa and Trường Sa archipelagos** to the map <br> - Tried several design directions, settled on **Sky**, addressed 10 review findings <br> - Handed the deploy turn to a teammate | 08/12/2026 | 08/12/2026 | [PR #3](https://github.com/thiujt/AWS-Project/pull/3), [PR #4](https://github.com/thiujt/AWS-Project/pull/4), [PR #5](https://github.com/thiujt/AWS-Project/pull/5) |
 
 ### Achievements
 

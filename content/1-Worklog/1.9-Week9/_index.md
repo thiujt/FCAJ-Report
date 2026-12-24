@@ -15,7 +15,7 @@ pre: " <b> 1.9. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | - Followed the first deployment: stack `CREATE_COMPLETE`, the 21:05 and 22:05 runs wrote all 34 locations, 3,060 backfill partitions | 14/12/2026 | 14/12/2026 |  |
+| Mon | - Followed the first deployment: stack `CREATE_COMPLETE`, the 21:05 and 22:05 runs wrote all 34 locations, 3,060 backfill partitions | 14/12/2026 | 14/12/2026 | [sam deploy](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html), [COST.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/COST.md) |
 | Tue | - Followed the QA stack test results (T03, T13, T18, T20 pass) <br> - T11 failed: schedule stopped at 10:49, Heartbeat only fired at 14:50. Started looking for the cause | 15/12/2026 | 15/12/2026 | [CloudWatch alarm evaluation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html) |
 
 ### Achievements
