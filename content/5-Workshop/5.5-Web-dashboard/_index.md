@@ -66,6 +66,21 @@ After uploading it invalidates `/`, `/index.html`, `/about.html` and `/assets/*`
 **Lesson.** The first version cached every file for 24 hours. When the team fixed the browser Back/Forward behaviour, visitors kept the old `app.js` until an invalidation. I cut the HTML/CSS/JS cache to 60 seconds. A teammate later made readings appear first and charts load only when scrolled into view; that version went to production on 23 Dec.
 {{% /notice %}}
 
+#### Performance after optimisation
+
+A teammate measured with Lighthouse 12.8 (mobile mode) on 23 Dec 2026, comparing the versions before and after optimisation on the same machine with the same 34-location sample data, three runs each:
+
+| Metric | Before | After |
+|---|---:|---:|
+| Performance score | 69/100 | 98/100 |
+| First Contentful Paint (FCP) | 2.37 s | 1.47 s |
+| Largest Contentful Paint (LCP) | 3.98 s | 1.99 s |
+| Total Blocking Time (TBT) | 660 ms | 120 ms |
+| Initial transfer | 431,720 bytes | 163,258 bytes |
+| Font files | 15 | 3 |
+
+The three runs after optimisation scored 98, 77 and 98. The 77 run had one task of about 851 ms from an unknown source. These are local measurements, not taken through CloudFront. Source: [UI-SKY-REVIEW.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/UI-SKY-REVIEW.md).
+
 #### Check on the AWS Console
 
 Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.

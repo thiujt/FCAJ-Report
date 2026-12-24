@@ -66,6 +66,21 @@ Sau khi upload, script invalidate `/`, `/index.html`, `/about.html` và `/assets
 **Bài học.** Bản đầu để mọi tệp cache 24 giờ. Khi nhóm sửa lỗi nút Back/Forward của trình duyệt, người xem vẫn nhận `app.js` cũ cho đến khi invalidate. Tôi rút thời gian cache của HTML/CSS/JS xuống 60 giây. Sau đó bạn cùng nhóm tối ưu thêm: ưu tiên hiện số AQI trước, chỉ tải biểu đồ khi cuộn tới. Bản này được deploy lên production ngày 23/12.
 {{% /notice %}}
 
+#### Hiệu năng sau tối ưu
+
+Bạn cùng nhóm đo bằng Lighthouse 12.8 (chế độ mobile) ngày 23/12/2026, so sánh bản trước và sau tối ưu trên cùng máy, cùng bộ dữ liệu mẫu 34 điểm, mỗi bản ba lượt:
+
+| Chỉ số | Trước | Sau |
+|---|---:|---:|
+| Điểm hiệu năng | 69/100 | 98/100 |
+| Hiển thị nội dung đầu tiên (FCP) | 2,37 giây | 1,47 giây |
+| Hiển thị nội dung lớn nhất (LCP) | 3,98 giây | 1,99 giây |
+| Tổng thời gian chặn (TBT) | 660 ms | 120 ms |
+| Dung lượng tải ban đầu | 431.720 byte | 163.258 byte |
+| Số tệp font | 15 | 3 |
+
+Ba lượt sau tối ưu đạt 98, 77 và 98 điểm. Lượt 77 điểm có một tác vụ khoảng 851 ms không rõ nguồn. Đây là số đo trên máy cục bộ, không phải đo qua CloudFront. Nguồn: [UI-SKY-REVIEW.md](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/UI-SKY-REVIEW.md).
+
 #### Kiểm tra trên AWS Console
 
 Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
