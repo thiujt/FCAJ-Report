@@ -23,7 +23,9 @@ The team ran this on the QA stack (CloudFormation reported `DELETE_COMPLETE`):
 
 ![QA stack cleanup](/images/5-Workshop/cleanup-qa.png)
 
-<!-- TODO: add the production cleanup screenshot and the Billing screenshot 24–48 hours after cleanup -->
+{{% notice info %}}
+The production stack stays up until the end of the FCAJ journey (31 Dec 2026) as the live demo link, at almost no cost. The team then removes it with this same script, exactly as on the QA stack.
+{{% /notice %}}
 
 Check by hand afterwards: no `aqi-pipeline` stack in CloudFormation, no buckets in S3, no distribution in CloudFront, no `aqi-pipeline-*` alarms or `aqi-pipeline-ops` dashboard in CloudWatch. If you are done with SAM, delete the `aws-sam-cli-managed-default` stack too. After 24–48 hours, open **Billing → Bills** to confirm nothing is still being charged.
 

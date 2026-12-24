@@ -28,6 +28,6 @@ Chương trình thực tập kéo dài 12 tuần, từ 14/10/2026 đến 31/12/2
 
 **Tuần 10** (16/12/2026 – 22/12/2026)**:** [Dự án: sửa alarm Heartbeat, kiểm chứng Phase 7, sơ đồ kiến trúc](1.10-week10/)
 
-**Tuần 11** (23/12/2026 – 29/12/2026)**:** [Dự án: hồ sơ nghiệm thu, báo cáo và dọn dẹp](1.11-week11/)
+**Tuần 11** (23/12/2026 – 29/12/2026)**:** [Dự án: hồ sơ nghiệm thu, báo cáo và demo](1.11-week11/)
 
 **Tuần 12** (30/12/2026 – 31/12/2026)**:** [Hoàn tất và nộp hồ sơ thực tập](1.12-week12/)

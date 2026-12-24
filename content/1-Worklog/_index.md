@@ -28,6 +28,6 @@ The internship lasts 12 weeks, from 14 Oct 2026 to 31 Dec 2026. In weeks 1–7 I
 
 **Week 10** (16/12/2026 – 22/12/2026)**:** [Project: Heartbeat fix, Phase 7 verification, architecture diagram](1.10-week10/)
 
-**Week 11** (23/12/2026 – 29/12/2026)**:** [Project: acceptance records, report and cleanup](1.11-week11/)
+**Week 11** (23/12/2026 – 29/12/2026)**:** [Project: acceptance records, report and demo](1.11-week11/)
 
 **Week 12** (30/12/2026 – 31/12/2026)**:** [Finalise and submit the internship records](1.12-week12/)

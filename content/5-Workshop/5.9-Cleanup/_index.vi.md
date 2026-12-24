@@ -23,7 +23,9 @@ Nhóm đã chạy quy trình này trên stack QA (CloudFormation báo `DELETE_CO
 
 ![Dọn stack QA](/images/5-Workshop/cleanup-qa.png)
 
-<!-- TODO: thêm ảnh cleanup production và ảnh Billing 24–48 giờ sau cleanup -->
+{{% notice info %}}
+Stack production được giữ đến hết hành trình FCAJ (31/12/2026) để làm link demo trực tiếp, với chi phí gần như bằng 0. Sau đó nhóm dọn bằng đúng script này, theo đúng quy trình đã chạy trên stack QA.
+{{% /notice %}}
 
 Kiểm tra thủ công sau khi xoá: CloudFormation không còn `aqi-pipeline`; S3 không còn hai bucket; CloudFront không còn distribution; CloudWatch không còn alarm `aqi-pipeline-*` và dashboard `aqi-pipeline-ops`. Nếu không dùng SAM nữa thì xoá cả stack `aws-sam-cli-managed-default`. Sau 24–48 giờ, mở **Billing → Bills** để chắc không còn phát sinh chi phí.
 
