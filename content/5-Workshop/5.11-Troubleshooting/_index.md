@@ -13,7 +13,7 @@ pre : " <b> 5.11. </b> "
 | 4 Dec | Two members could run `sam deploy` against the same shared stack | One AWS account, one stack | The **deploy-turn** rule: write your name under "Current turn" in the status document before deploying, release it afterwards |
 | 15 Dec | Test T11: schedule stopped at 10:49 but the Heartbeat alarm only fired at 14:50 | With the latest period empty, CloudWatch falls back to older "good" datapoints; `TreatMissingData` only applies once the whole look-back is empty | `FILL(age, 181)` over 9 × 15-minute periods. Retest: fired after 2 h 15 min 17 s. Details on [page 5.7](../5.7-monitoring/) |
 | 16 Dec | The Back/Forward fix was released but viewers still saw the bug | Every file was cached for 24 hours and `app.js` has no version in its name | Cut HTML/CSS/JS caching to 60 seconds and invalidate `/assets/*` on each deploy ([page 5.5](../5.5-web-dashboard/)) |
-| 21 Dec | At the 7-day milestone the site still served the old UI | The fix sat on a separate branch, not merged or deployed | Merged the branches into `integration/phase-7`, reran the tests; a teammate deployed to production on 23 Dec |
+| 21 Dec | At the 7-day milestone the site still served the old UI | The fix sat on a separate branch, not merged or deployed | Merged the branches into `integration/phase-7` and reran the tests. The same day (21 Dec) a teammate updated the JS/CSS in production and checked that the SHA-256 of the files served by CloudFront matched commit `3dfdf47` |
 | 21 Dec | Merge conflict in `PHASE-6-7-CHECKLIST.md` | Two people edited the same acceptance document | Kept the text of the member who had just verified on AWS and added a note about the undeployed part |
 
 #### Common problems when rebuilding the workshop

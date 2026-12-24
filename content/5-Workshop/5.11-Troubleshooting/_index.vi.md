@@ -13,7 +13,7 @@ pre : " <b> 5.11. </b> "
 | 04/12 | Hai thành viên có thể cùng chạy `sam deploy` lên một stack dùng chung | Chỉ có một tài khoản AWS và một stack | Quy tắc **giữ lượt**: ghi tên vào mục "Lượt hiện tại" trong tài liệu trạng thái trước khi deploy, xong thì nhả lượt |
 | 15/12 | Ca T11: tắt lịch chạy lúc 10:49 nhưng alarm Heartbeat đến 14:50 mới bật | Khi kỳ gần nhất trống, CloudWatch lùi về các điểm dữ liệu cũ còn "tốt"; `TreatMissingData` chỉ áp dụng khi cả khoảng lùi đều trống | Dùng `FILL(age, 181)` với 9 kỳ 15 phút. Thử lại: báo sau 2 giờ 15 phút 17 giây. Chi tiết ở [trang 5.7](../5.7-monitoring/) |
 | 16/12 | Đã sửa lỗi nút Back/Forward nhưng người xem vẫn gặp lỗi cũ | Mọi tệp đều cache 24 giờ, tên `app.js` không có mã phiên bản | Rút cache HTML/CSS/JS xuống 60 giây và invalidate `/assets/*` sau mỗi lần deploy ([trang 5.5](../5.5-web-dashboard/)) |
-| 21/12 | Mốc chạy liên tục 7 ngày: site vẫn chạy bản giao diện cũ | Bản sửa nằm trên nhánh riêng, chưa được gộp và deploy | Gộp các nhánh vào `integration/phase-7`, chạy lại bộ test, bạn cùng nhóm deploy lên production ngày 23/12 |
+| 21/12 | Mốc chạy liên tục 7 ngày: site vẫn chạy bản giao diện cũ | Bản sửa nằm trên nhánh riêng, chưa được gộp và deploy | Gộp các nhánh vào `integration/phase-7`, chạy lại bộ test. Ngay trong ngày 21/12, bạn cùng nhóm cập nhật JS/CSS trên production và đối chiếu SHA-256 các tệp từ CloudFront khớp commit `3dfdf47` |
 | 21/12 | Xung đột khi gộp `PHASE-6-7-CHECKLIST.md` | Hai người cùng sửa một tài liệu nghiệm thu | Giữ nội dung của người vừa kiểm chứng trên AWS, thêm ghi chú về phần chưa deploy |
 
 #### Lỗi thường gặp khi tự làm lại workshop

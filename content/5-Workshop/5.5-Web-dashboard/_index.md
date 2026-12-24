@@ -63,7 +63,7 @@ The JS/CSS file names carry no version hash. HTML, CSS and JS therefore have to 
 After uploading it invalidates `/`, `/index.html`, `/about.html` and `/assets/*`.
 
 {{% notice info %}}
-**Lesson.** The first version cached every file for 24 hours. When the team fixed the browser Back/Forward behaviour, visitors kept the old `app.js` until an invalidation. I cut the HTML/CSS/JS cache to 60 seconds. A teammate later made readings appear first and charts load only when scrolled into view; that version went to production on 23 Dec.
+**Lesson.** The first version cached every file for 24 hours. When the team fixed the browser Back/Forward behaviour, visitors kept the old `app.js` until an invalidation. I cut the HTML/CSS/JS cache to 60 seconds. A teammate later made readings appear first and charts load only when scrolled into view; that version is running in production (checked on 24 Dec).
 {{% /notice %}}
 
 #### Performance after optimisation

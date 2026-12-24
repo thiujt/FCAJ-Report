@@ -63,7 +63,7 @@ Tên tệp JS/CSS không có mã phiên bản. Vì vậy HTML, CSS và JS cần 
 Sau khi upload, script invalidate `/`, `/index.html`, `/about.html` và `/assets/*`.
 
 {{% notice info %}}
-**Bài học.** Bản đầu để mọi tệp cache 24 giờ. Khi nhóm sửa lỗi nút Back/Forward của trình duyệt, người xem vẫn nhận `app.js` cũ cho đến khi invalidate. Tôi rút thời gian cache của HTML/CSS/JS xuống 60 giây. Sau đó bạn cùng nhóm tối ưu thêm: ưu tiên hiện số AQI trước, chỉ tải biểu đồ khi cuộn tới. Bản này được deploy lên production ngày 23/12.
+**Bài học.** Bản đầu để mọi tệp cache 24 giờ. Khi nhóm sửa lỗi nút Back/Forward của trình duyệt, người xem vẫn nhận `app.js` cũ cho đến khi invalidate. Tôi rút thời gian cache của HTML/CSS/JS xuống 60 giây. Sau đó bạn cùng nhóm tối ưu thêm: ưu tiên hiện số AQI trước, chỉ tải biểu đồ khi cuộn tới. Bản này đang chạy trên production (đã đối chiếu ngày 24/12).
 {{% /notice %}}
 
 #### Hiệu năng sau tối ưu
