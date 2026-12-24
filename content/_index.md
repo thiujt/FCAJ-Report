@@ -1,0 +1,44 @@
+---
+title: "Internship Report"
+date: 2026-12-24
+weight: 1
+chapter: false
+---
+
+# Internship Report
+
+### Student information
+
+&emsp; **Full name:** [FILL IN]
+
+&emsp; **Phone:** [FILL IN]
+
+&emsp; **Email:** [FILL IN]
+
+&emsp; **University:** [FILL IN]
+
+&emsp; **Major:** [FILL IN]
+
+&emsp; **Class:** [FILL IN]
+
+&emsp; **Internship company:** Amazon Web Services Vietnam Co., Ltd.
+
+&emsp; **Position:** First Cloud AI Journey (FCAJ)
+
+&emsp; **Internship period:** 22 Oct 2026 to 31 Dec 2026
+
+![Profile photo](/images/avatar.png)
+
+### Final project
+
+Team **Try Catch Finally** built a **serverless air quality pipeline for 34 Vietnamese provinces and cities** on AWS. I was the project owner: I approved each phase, reviewed pull requests and integrated branches. I also designed the public dashboard and fixed the CloudWatch Heartbeat alarm. Source code: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
+
+### Contents
+
+1. [Worklog](1-Worklog/)
+2. [Proposal](2-Proposal/)
+3. [Blogs posted](3-BlogsPosted/)
+4. [Events participated](4-EventParticipated/)
+5. [Workshop](5-Workshop/)
+6. [Self-evaluation](6-Self-evaluation/)
+7. [Sharing and feedback](7-Feedback/)
