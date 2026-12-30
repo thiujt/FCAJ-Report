@@ -7,7 +7,7 @@ pre: " <b> 3.1. </b> "
 
 # Xây dựng pipeline chất lượng không khí cho 34 tỉnh, thành trên AWS
 
-**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Lâm Hoàng Bửu** · 26/12/2026 · [Bài đăng trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383707742394184/)
 
 ### Tóm tắt
 
@@ -27,7 +27,7 @@ Bài đăng ghi lại cách nhóm triển khai stack `aqi-pipeline` gồm 26 tà
 
 ### Minh chứng bài đăng
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Ảnh chụp bài Facebook về pipeline chất lượng không khí cho 34 tỉnh, thành](/images/3-Blog/facebook-post-01-pipeline.png) -->
+![Ảnh chụp bài Facebook về pipeline chất lượng không khí cho 34 tỉnh, thành](/images/3-Blog/facebook-post-01-pipeline.png)
 
 ### Tài liệu tham khảo
 

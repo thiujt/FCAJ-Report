@@ -7,7 +7,7 @@ pre: " <b> 3.3. </b> "
 
 # Querying 90 days of data in Athena with a 10 MiB per-query limit
 
-**Nguyen Tuan Hung** · [FILL IN date] · [Original post in AWS Study Group]([FILL IN link])
+**Lâm Hoàng Bửu** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383723925725899/)
 
 ### Summary
 
@@ -21,7 +21,7 @@ For analyses that returned separate results by location, the team kept the 90-da
 
 ### Published post
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Screenshot of the Facebook post about querying 90 days of data with Amazon Athena](/images/3-Blog/facebook-post-03-athena.png) -->
+![Screenshot of the Facebook post about querying 90 days of data with Amazon Athena](/images/3-Blog/facebook-post-03-athena.png)
 
 ### References
 

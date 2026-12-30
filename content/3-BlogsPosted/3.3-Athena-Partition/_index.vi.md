@@ -7,7 +7,7 @@ pre: " <b> 3.3. </b> "
 
 # Truy vấn 90 ngày dữ liệu trên Amazon Athena với giới hạn 10 MiB mỗi lượt
 
-**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Lâm Hoàng Bửu** · 26/12/2026 · [Bài đăng trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383723925725899/)
 
 ### Tóm tắt
 
@@ -21,7 +21,7 @@ Với các phép phân tích trả kết quả riêng theo địa phương, nhó
 
 ### Minh chứng bài đăng
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Ảnh chụp bài Facebook về truy vấn 90 ngày dữ liệu bằng Amazon Athena](/images/3-Blog/facebook-post-03-athena.png) -->
+![Ảnh chụp bài Facebook về truy vấn 90 ngày dữ liệu bằng Amazon Athena](/images/3-Blog/facebook-post-03-athena.png)
 
 ### Tài liệu tham khảo
 

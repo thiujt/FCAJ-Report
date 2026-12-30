@@ -7,7 +7,7 @@ pre: " <b> 3.1. </b> "
 
 # Building a 34-location air quality pipeline on AWS
 
-**Nguyen Tuan Hung** · [FILL IN date] · [Original post in AWS Study Group]([FILL IN link])
+**Lâm Hoàng Bửu** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383707742394184/)
 
 ### Summary
 
@@ -27,7 +27,7 @@ The Vietnamese post documents the team's deployment of the 26-resource `aqi-pipe
 
 ### Published post
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Screenshot of the Facebook post about the 34-location air quality pipeline](/images/3-Blog/facebook-post-01-pipeline.png) -->
+![Screenshot of the Facebook post about the 34-location air quality pipeline](/images/3-Blog/facebook-post-01-pipeline.png)
 
 ### References
 

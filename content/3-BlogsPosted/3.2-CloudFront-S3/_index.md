@@ -7,7 +7,7 @@ pre: " <b> 3.2. </b> "
 
 # Serving a dashboard through Amazon CloudFront from private S3
 
-**Nguyen Tuan Hung** · [FILL IN date] · [Original post in AWS Study Group]([FILL IN link])
+**Lâm Hoàng Bửu** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383722225726069/)
 
 ### Summary
 
@@ -17,7 +17,7 @@ The article also describes how the team addressed old JavaScript in cache by adj
 
 ### Published post
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Screenshot of the Facebook post about CloudFront and private S3](/images/3-Blog/facebook-post-02-cloudfront.png) -->
+![Screenshot of the Facebook post about CloudFront and private S3](/images/3-Blog/facebook-post-02-cloudfront.png)
 
 ### References
 

@@ -7,7 +7,7 @@ pre: " <b> 3.2. </b> "
 
 # Đưa dashboard lên Amazon CloudFront với bucket S3 riêng tư
 
-**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Lâm Hoàng Bửu** · 26/12/2026 · [Bài đăng trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383722225726069/)
 
 ### Tóm tắt
 
@@ -17,7 +17,7 @@ Bài cũng ghi lại cách nhóm xử lý JavaScript cũ trong cache bằng các
 
 ### Minh chứng bài đăng
 
-<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Ảnh chụp bài Facebook về CloudFront và bucket S3 riêng tư](/images/3-Blog/facebook-post-02-cloudfront.png) -->
+![Ảnh chụp bài Facebook về CloudFront và bucket S3 riêng tư](/images/3-Blog/facebook-post-02-cloudfront.png)
 
 ### Tài liệu tham khảo
 
