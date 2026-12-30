@@ -7,7 +7,7 @@ pre: " <b> 3.3. </b> "
 
 # Truy vấn 90 ngày dữ liệu trên Amazon Athena với giới hạn 10 MiB mỗi lượt
 
-**Nguyễn Tuấn Hùng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
 
 ### Tóm tắt
 

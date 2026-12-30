@@ -7,7 +7,7 @@ pre: " <b> 3.2. </b> "
 
 # Đưa dashboard lên Amazon CloudFront với bucket S3 riêng tư
 
-**Nguyễn Tuấn Hùng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
 
 ### Tóm tắt
 

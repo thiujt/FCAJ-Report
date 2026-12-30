@@ -7,7 +7,7 @@ pre: " <b> 3.1. </b> "
 
 # Xây dựng pipeline chất lượng không khí cho 34 tỉnh, thành trên AWS
 
-**Nguyễn Tuấn Hùng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
+**Nguyễn Tuấn Hưng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
 
 ### Tóm tắt
 
