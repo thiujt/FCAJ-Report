@@ -1,38 +1,36 @@
 ---
 title: "Blog 1"
-date: 2026-12-25
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# Alarm "pipeline ngừng chạy" báo trễ 4 giờ và cách sửa bằng `FILL()` trong CloudWatch
+# Xây dựng pipeline chất lượng không khí cho 34 tỉnh, thành trên AWS
 
-**Link bài viết:** [ĐIỀN link bài đăng trên AWS Study Group] · **Ngày đăng:** [ĐIỀN] · **Tác giả:** Nguyễn Tuấn Hùng
+**Nguyễn Tuấn Hùng** · [ĐIỀN ngày đăng] · [Bài đăng trên AWS Study Group]([ĐIỀN link])
 
 ### Tóm tắt
 
-Bài viết kể lại lỗi alarm Heartbeat trong dự án cuối kỳ của nhóm: lịch chạy dừng lúc 10:49 nhưng alarm đến 14:50 mới báo. Bài giải thích vì sao `TreatMissingData: breaching` chưa đủ, và cách dùng metric math `FILL()` với kỳ 15 phút để alarm báo đúng sau khoảng 2 giờ 15 phút.
+Bài đăng ghi lại cách nhóm triển khai stack `aqi-pipeline` gồm 26 tài nguyên bằng AWS SAM, kiểm tra sau triển khai, đối chiếu chi phí thực tế với dự toán và xác nhận stack QA đã được dọn.
 
 ### Nội dung chính
 
-- Vì sao alarm phát hiện "pipeline ngừng chạy" khó hơn các alarm khác: không có metric khi hệ thống ngừng.
-- Thử thật bằng cách tắt lịch chạy, không chỉ dùng `set-alarm-state`.
-- Nguyên nhân: khi thiếu dữ liệu, CloudWatch lùi về các điểm dữ liệu cũ còn "tốt".
-- Cách sửa: `FILL(age, 181)`, kỳ 15 phút, 9/9 kỳ. Kết quả thử lại: 2 giờ 15 phút 17 giây.
-- Bài học khi thiết kế alarm cho dữ liệu bị thiếu.
+- Đặt Budget 10 USD và dùng thông tin đăng nhập ngắn hạn trước khi deploy.
+- `sam deploy` một lệnh: 34 điểm mỗi lượt, backfill 3.060 phân vùng.
+- Kiểm chứng: SNS, email ALARM/OK, bucket trả 403, Lambda làm sai bị `AccessDenied`; ca phá hệ thống chạy trên stack QA riêng.
+- Cost Explorer ghi 0,06514 USD trước credits cho toàn tài khoản trong 7 ngày UTC từ 15 đến 21/12. Dự toán 7,19 USD là kịch bản 30 ngày cho 34 điểm gồm một đợt backfill.
+- Dọn stack QA và kiểm tra CloudFormation báo `DELETE_COMPLETE`.
 
 ### Hình ảnh minh họa
 
-![Alarm Heartbeat trước và sau khi sửa](/images/3-Blog/blog1-diagram.png)
+![Quy trình deploy, kiểm chứng, chi phí và dọn dẹp](/images/3-Blog/blog1-diagram.png)
 
-### Ảnh chụp bài đăng
+### Minh chứng bài đăng
 
-<!-- Đặt ảnh vào static/images/3-Blog/blog1.png rồi bỏ dấu chú thích dòng dưới -->
-<!-- ![Bài đăng trên AWS Study Group](/images/3-Blog/blog1.png) -->
+<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Ảnh chụp bài Facebook về pipeline chất lượng không khí cho 34 tỉnh, thành](/images/3-Blog/facebook-post-01-pipeline.png) -->
 
 ### Tài liệu tham khảo
 
-- [Amazon CloudWatch: xử lý dữ liệu bị thiếu](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html#alarms-and-missing-data)
-- [Metric math](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/using-metric-math.html)
-- Workshop trang 5.7 của báo cáo này
+- [AWS SAM CLI `sam deploy`](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html)
+- [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)

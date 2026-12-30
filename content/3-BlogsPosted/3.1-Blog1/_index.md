@@ -1,38 +1,36 @@
 ---
 title: "Blog 1"
-date: 2026-12-25
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# My "pipeline stopped" alarm fired 4 hours late, and how `FILL()` fixed it in CloudWatch
+# Building a 34-location air quality pipeline on AWS
 
-**Post link:** [FILL IN the AWS Study Group post link] · **Published:** [FILL IN] · **Author:** Nguyen Tuan Hung
+**Nguyen Tuan Hung** · [FILL IN date] · [Original post in AWS Study Group]([FILL IN link])
 
 ### Summary
 
-The post (in Vietnamese) tells the story of the Heartbeat alarm bug in our final project: the schedule stopped at 10:49 but the alarm only fired at 14:50. It explains why `TreatMissingData: breaching` is not enough and how metric math `FILL()` with 15-minute periods makes the alarm fire on time, after about 2 h 15 min.
+The Vietnamese post documents the team's deployment of the 26-resource `aqi-pipeline` stack with AWS SAM, post-deployment checks, actual costs compared with the estimate, and verification of QA cleanup.
 
 ### Key points
 
-- Why a "pipeline stopped" alarm is harder than others: a stopped system sends no metrics.
-- Testing for real by disabling the schedule, not only with `set-alarm-state`.
-- Root cause: with missing data, CloudWatch falls back to older "good" datapoints.
-- The fix: `FILL(age, 181)`, 15-minute periods, 9 of 9 periods. Retest result: 2 h 15 min 17 s.
-- Lessons for designing alarms around missing data.
+- A USD 10 Budget and short-lived credentials before deploying.
+- One-command `sam deploy`: 34 locations per run, 3,060 backfill partitions.
+- Verification: SNS, ALARM/OK emails, buckets returning 403, a misbehaving Lambda getting `AccessDenied`; destructive cases on a separate QA stack.
+- Cost Explorer recorded USD 0.06514 before credits across the AWS account for 15–21 December UTC. The USD 7.19 estimate covers a 30-day workload and one backfill.
+- Verified QA stack cleanup in CloudFormation, which reported `DELETE_COMPLETE`.
 
 ### Illustration
 
-![Heartbeat alarm before and after the fix](/images/3-Blog/blog1-diagram.png)
+![Deploy, verify, cost and cleanup flow](/images/3-Blog/blog1-diagram.png)
 
-### Screenshot of the post
+### Published post
 
-<!-- Put the image at static/images/3-Blog/blog1.png, then uncomment the line below -->
-<!-- ![Post on AWS Study Group](/images/3-Blog/blog1.png) -->
+<!-- Thêm ảnh chụp bài đăng của bạn rồi bỏ dấu chú thích: ![Screenshot of the Facebook post about the 34-location air quality pipeline](/images/3-Blog/facebook-post-01-pipeline.png) -->
 
 ### References
 
-- [Amazon CloudWatch: how alarms treat missing data](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html#alarms-and-missing-data)
-- [Metric math](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/using-metric-math.html)
-- Workshop chapter 5.7 of this report
+- [AWS SAM CLI `sam deploy`](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-deploy.html)
+- [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS Cost Explorer](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)

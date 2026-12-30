@@ -1,12 +1,14 @@
 ---
 title: "Blog"
-date: 2026-12-25
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Bài blog tôi viết và đăng trên nhóm [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) bằng tài khoản tên thật.
+Ba bài tôi chia sẻ kinh nghiệm từ đồ án chất lượng không khí trên AWS, đăng ngày **[ĐIỀN]** trong nhóm riêng tư AWS Study Group VN bằng tài khoản tên thật. Để mở bài gốc, người đọc cần quyền truy cập nhóm.
 
-### [Blog 1 - Alarm "pipeline ngừng chạy" báo trễ 4 giờ và cách sửa bằng FILL() trong CloudWatch](3.1-blog1/)
-**Ngày đăng:** [ĐIỀN] · **Link:** [ĐIỀN]. Viết từ chính lần sửa alarm Heartbeat trong dự án (trang 5.7): CloudWatch xử lý kỳ thiếu dữ liệu ra sao, vì sao `TreatMissingData` chưa đủ, và cách dùng `FILL()` để alarm bật đúng hạn.
+| Bài | Tóm tắt trong báo cáo | Bài trên Facebook |
+|---|---|---|
+| 1 | [Xây dựng pipeline chất lượng không khí cho 34 tỉnh, thành trên AWS](3.1-blog1/) | [Đọc bài Pipeline]([ĐIỀN link]) |
+| 2 | [Đưa dashboard lên Amazon CloudFront với bucket S3 riêng tư](3.2-cloudfront-s3/) | [Đọc bài CloudFront]([ĐIỀN link]) |
+| 3 | [Truy vấn 90 ngày dữ liệu trên Amazon Athena với giới hạn 10 MiB mỗi lượt](3.3-athena-partition/) | [Đọc bài Athena]([ĐIỀN link]) |
