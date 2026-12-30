@@ -5,7 +5,6 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Lâm Hoàng Bửu published these three posts on **26 December 2026** Vietnam time in the private AWS Study Group VN. Each entry includes an English summary, documentation and a link to the original Vietnamese post. Access to the group is required to open the originals.
 
 | Post | Report summary | Facebook post |
 |---|---|---|

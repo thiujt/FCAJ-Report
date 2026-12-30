@@ -5,7 +5,6 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Ba bài của Lâm Hoàng Bửu chia sẻ kinh nghiệm từ đồ án chất lượng không khí trên AWS. Cả ba được đăng ngày **26/12/2026** theo giờ Việt Nam trong nhóm riêng tư AWS Study Group VN. Để mở bài gốc, người đọc cần quyền truy cập nhóm.
 
 | Bài | Tóm tắt trong báo cáo | Bài trên Facebook |
 |---|---|---|
