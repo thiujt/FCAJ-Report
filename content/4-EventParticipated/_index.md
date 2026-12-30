@@ -13,7 +13,7 @@ During the internship I attended the following events:
 + **Location:** Floor 26, Bitexco Tower, Ho Chi Minh City
 + **Role:** Attendee
 
-### [Event 2 - Applying AI and writing prompts](4.2-Event2/)
-+ **Date:** 19 December 2026
+### [Event 2 - The Software Factory: What will future engineers do when AI writes the code?](4.2-Event2/)
++ **Date:** 09:00, 19 December 2026
 + **Location:** Floor 26, Bitexco Tower, Ho Chi Minh City
 + **Role:** Attendee

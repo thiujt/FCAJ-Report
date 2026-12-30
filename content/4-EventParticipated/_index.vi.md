@@ -13,7 +13,7 @@ Trong thời gian thực tập, tôi tham gia các sự kiện sau:
 + **Địa điểm:** Tầng 26, tòa nhà Bitexco, TP. Hồ Chí Minh
 + **Vai trò:** Người tham dự
 
-### [Sự kiện 2 - Ứng dụng AI và viết prompt](4.2-Event2/)
-+ **Thời gian:** 19/12/2026
+### [Sự kiện 2 - The Software Factory: Kỹ sư tương lai sẽ làm gì khi AI viết code thay bạn?](4.2-Event2/)
++ **Thời gian:** 09:00, 19/12/2026
 + **Địa điểm:** Tầng 26, tòa nhà Bitexco, TP. Hồ Chí Minh
 + **Vai trò:** Người tham dự
