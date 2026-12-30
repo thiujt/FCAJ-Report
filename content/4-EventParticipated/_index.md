@@ -6,21 +6,14 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-<!-- TODO: FCAJ requires at least 3 events with clear check-in photos -->
-
 During the internship I attended the following events:
 
-### [Event 1 - [FILL IN event name]](4.1-Event1/)
-+ **Date:** [FILL IN]
-+ **Location:** [FILL IN]
+### [Event 1 - Cloud Mastery × FCAJ: CloudOps](4.1-Event1/)
++ **Date:** 12 December 2026
++ **Location:** Floor 26, Bitexco Tower, Ho Chi Minh City
 + **Role:** Attendee
 
-### [Event 2 - [FILL IN event name]](4.2-Event2/)
-+ **Date:** [FILL IN]
-+ **Location:** [FILL IN]
-+ **Role:** Attendee
-
-### [Event 3 - [FILL IN event name]](4.3-Event3/)
-+ **Date:** [FILL IN]
-+ **Location:** [FILL IN]
+### [Event 2 - Applying AI and writing prompts](4.2-Event2/)
++ **Date:** 19 December 2026
++ **Location:** Floor 26, Bitexco Tower, Ho Chi Minh City
 + **Role:** Attendee

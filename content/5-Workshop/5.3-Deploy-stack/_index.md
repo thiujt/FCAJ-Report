@@ -41,21 +41,23 @@ sam deploy
 
 Read the change set before typing `y`. On the first deployment every line is `Add`. On later updates, watch the **Replacement** column: `True` means the resource is deleted and recreated, which for a bucket or a distribution can lose data or change the URL.
 
-![Change set](/images/5-Workshop/5.3-Deploy-stack/changeset.png)
+![Change set summary](/images/5-Workshop/5.3-Deploy-stack/changeset.png)
+
+The figure above is a summary built from the saved deployment record and CloudFormation data. [Deployment record](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/PHASE-2-CHECKLIST.md)
 
 The first deployment takes about 5–15 minutes, mostly waiting for CloudFront. The team's stack reached `CREATE_COMPLETE` on 14 December 2026.
 
-![Stack outputs](/images/5-Workshop/5.3-Deploy-stack/outputs.png)
+![Stack outputs from aws cloudformation describe-stacks](/images/5-Workshop/5.3-Deploy-stack/outputs.png)
 
 Note the three outputs: `WebsiteUrl`, `IngestFunctionName`, `OpsDashboardUrl`.
 
-![Stack in CloudFormation](/images/5-Workshop/5.3-Deploy-stack/cloudformation.png)
+![Stack status and resource count from the AWS CLI](/images/5-Workshop/5.3-Deploy-stack/cloudformation.png)
 
 #### Step 4 · Confirm the SNS email
 
 Open "AWS Notification - Subscription Confirmation" and click **Confirm subscription**. Without it, alarms still change state but nobody receives the email.
 
-![SNS confirmation](/images/5-Workshop/5.3-Deploy-stack/sns-confirm.png)
+![SNS subscription status from aws sns list-subscriptions-by-topic](/images/5-Workshop/5.3-Deploy-stack/sns-confirm.png)
 
 {{% notice info %}}
 **Deploy-turn rule.** The team had a single shared stack. Before running `sam deploy`, a member had to write their name under "current turn" in `PROJECT-STATUS.md` on the main branch. I set this rule on 4 December so that two people would not deploy two different templates over each other.
@@ -63,21 +65,21 @@ Open "AWS Notification - Subscription Confirmation" and click **Confirm subscrip
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **CloudFormation → Stacks**: stack `aqi-pipeline` in `CREATE_COMPLETE` or `UPDATE_COMPLETE`.
 
-{{< console file="5.3-cfn-stack.png" alt="CloudFormation → Stacks" >}}
+{{< console file="5.3-cfn-stack.png" alt="CloudFormation Stacks · aqi-pipeline in UPDATE_COMPLETE" >}}
 
-2. Stack `aqi-pipeline` → **Resources** tab: 26 resources, all `CREATE_COMPLETE`.
+2. Stack `aqi-pipeline` → **Resources** tab: 26 resources. `HeartbeatAlarm` shows `UPDATE_COMPLETE` because its rule was changed on 17 December (chapter 5.7).
 
-{{< console file="5.3-cfn-resources.png" alt="Stack aqi-pipeline → Resources tab" >}}
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation Resources · aqi-pipeline lists 26 resources" >}}
 
 3. **Outputs** tab: the CloudFront link and the bucket names.
 
-{{< console file="5.3-cfn-outputs.png" alt="Outputs tab" >}}
+{{< console file="5.3-cfn-outputs.png" alt="CloudFormation Outputs · CloudFront URL, S3 bucket names and ingest function name" >}}
 
 4. **SNS → Topics** → the stack topic → **Subscriptions**: the email is `Confirmed`.
 
-{{< console file="5.3-sns-confirmed.png" alt="SNS → Topics → the stack topic → Subscriptions" >}}
+{{< console file="5.3-sns-confirmed.png" alt="Amazon SNS Subscriptions · EMAIL subscription in Confirmed status" >}}
 

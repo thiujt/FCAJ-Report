@@ -46,17 +46,19 @@ Người chạy `sam deploy` cần quyền tạo đúng các tài nguyên trong 
 
 #### Đặt Budget trước khi tạo bất cứ thứ gì
 
-Budget `fcaj-workshop-monthly` giới hạn **10 USD/tháng**, gửi email khi chi phí thực tế chạm 5 USD và 10 USD.
+Budget `fcaj-workshop-monthly` đặt ngân sách **10 USD/tháng** và gửi email khi chi phí thực tế vượt 5 USD hoặc 10 USD. Budget chỉ cảnh báo, không tự chặn chi tiêu; tài khoản còn có Spend Limit riêng **20 USD/tháng**.
 
 ![AWS Budget](/images/5-Workshop/5.2-Prerequisite/budget.png)
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **Billing and Cost Management → Budgets**: budget 10 USD/tháng, mức đã dùng và hai ngưỡng cảnh báo 5 USD, 10 USD.
 
-{{< console file="5.2-budget.png" alt="Billing and Cost Management → Budgets" >}}
+{{< console file="5.2-budget.png" alt="Budget fcaj-workshop-monthly ở mức 10 USD mỗi tháng, đã dùng 0,24 USD tại thời điểm chụp" >}}
+
+{{< console file="5.2-budget-alerts.png" alt="Hai cảnh báo chi phí thực tế vượt 5 USD và 10 USD đang dưới ngưỡng. Email nhận cả hai cảnh báo đã được xác minh." >}}
 
 #### Chạy thử hoàn toàn trên máy
 

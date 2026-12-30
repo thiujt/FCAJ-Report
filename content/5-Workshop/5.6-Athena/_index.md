@@ -54,17 +54,19 @@ Always filter on `dt` (and `city` when possible). One day of Hanoi scans about 8
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **Athena → Query editor**: run a sample query and see the results and **Data scanned**.
 
-{{< console file="5.6-athena-query.png" alt="Athena → Query editor" >}}
+{{< console file="5.6-athena-q6-sql.png" alt="Q6 SQL for Tuyên Quang and Vĩnh Long, calculating daily maximum AQI and average PM2.5" >}}
+
+{{< console file="5.6-athena-query.png" alt="Q6 run shown in the AWS Console · Completed, 184 rows, 1.39 MB scanned as displayed by Athena" >}}
 
 2. **Athena → Workgroups** → the project workgroup: the 10 MB per-query scan limit.
 
-{{< console file="5.6-athena-workgroup.png" alt="Athena → Workgroups → the project workgroup" >}}
+{{< console file="5.6-athena-workgroup.png" alt="Athena Execution controls for aqi-pipeline-wg show a Data scanned limit of 10 MB per query" >}}
 
 3. **Glue → Data Catalog → Tables** → the data table: **Table properties** with the `projection.*` keys.
 
-{{< console file="5.6-glue-table.png" alt="Glue → Data Catalog → Tables → the data table" >}}
+{{< console file="5.6-glue-table.png" alt="AWS Glue Table properties for air_quality_hourly show projection.enabled = true, the city and dt keys, and the S3 location template" >}}
 

@@ -36,7 +36,7 @@ Thu thập dữ liệu mô hình CAMS qua Open-Meteo Air Quality API (miễn ph�
 | Dữ liệu cập nhật đều | Lambda chạy phút thứ 5 mỗi giờ, ghi đủ 34 điểm | 218/218 lượt từ 14/12 21:05 đến 23/12 22:05 |
 | Có lịch sử để phân tích | Backfill 90 ngày, phân vùng theo `city`/`dt` | 3.060 phân vùng |
 | Truy vấn rẻ và an toàn | Mỗi truy vấn Athena quét dưới 10 MB | Truy vấn nặng nhất quét 8.250.144 byte |
-| Phát hiện pipeline ngừng | Alarm Heartbeat gửi email trong khoảng 2–3 giờ | 2 giờ 15 phút 17 giây (ca T11, sau khi sửa) |
+| Phát hiện pipeline ngừng | Heartbeat chuyển ALARM trong khoảng 2–3 giờ và báo qua SNS | Trên QA, alarm chuyển ALARM sau 2 giờ 15 phút 17 giây (ca T11, sau khi sửa). Email ALARM và OK được thử riêng ở ca T12 |
 | Người xem biết số liệu cũ | Web cảnh báo khi dữ liệu quá 2 giờ | Kiểm tra ở ca T18, T19 |
 | Chi phí trong giới hạn | Dưới AWS Budget 10 USD/tháng | 0,184 USD luỹ kế tháng tại 23/12 |
 | Dựng lại và dọn được | Một lệnh deploy, một lệnh xoá | Đã xoá thử stack QA bằng `cleanup.mjs` |

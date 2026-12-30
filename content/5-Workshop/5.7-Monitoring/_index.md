@@ -45,19 +45,19 @@ Every alarm emails through SNS both on `ALARM` and on return to `OK`.
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **CloudWatch → Alarms**: the stack's eight alarms and their state.
 
-{{< console file="5.7-alarms.png" alt="CloudWatch → Alarms" >}}
+{{< console file="5.7-alarms.png" alt="CloudWatch shows all eight aqi-pipeline alarms in the OK state with actions enabled at capture time" >}}
 
 2. **CloudWatch → Dashboards** → the stack operations dashboard.
 
-{{< console file="5.7-ops-dashboard.png" alt="CloudWatch → Dashboards → the stack operations dashboard." >}}
+{{< console file="5.7-ops-dashboard.png" alt="The aqi-pipeline-ops dashboard shows hourly AQI, alarm states, Lambda invocations, and pipeline health. The Hanoi AQI alarm was in ALARM at capture time." >}}
 
 3. **CloudWatch → Log groups** → the Lambda log: one successful run with all 34 locations.
 
-{{< console file="5.7-logs.png" alt="CloudWatch → Log groups → the Lambda log" >}}
+{{< console file="5.7-logs.png" alt="CloudWatch Logs shows run_completed for the hourly run scheduled at 07:05 UTC on 28 December 2026. Lambda collected data for all 34 locations, recorded no failed locations, and wrote 68 files." >}}
 
 #### Lesson: why the Heartbeat alarm was 4 hours late
 
@@ -98,7 +98,9 @@ For "silence means trouble" alarms, do not rely on `TreatMissingData` alone. **T
 
 1. The **Heartbeat** alarm: its graph and the `FILL(age,181)` metric math.
 
-{{< console file="5.7-heartbeat.png" alt="The Heartbeat alarm" >}}
+{{< console file="5.7-heartbeat.png" alt="The 12-hour aqi-pipeline-heartbeat graph shows the 180-minute threshold and the OK state timeline" >}}
+
+{{< console file="5.7-heartbeat-details.png" alt="Heartbeat configuration uses FILL(age, 181), a 15-minute period, and an alarm threshold above 180 minutes for nine consecutive data points" >}}
 
 #### Try it yourself
 

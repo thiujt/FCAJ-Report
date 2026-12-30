@@ -67,11 +67,11 @@ The real cost is far below the estimate, which uses list prices and an assumed l
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **Billing and Cost Management → Cost Explorer**: daily cost 15–21 Dec 2026.
 
-{{< console file="5.8-cost-explorer.png" alt="Billing and Cost Management → Cost Explorer" >}}
+{{< console file="5.8-cost-explorer.png" alt="Cost Explorer daily breakdown for 15–21 December 2026 UTC, across the account with Credit excluded. The console rounds the total to USD 0.07." >}}
 
 2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
 

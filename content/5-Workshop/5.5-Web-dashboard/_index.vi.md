@@ -83,19 +83,19 @@ Ba lượt sau tối ưu đạt 98, 77 và 98 điểm. Lượt 77 điểm có m�
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **CloudFront → Distributions** → distribution của stack → **Origins**: origin là web bucket, dùng Origin Access Control.
 
-{{< console file="5.5-cloudfront-origin.png" alt="CloudFront → Distributions → distribution của stack → Origins" >}}
+{{< console file="5.5-cloudfront-origin.png" alt="CloudFront Origins · origin web-s3 dùng bucket S3 và có Origin Access Control" >}}
 
 2. **S3** → web bucket → **Permissions**: Block all public access = On; bucket policy chỉ cho phép CloudFront đọc.
 
-{{< console file="5.5-s3-block-public.png" alt="S3 → web bucket → Permissions" >}}
+{{< console file="5.5-s3-block-public.png" alt="Amazon S3 Permissions · web bucket bật Block all public access" >}}
 
 3. **CloudFront → Policies → Response headers**: policy có `Content-Security-Policy`.
 
-{{< console file="5.5-csp-policy.png" alt="CloudFront → Policies → Response headers" >}}
+{{< console file="5.5-csp-policy.png" alt="CloudFront Security headers · policy aqi-pipeline-security-headers cấu hình Content-Security-Policy" >}}
 
 #### Kiểm tra bảo mật phía web
 

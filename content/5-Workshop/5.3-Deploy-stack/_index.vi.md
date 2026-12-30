@@ -41,21 +41,23 @@ sam deploy
 
 Đọc change set trước khi gõ `y`. Ở lần tạo mới, mọi dòng đều là `Add`. Ở các lần cập nhật sau, chú ý cột **Replacement**: `True` nghĩa là tài nguyên bị xoá và tạo lại. Với bucket hay CloudFront, điều đó có thể làm mất dữ liệu hoặc đổi URL.
 
-![Change set](/images/5-Workshop/5.3-Deploy-stack/changeset.png)
+![Tóm tắt change set](/images/5-Workshop/5.3-Deploy-stack/changeset.png)
+
+Hình trên tóm tắt lại từ biên bản triển khai và dữ liệu CloudFormation đã lưu. [Biên bản triển khai](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/PHASE-2-CHECKLIST.md)
 
 Lần đầu mất khoảng 5–15 phút, chủ yếu là chờ CloudFront. Stack của nhóm đạt `CREATE_COMPLETE` ngày 14/12/2026.
 
-![Outputs của stack](/images/5-Workshop/5.3-Deploy-stack/outputs.png)
+![Outputs của stack, lấy bằng aws cloudformation describe-stacks](/images/5-Workshop/5.3-Deploy-stack/outputs.png)
 
 Ghi lại ba output: `WebsiteUrl`, `IngestFunctionName`, `OpsDashboardUrl`.
 
-![Stack trên CloudFormation](/images/5-Workshop/5.3-Deploy-stack/cloudformation.png)
+![Trạng thái và số tài nguyên của stack, lấy bằng AWS CLI](/images/5-Workshop/5.3-Deploy-stack/cloudformation.png)
 
 #### Bước 4 · Xác nhận email SNS
 
 Mở email "AWS Notification - Subscription Confirmation" và bấm **Confirm subscription**. Nếu bỏ qua bước này, alarm vẫn đổi trạng thái nhưng không ai nhận được email.
 
-![Xác nhận SNS](/images/5-Workshop/5.3-Deploy-stack/sns-confirm.png)
+![Trạng thái đăng ký SNS, lấy bằng aws sns list-subscriptions-by-topic](/images/5-Workshop/5.3-Deploy-stack/sns-confirm.png)
 
 {{% notice info %}}
 **Quy tắc giữ lượt.** Nhóm chỉ có một stack dùng chung. Trước khi chạy `sam deploy`, thành viên phải ghi tên mình vào mục "Lượt hiện tại" trong `PROJECT-STATUS.md` trên nhánh chính. Tôi đặt quy tắc này ngày 04/12 để hai người không deploy hai bản template khác nhau đè lên nhau.
@@ -63,21 +65,21 @@ Mở email "AWS Notification - Subscription Confirmation" và bấm **Confirm su
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **CloudFormation → Stacks**: stack `aqi-pipeline` ở trạng thái `CREATE_COMPLETE` hoặc `UPDATE_COMPLETE`.
 
-{{< console file="5.3-cfn-stack.png" alt="CloudFormation → Stacks" >}}
+{{< console file="5.3-cfn-stack.png" alt="CloudFormation Stacks · aqi-pipeline ở trạng thái UPDATE_COMPLETE" >}}
 
-2. Stack `aqi-pipeline` → tab **Resources**: 26 tài nguyên, tất cả `CREATE_COMPLETE`.
+2. Stack `aqi-pipeline` → tab **Resources**: 26 tài nguyên. `HeartbeatAlarm` ở trạng thái `UPDATE_COMPLETE` vì rule đã được sửa ngày 17/12 (trang 5.7).
 
-{{< console file="5.3-cfn-resources.png" alt="Stack aqi-pipeline → tab Resources" >}}
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation Resources · stack aqi-pipeline có 26 tài nguyên" >}}
 
 3. Tab **Outputs**: link CloudFront và tên các bucket.
 
-{{< console file="5.3-cfn-outputs.png" alt="Tab Outputs" >}}
+{{< console file="5.3-cfn-outputs.png" alt="CloudFormation Outputs · URL CloudFront, tên hai bucket S3 và tên hàm ingest" >}}
 
 4. **SNS → Topics** → topic của stack → **Subscriptions**: email ở trạng thái `Confirmed`.
 
-{{< console file="5.3-sns-confirmed.png" alt="SNS → Topics → topic của stack → Subscriptions" >}}
+{{< console file="5.3-sns-confirmed.png" alt="Amazon SNS Subscriptions · đăng ký EMAIL ở trạng thái Confirmed" >}}
 

@@ -1,20 +1,22 @@
 ---
-title: "Sự kiện 2"
-date: 2026-12-24
+title: "Ứng dụng AI và viết prompt"
+date: 2026-12-19
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Bài thu hoạch "[ĐIỀN tên sự kiện]"
+# Bài thu hoạch "Ứng dụng AI và viết prompt"
 
 | Mục | Thông tin |
 | --- | --- |
-| Tên sự kiện | [ĐIỀN] |
-| Thời gian | [ĐIỀN] |
-| Địa điểm | [ĐIỀN] |
+| Tên sự kiện | [ĐIỀN tên chính thức] |
+| Thời gian | Sáng thứ Bảy, 19/12/2026 |
+| Địa điểm | Tầng 26, tòa nhà Bitexco, TP. Hồ Chí Minh |
 | Đơn vị tổ chức | [ĐIỀN] |
 | Vai trò tham gia | Người tham dự |
+
+Bài recap: [AWS Study Group VN](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2371811303583828/)
 
 ### Mục đích của sự kiện
 
@@ -34,5 +36,4 @@ pre: " <b> 4.2. </b> "
 
 ### Hình ảnh check-in
 
-<!-- Đặt ảnh vào static/images/4-Event/event2.jpg -->
-![Ảnh check-in sự kiện 2](/images/4-Event/event2.jpg)
+![Ảnh check-in sự kiện 19/12/2026](/images/4-Event/event2.jpg)

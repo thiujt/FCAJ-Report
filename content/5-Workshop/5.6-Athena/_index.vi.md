@@ -54,17 +54,19 @@ Luôn lọc theo `dt` (và `city` nếu được). Truy vấn một ngày của 
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **Athena → Query editor**: chạy một truy vấn mẫu, thấy kết quả và dòng **Data scanned**.
 
-{{< console file="5.6-athena-query.png" alt="Athena → Query editor" >}}
+{{< console file="5.6-athena-q6-sql.png" alt="Câu SQL Q6 lọc dữ liệu Tuyên Quang và Vĩnh Long, rồi tính AQI tối đa và PM2.5 trung bình theo ngày" >}}
+
+{{< console file="5.6-athena-query.png" alt="Kết quả lần chạy Q6 trong ảnh Console · Completed, 184 dòng, Athena hiển thị 1,39 MB dữ liệu quét" >}}
 
 2. **Athena → Workgroups** → workgroup của dự án: giới hạn dữ liệu quét 10 MB mỗi truy vấn.
 
-{{< console file="5.6-athena-workgroup.png" alt="Athena → Workgroups → workgroup của dự án" >}}
+{{< console file="5.6-athena-workgroup.png" alt="Athena Execution controls của aqi-pipeline-wg hiển thị Data scanned limit ở mức 10 MB mỗi truy vấn" >}}
 
 3. **Glue → Data Catalog → Tables** → bảng dữ liệu: phần **Table properties** có các khoá `projection.*`.
 
-{{< console file="5.6-glue-table.png" alt="Glue → Data Catalog → Tables → bảng dữ liệu" >}}
+{{< console file="5.6-glue-table.png" alt="AWS Glue Table properties của air_quality_hourly hiển thị projection.enabled = true, các khóa city và dt, cùng mẫu đường dẫn S3" >}}
 

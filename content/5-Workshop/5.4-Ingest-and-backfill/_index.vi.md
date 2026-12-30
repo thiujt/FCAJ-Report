@@ -63,17 +63,17 @@ Trong đợt chạy thật, CloudWatch ghi nhận **218/218 khung giờ** từ 2
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
-1. **Lambda → Functions** → hàm ingest → **Configuration**: runtime Node.js 22, kiến trúc arm64, 256 MB, timeout 120 giây.
+1. **Lambda → Functions** → `aqi-pipeline-ingest` → **Configuration → General configuration**: bộ nhớ 256 MB, timeout 2 phút. Runtime Node.js 22 và kiến trúc arm64 khai báo trong template SAM.
 
-{{< console file="5.4-lambda.png" alt="Lambda → Functions → hàm ingest → Configuration" >}}
+{{< console file="5.4-lambda.png" alt="Lambda General configuration · bộ nhớ 256 MB và timeout 2 phút" >}}
 
 2. **EventBridge → Scheduler → Schedules**: biểu thức `cron(5 * * * ? *)`, múi giờ `Asia/Ho_Chi_Minh`, trạng thái Enabled.
 
-{{< console file="5.4-scheduler.png" alt="EventBridge → Scheduler → Schedules" >}}
+{{< console file="5.4-scheduler.png" alt="EventBridge Scheduler · chạy ở phút 05 mỗi giờ theo múi giờ Asia/Ho_Chi_Minh" >}}
 
 3. **S3** → data bucket → `raw/`: các thư mục `city=…/dt=…`.
 
-{{< console file="5.4-s3-raw.png" alt="S3 → data bucket → raw/" >}}
+{{< console file="5.4-s3-raw.png" alt="Amazon S3 · các phân vùng theo ngày trong thư mục city=hanoi/" >}}
 

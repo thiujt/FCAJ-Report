@@ -46,17 +46,19 @@ These are the **deployer's** permissions. The system itself runs under two least
 
 #### Create a Budget before anything else
 
-Budget `fcaj-workshop-monthly` caps spending at **USD 10/month** and emails at USD 5 and USD 10 actual cost.
+Budget `fcaj-workshop-monthly` sets a **USD 10 monthly budget** and emails when actual cost exceeds USD 5 or USD 10. A budget only alerts, it does not stop spending; the account also has a separate **USD 20 monthly Spend Limit**.
 
 ![AWS Budget](/images/5-Workshop/5.2-Prerequisite/budget.png)
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **Billing and Cost Management → Budgets**: the USD 10/month budget, current spend and the USD 5 and USD 10 alert thresholds.
 
-{{< console file="5.2-budget.png" alt="Billing and Cost Management → Budgets" >}}
+{{< console file="5.2-budget.png" alt="The fcaj-workshop-monthly budget is USD 10 per month, with USD 0.24 spent at capture time" >}}
+
+{{< console file="5.2-budget-alerts.png" alt="Actual costs were below both alert thresholds of USD 5 and USD 10. The email recipient for both alerts was verified." >}}
 
 #### Run everything locally first
 

@@ -36,7 +36,7 @@ The data comes from an atmospheric model, not from ground stations. The dashboar
 | Data updates on schedule | The Lambda runs at minute 5 of every hour and writes all 34 locations | 218/218 runs from 14 Dec 21:05 to 23 Dec 22:05 |
 | History to analyse | 90-day backfill partitioned by `city`/`dt` | 3,060 partitions |
 | Cheap, bounded queries | Each Athena query scans under 10 MB | The heaviest query scanned 8,250,144 bytes |
-| Detect a stopped pipeline | The Heartbeat alarm emails within about 2–3 hours | 2 h 15 min 17 s (test T11, after the fix) |
+| Detect a stopped pipeline | Heartbeat enters ALARM within about 2–3 hours and notifies via SNS | On QA the alarm entered ALARM after 2 h 15 min 17 s (test T11, after the fix). ALARM and OK emails were tested separately in T12 |
 | Viewers know when data is old | The site warns when data is over 2 hours old | Checked in tests T18 and T19 |
 | Cost within limits | Below the USD 10/month AWS Budget | USD 0.184 month-to-date on 23 Dec |
 | Rebuild and remove | One command to deploy, one to delete | QA stack removed with `cleanup.mjs` |

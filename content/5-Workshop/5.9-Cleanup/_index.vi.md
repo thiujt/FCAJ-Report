@@ -31,11 +31,11 @@ Kiểm tra thủ công sau khi xoá: CloudFormation không còn `aqi-pipeline`; 
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **CloudFormation → Stacks**, bộ lọc **Deleted**: stack QA ở trạng thái `DELETE_COMPLETE`.
 
-{{< console file="5.9-cfn-deleted.png" alt="CloudFormation → Stacks, bộ lọc Deleted" >}}
+{{< console file="5.9-cfn-deleted.png" alt="CloudFormation dùng bộ lọc Deleted và hiển thị stack aqi-pipeline-qa ở trạng thái DELETE_COMPLETE" >}}
 
 2. Sau khi nộp báo cáo (31/12), cùng màn hình đó: stack production `aqi-pipeline` ở trạng thái `DELETE_COMPLETE`.
 

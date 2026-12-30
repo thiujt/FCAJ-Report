@@ -45,19 +45,19 @@ Mọi alarm gửi email qua SNS cả khi chuyển sang `ALARM` lẫn khi về `O
 
 #### Kiểm tra trên AWS Console
 
-Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm, đã che Account ID.
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
 
 1. **CloudWatch → Alarms**: tám alarm của stack và trạng thái hiện tại.
 
-{{< console file="5.7-alarms.png" alt="CloudWatch → Alarms" >}}
+{{< console file="5.7-alarms.png" alt="CloudWatch hiển thị 8 cảnh báo của aqi-pipeline đều ở trạng thái OK và đã bật hành động tại thời điểm chụp" >}}
 
 2. **CloudWatch → Dashboards** → dashboard vận hành của stack.
 
-{{< console file="5.7-ops-dashboard.png" alt="CloudWatch → Dashboards → dashboard vận hành của stack." >}}
+{{< console file="5.7-ops-dashboard.png" alt="Dashboard aqi-pipeline-ops hiển thị AQI theo giờ, trạng thái cảnh báo, lượt chạy Lambda và tình trạng pipeline. Cảnh báo AQI Hà Nội đang ở trạng thái ALARM tại thời điểm chụp." >}}
 
 3. **CloudWatch → Log groups** → log của Lambda: một lượt chạy thành công đủ 34 điểm.
 
-{{< console file="5.7-logs.png" alt="CloudWatch → Log groups → log của Lambda" >}}
+{{< console file="5.7-logs.png" alt="CloudWatch Logs ghi sự kiện run_completed của lượt thu thập lúc 07:05 UTC ngày 28/12/2026. Lambda thu thập đủ 34 điểm, không có điểm lỗi và ghi 68 tệp." >}}
 
 #### Bài học: vì sao alarm Heartbeat báo trễ 4 giờ
 
@@ -98,7 +98,9 @@ Bài học rút ra: với alarm kiểu "im lặng là có chuyện", đừng ch�
 
 1. Alarm **Heartbeat**: biểu đồ và biểu thức metric math `FILL(age,181)`.
 
-{{< console file="5.7-heartbeat.png" alt="Alarm Heartbeat" >}}
+{{< console file="5.7-heartbeat.png" alt="Đồ thị aqi-pipeline-heartbeat trong 12 giờ, với ngưỡng 180 phút và dải trạng thái OK" >}}
+
+{{< console file="5.7-heartbeat-details.png" alt="Cấu hình Heartbeat dùng FILL(age, 181), chu kỳ 15 phút và ngưỡng trên 180 phút trong 9 điểm liên tiếp" >}}
 
 #### Tự thử
 

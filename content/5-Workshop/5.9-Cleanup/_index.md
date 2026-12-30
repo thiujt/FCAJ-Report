@@ -31,11 +31,11 @@ Check by hand afterwards: no `aqi-pipeline` stack in CloudFormation, no buckets 
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **CloudFormation → Stacks**, **Deleted** filter: the QA stack in `DELETE_COMPLETE`.
 
-{{< console file="5.9-cfn-deleted.png" alt="CloudFormation → Stacks, Deleted filter" >}}
+{{< console file="5.9-cfn-deleted.png" alt="CloudFormation with the Deleted filter shows the aqi-pipeline-qa stack in DELETE_COMPLETE" >}}
 
 2. After submitting the report (31 Dec), the same screen: the production stack `aqi-pipeline` in `DELETE_COMPLETE`.
 

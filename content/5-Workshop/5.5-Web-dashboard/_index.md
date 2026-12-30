@@ -83,19 +83,19 @@ The three runs after optimisation scored 98, 77 and 98. The 77 run had one task 
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
 1. **CloudFront → Distributions** → the stack distribution → **Origins**: the web bucket with Origin Access Control.
 
-{{< console file="5.5-cloudfront-origin.png" alt="CloudFront → Distributions → the stack distribution → Origins" >}}
+{{< console file="5.5-cloudfront-origin.png" alt="CloudFront Origins · the web-s3 origin uses an S3 bucket with Origin Access Control" >}}
 
 2. **S3** → web bucket → **Permissions**: Block all public access = On; the bucket policy only lets CloudFront read.
 
-{{< console file="5.5-s3-block-public.png" alt="S3 → web bucket → Permissions" >}}
+{{< console file="5.5-s3-block-public.png" alt="Amazon S3 Permissions · Block all public access is On for the web bucket" >}}
 
 3. **CloudFront → Policies → Response headers**: the policy with `Content-Security-Policy`.
 
-{{< console file="5.5-csp-policy.png" alt="CloudFront → Policies → Response headers" >}}
+{{< console file="5.5-csp-policy.png" alt="CloudFront Security headers · Content-Security-Policy in aqi-pipeline-security-headers" >}}
 
 #### Web security checks
 

@@ -63,17 +63,17 @@ During the real run, CloudWatch recorded **218/218 hourly slots** from 21:05 on 
 
 #### Check on the AWS Console
 
-Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account ID masked.
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
 
-1. **Lambda → Functions** → the ingest function → **Configuration**: Node.js 22, arm64, 256 MB, 120-second timeout.
+1. **Lambda → Functions** → `aqi-pipeline-ingest` → **Configuration → General configuration**: 256 MB of memory, two-minute timeout. Node.js 22 and arm64 are set in the SAM template.
 
-{{< console file="5.4-lambda.png" alt="Lambda → Functions → the ingest function → Configuration" >}}
+{{< console file="5.4-lambda.png" alt="Lambda General configuration · 256 MB of memory and a two-minute timeout" >}}
 
 2. **EventBridge → Scheduler → Schedules**: `cron(5 * * * ? *)`, time zone `Asia/Ho_Chi_Minh`, Enabled.
 
-{{< console file="5.4-scheduler.png" alt="EventBridge → Scheduler → Schedules" >}}
+{{< console file="5.4-scheduler.png" alt="EventBridge Scheduler · runs at minute 05 of each hour in Asia/Ho_Chi_Minh" >}}
 
 3. **S3** → data bucket → `raw/`: the `city=…/dt=…` folders.
 
-{{< console file="5.4-s3-raw.png" alt="S3 → data bucket → raw/" >}}
+{{< console file="5.4-s3-raw.png" alt="Amazon S3 · daily partitions under city=hanoi/" >}}
 

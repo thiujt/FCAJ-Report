@@ -6,21 +6,14 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-<!-- TODO: FCAJ yêu cầu ≥ 3 sự kiện có ảnh check-in rõ mặt -->
-
 Trong thời gian thực tập, tôi tham gia các sự kiện sau:
 
-### [Sự kiện 1 - [ĐIỀN tên sự kiện]](4.1-Event1/)
-+ **Thời gian:** [ĐIỀN]
-+ **Địa điểm:** [ĐIỀN]
+### [Sự kiện 1 - Cloud Mastery × FCAJ: CloudOps](4.1-Event1/)
++ **Thời gian:** 12/12/2026
++ **Địa điểm:** Tầng 26, tòa nhà Bitexco, TP. Hồ Chí Minh
 + **Vai trò:** Người tham dự
 
-### [Sự kiện 2 - [ĐIỀN tên sự kiện]](4.2-Event2/)
-+ **Thời gian:** [ĐIỀN]
-+ **Địa điểm:** [ĐIỀN]
-+ **Vai trò:** Người tham dự
-
-### [Sự kiện 3 - [ĐIỀN tên sự kiện]](4.3-Event3/)
-+ **Thời gian:** [ĐIỀN]
-+ **Địa điểm:** [ĐIỀN]
+### [Sự kiện 2 - Ứng dụng AI và viết prompt](4.2-Event2/)
++ **Thời gian:** 19/12/2026
++ **Địa điểm:** Tầng 26, tòa nhà Bitexco, TP. Hồ Chí Minh
 + **Vai trò:** Người tham dự
