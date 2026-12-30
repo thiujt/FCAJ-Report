@@ -11,6 +11,8 @@ pre: " <b> 1.6. </b> "
 * Trigger Lambda from events and on a schedule.
 * Observe an application and get alerted when it breaks.
 
+Online self-study this week; no office day.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |

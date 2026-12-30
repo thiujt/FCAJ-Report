@@ -11,6 +11,8 @@ pre: " <b> 1.3. </b> "
 * Nắm các thành phần của EC2.
 * Chạy được web server trên EC2 và biết khi nào không nên dùng EC2.
 
+Tuần này tự học online, không lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

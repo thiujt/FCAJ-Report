@@ -11,6 +11,8 @@ pre: " <b> 1.10. </b> "
 * Fix what the live run revealed and re-verify on AWS.
 * Complete the 7-day continuous run and finalise the diagram.
 
+I worked on the project online this week; no office day.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |

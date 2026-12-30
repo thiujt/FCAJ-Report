@@ -11,6 +11,8 @@ pre: " <b> 1.5. </b> "
 * Biết chọn loại cơ sở dữ liệu theo bài toán.
 * Viết và chạy hàm Lambda.
 
+Tuần này tự học online, không lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

@@ -11,14 +11,17 @@ pre: " <b> 1.2. </b> "
 * Hiểu cách AWS tổ chức mạng riêng.
 * Tự dựng được một VPC có subnet public và private.
 
+**Ngày lên văn phòng FCAJ:** 22/10 (Thứ 5) và 27/10 (Thứ 3).
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | Thứ 4 | - VPC, CIDR, subnet, route table | 21/10/2026 | 21/10/2026 | [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html) |
-| Thứ 5–Thứ 6 | - **Thực hành:** VPC có subnet public/private trên 2 AZ, Internet Gateway, NAT Gateway | 22/10/2026 | 23/10/2026 | [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html) |
+| Thứ 5 · **Văn phòng** | - Buổi đầu lên văn phòng FCAJ, gặp mentor và các bạn cùng đợt <br> - **Thực hành:** VPC có subnet public/private trên 2 AZ, Internet Gateway; hỏi mentor cách chia CIDR | 22/10/2026 | 22/10/2026 | [VPC with public and private subnets](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-example-private-subnets-nat.html) |
+| Thứ 6 | - **Thực hành:** thêm NAT Gateway cho subnet private, kiểm tra route table | 23/10/2026 | 23/10/2026 | [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html) |
 | Thứ 2 | - Security Group và Network ACL <br> - VPC Flow Logs | 26/10/2026 | 26/10/2026 | [VPC security](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html), [Flow Logs](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html) |
-| Thứ 3 | - VPC Peering, VPC endpoint (Gateway cho S3) <br> - Dọn tài nguyên lab | 27/10/2026 | 27/10/2026 | [Gateway endpoints for S3](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html) |
+| Thứ 3 · **Văn phòng** | - VPC Peering, VPC endpoint (Gateway cho S3), làm lab tại văn phòng <br> - Dọn tài nguyên lab | 27/10/2026 | 27/10/2026 | [Gateway endpoints for S3](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html) |
 
 ### Kết quả đạt được
 

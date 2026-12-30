@@ -11,6 +11,8 @@ pre: " <b> 1.9. </b> "
 * Đưa stack lên AWS và theo dõi những lượt chạy đầu.
 * Kiểm thử các ca lỗi trên stack QA.
 
+Tuần này làm dự án online, không lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

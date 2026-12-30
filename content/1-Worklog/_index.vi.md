@@ -8,6 +8,8 @@ pre: " <b> 1. </b> "
 
 Chương trình thực tập kéo dài 12 tuần, từ 14/10/2026 đến 31/12/2026. Tuần 1–7 tôi học và thực hành các dịch vụ AWS theo lộ trình FCAJ. Tuần 8–11 tôi làm dự án nhóm **Vietnam Air Quality Pipeline**. Tuần 12 dành cho việc hoàn tất và nộp hồ sơ.
 
+Theo lịch sử điểm danh trên FCAJ Portal, tôi lên văn phòng FCAJ **9 ngày** (22/10, 27/10, 10/11, 25/11, 27/11, 02/12, 04/12, 08/12, 24/12). Những ngày còn lại tôi tự học và làm dự án online. Trong bảng của từng tuần, ngày lên văn phòng được đánh dấu **Văn phòng**.
+
 **Tuần 1:** [Làm quen AWS, tài khoản an toàn và chi phí](1.1-week1/)
 
 **Tuần 2:** [Mạng trên AWS: Amazon VPC](1.2-week2/)

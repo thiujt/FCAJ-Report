@@ -11,6 +11,8 @@ pre: " <b> 1.1. </b> "
 * Meet the team and learn how FCAJ works.
 * Understand AWS global infrastructure and set up a safe account from day one.
 
+This week I studied online on the FCAJ path; no office day yet.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |

@@ -11,6 +11,8 @@ pre: " <b> 1.3. </b> "
 * Learn the building blocks of EC2.
 * Run a web server on EC2 and know when EC2 is the wrong choice.
 
+Online self-study this week; no office day.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |

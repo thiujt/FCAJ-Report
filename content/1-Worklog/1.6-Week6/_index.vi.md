@@ -11,6 +11,8 @@ pre: " <b> 1.6. </b> "
 * Kích hoạt Lambda theo sự kiện và theo lịch.
 * Theo dõi ứng dụng và nhận cảnh báo khi có sự cố.
 
+Tuần này tự học online, không lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

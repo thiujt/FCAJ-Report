@@ -8,6 +8,8 @@ pre: " <b> 1. </b> "
 
 The internship lasts 12 weeks, from 14 Oct 2026 to 31 Dec 2026. In weeks 1–7 I studied and practised AWS services on the FCAJ path. In weeks 8–11 I worked on the team project **Vietnam Air Quality Pipeline**. Week 12 is for finalising and submitting the records.
 
+According to my attendance history on the FCAJ Portal, I worked at the FCAJ office on **9 days** (22 Oct, 27 Oct, 10 Nov, 25 Nov, 27 Nov, 2 Dec, 4 Dec, 8 Dec, 24 Dec). On the other days I studied and worked on the project online. In each week's table, office days are marked **Office**.
+
 **Week 1:** [Getting started: a safe AWS account and cost control](1.1-week1/)
 
 **Week 2:** [Networking on AWS: Amazon VPC](1.2-week2/)

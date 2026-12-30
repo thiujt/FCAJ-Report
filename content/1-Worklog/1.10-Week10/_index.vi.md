@@ -11,6 +11,8 @@ pre: " <b> 1.10. </b> "
 * Sửa các lỗi lộ ra khi chạy thật và kiểm chứng lại trên AWS.
 * Hoàn thành đợt chạy liên tục 7 ngày và chốt sơ đồ kiến trúc.
 
+Tuần này làm dự án online, không lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

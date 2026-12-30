@@ -11,6 +11,8 @@ pre: " <b> 1.1. </b> "
 * Làm quen với nhóm và cách làm việc của FCAJ.
 * Hiểu hạ tầng toàn cầu của AWS và thiết lập tài khoản an toàn ngay từ đầu.
 
+Tuần này học online theo lộ trình FCAJ, chưa có buổi lên văn phòng.
+
 ### Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |

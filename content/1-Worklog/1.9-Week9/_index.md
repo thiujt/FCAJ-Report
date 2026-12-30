@@ -11,6 +11,8 @@ pre: " <b> 1.9. </b> "
 * Get the stack onto AWS and watch the first runs.
 * Test failure cases on a QA stack.
 
+I worked on the project online this week; no office day.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |

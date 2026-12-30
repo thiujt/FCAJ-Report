@@ -11,6 +11,8 @@ pre: " <b> 1.5. </b> "
 * Choose a database type for a given problem.
 * Write and run Lambda functions.
 
+Online self-study this week; no office day.
+
 ### Tasks this week
 
 | Day | Task | Start date | Completion date | Reference |
