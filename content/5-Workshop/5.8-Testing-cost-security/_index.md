@@ -73,9 +73,6 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Acc
 
 {{< console file="5.8-cost-explorer.png" alt="Cost Explorer daily breakdown for 15–21 December 2026 UTC, across the account with Credit excluded. The console rounds the total to USD 0.07." >}}
 
-2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
-
-{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
 
 #### Cost optimisation
 

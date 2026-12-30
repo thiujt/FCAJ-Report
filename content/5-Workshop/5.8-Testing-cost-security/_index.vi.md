@@ -73,9 +73,6 @@ Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm
 
 {{< console file="5.8-cost-explorer.png" alt="Bảng Cost Explorer theo ngày cho giai đoạn 15–21/12/2026 UTC, toàn tài khoản, đã loại Credit. Console làm tròn tổng chi phí thành 0,07 USD." >}}
 
-2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
-
-{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
 
 #### Tối ưu chi phí
 
