@@ -37,9 +37,6 @@ Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm
 
 {{< console file="5.9-cfn-deleted.png" alt="CloudFormation dùng bộ lọc Deleted và hiển thị stack aqi-pipeline-qa ở trạng thái DELETE_COMPLETE" >}}
 
-2. Sau khi nộp báo cáo (31/12), cùng màn hình đó: stack production `aqi-pipeline` ở trạng thái `DELETE_COMPLETE`.
-
-{{< console file="5.9-cfn-deleted-prod.png" alt="Stack production aqi-pipeline đã xoá" >}}
 
 
 #### Kết quả đạt được

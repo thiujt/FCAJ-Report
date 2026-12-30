@@ -37,9 +37,6 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Acc
 
 {{< console file="5.9-cfn-deleted.png" alt="CloudFormation with the Deleted filter shows the aqi-pipeline-qa stack in DELETE_COMPLETE" >}}
 
-2. After submitting the report (31 Dec), the same screen: the production stack `aqi-pipeline` in `DELETE_COMPLETE`.
-
-{{< console file="5.9-cfn-deleted-prod.png" alt="Production stack aqi-pipeline deleted" >}}
 
 
 #### Results
