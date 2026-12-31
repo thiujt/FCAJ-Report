@@ -1,4 +1,4 @@
-baseURL = "https://thiujt.github.io/FCAJ-Report/"
+baseURL = "https://thiujt.github.io/FCAJ-Workshop/"
 relativeURLs = false
 canonifyURLs = true
 defaultContentLanguage = "en"

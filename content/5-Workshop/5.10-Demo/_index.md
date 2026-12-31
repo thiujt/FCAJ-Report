@@ -14,6 +14,14 @@ The production stack `aqi-pipeline` has run continuously in Sydney since 14 Dec 
 
 ![Dashboard on CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
+
+1. **CloudWatch → Dashboards → `aqi-pipeline-ops`**: the operations side of the demo, with hourly AQI, alarm states and Lambda runs.
+
+{{< console file="5.7-ops-dashboard.png" alt="The aqi-pipeline-ops dashboard shows hourly AQI, alarm states, Lambda invocations, and pipeline health. The Hanoi AQI alarm was in ALARM at capture time." >}}
+
 #### Demo script (about 3 minutes)
 
 | Step | Action | What you should see |

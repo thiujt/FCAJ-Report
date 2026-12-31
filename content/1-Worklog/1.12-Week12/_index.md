@@ -14,7 +14,7 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - Reviewed the worklog, self-evaluation, feedback and evidence images <br> - Added AWS Console screenshots to the Workshop pages and finished the event and blog pages <br> - Cleaned the project repo before submission: removed draft documents, moved evidence into `docs/phase-6-7-evidence/`, re-ran 51/51 tests | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Report/) |
+| Wed | - Reviewed the worklog, self-evaluation, feedback and evidence images <br> - Added AWS Console screenshots to the Workshop pages and finished the event and blog pages <br> - Cleaned the project repo before submission: removed draft documents, moved evidence into `docs/phase-6-7-evidence/`, re-ran 51/51 tests | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Workshop/) |
 | Thu | - Added the event check-in photos and finished the self-evaluation and feedback <br> - Submitted the report link on the FCAJ Portal; end of the journey <br> - Kept the production stack running for grading; it will be removed with `cleanup.mjs` once results are out | 31/12/2026 | 31/12/2026 | [cleanup.mjs](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/scripts/cleanup.mjs) |
 
 ### Achievements

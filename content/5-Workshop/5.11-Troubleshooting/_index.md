@@ -28,6 +28,14 @@ pre : " <b> 5.11. </b> "
 | The UI change is deployed but the browser shows the old one | The `Cache-Control` header on `app.js` | Rerun `deploy-web.mjs` (it invalidates) and wait about a minute |
 | Stack deletion fails because a bucket is not empty | Did a Lambda run write files during deletion? | Use `cleanup.mjs` rather than deleting by hand: it stops the Lambda first, empties the buckets, and on failure empties them again and retries once |
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
+
+1. **CloudWatch → Alarms → `aqi-pipeline-heartbeat`**: the configuration after fixing the 15 December incident, using `FILL(age, 181)`, 15-minute periods, 9 of 9.
+
+{{< console file="5.7-heartbeat-details.png" alt="Heartbeat configuration uses FILL(age, 181), a 15-minute period, and an alarm threshold above 180 minutes for nine consecutive data points" >}}
+
 #### Lessons
 
 + **Test for real instead of trusting configuration.** The alarm bug only showed up when the data source was really switched off and the delay measured.

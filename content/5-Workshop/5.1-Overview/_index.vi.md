@@ -32,6 +32,14 @@ Tệp gốc: [architecture.drawio](/images/5-Workshop/5.1-Workshop-overview/arch
 | — | Athena + Glue | Đọc thẳng data bucket bằng SQL |
 | — | CloudWatch + SNS | Nhận log và metric, bật alarm, gửi email |
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
+
+1. **CloudFormation → Stacks → `aqi-pipeline` → Resources**: 26 tài nguyên trong sơ đồ trên đều do một stack SAM tạo ra.
+
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation Resources · stack aqi-pipeline có 26 tài nguyên" >}}
+
 #### Dữ liệu được tổ chức thế nào
 
 ```text

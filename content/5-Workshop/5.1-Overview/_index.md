@@ -32,6 +32,14 @@ Source files: [architecture.drawio](/images/5-Workshop/5.1-Workshop-overview/arc
 | — | Athena + Glue | SQL directly on the data bucket |
 | — | CloudWatch + SNS | Logs and metrics, alarms, email |
 
+#### Check on the AWS Console
+
+Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account; the Account ID and contact details are hidden.
+
+1. **CloudFormation → Stacks → `aqi-pipeline` → Resources**: all 26 resources in the diagram above come from one SAM stack.
+
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation Resources · aqi-pipeline lists 26 resources" >}}
+
 #### How the data is laid out
 
 ```text

@@ -14,6 +14,14 @@ Stack production `aqi-pipeline` chạy liên tục tại Sydney từ 14/12/2026 
 
 ![Dashboard trên CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
+
+1. **CloudWatch → Dashboards → `aqi-pipeline-ops`**: phía vận hành của phần demo, gồm AQI theo giờ, trạng thái alarm và số lượt chạy Lambda.
+
+{{< console file="5.7-ops-dashboard.png" alt="Dashboard aqi-pipeline-ops hiển thị AQI theo giờ, trạng thái cảnh báo, lượt chạy Lambda và tình trạng pipeline. Cảnh báo AQI Hà Nội đang ở trạng thái ALARM tại thời điểm chụp." >}}
+
 #### Kịch bản demo (khoảng 3 phút)
 
 | Bước | Thao tác | Điều cần thấy |

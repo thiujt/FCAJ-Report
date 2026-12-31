@@ -14,7 +14,7 @@ pre: " <b> 1.12. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 4 | - Rà soát worklog, tự đánh giá, feedback và các ảnh minh chứng <br> - Bổ sung ảnh AWS Console cho các trang Workshop, hoàn thiện trang sự kiện và blog <br> - Dọn repo dự án trước khi nộp: bỏ tài liệu nháp, gom bằng chứng vào `docs/phase-6-7-evidence/`, chạy lại 51/51 test | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Report/) |
+| Thứ 4 | - Rà soát worklog, tự đánh giá, feedback và các ảnh minh chứng <br> - Bổ sung ảnh AWS Console cho các trang Workshop, hoàn thiện trang sự kiện và blog <br> - Dọn repo dự án trước khi nộp: bỏ tài liệu nháp, gom bằng chứng vào `docs/phase-6-7-evidence/`, chạy lại 51/51 test | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Workshop/) |
 | Thứ 5 | - Gắn ảnh check-in sự kiện, hoàn thiện tự đánh giá và feedback <br> - Nộp link báo cáo trên FCAJ Portal, kết thúc hành trình <br> - Giữ stack production chạy để phục vụ chấm bài; sẽ dọn bằng `cleanup.mjs` sau khi có kết quả | 31/12/2026 | 31/12/2026 | [cleanup.mjs](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/scripts/cleanup.mjs) |
 
 ### Kết quả đạt được

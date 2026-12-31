@@ -28,6 +28,14 @@ pre : " <b> 5.11. </b> "
 | Sửa giao diện xong nhưng trình duyệt vẫn hiện bản cũ | Header `Cache-Control` của `app.js` | Chạy lại `deploy-web.mjs` (có invalidate), chờ khoảng 1 phút |
 | Xoá stack báo lỗi vì bucket còn dữ liệu | Có lượt Lambda nào ghi thêm tệp trong lúc xoá không | Dùng `cleanup.mjs` thay vì xoá tay: script dừng Lambda trước, làm rỗng bucket, nếu lỗi thì làm rỗng lại và thử lần hai |
 
+#### Kiểm tra trên AWS Console
+
+Region **Asia Pacific (Sydney)**. Ảnh chụp từ tài khoản AWS của nhóm; Account ID và thông tin liên hệ đã được ẩn.
+
+1. **CloudWatch → Alarms → `aqi-pipeline-heartbeat`**: cấu hình sau khi sửa sự cố ngày 15/12, dùng `FILL(age, 181)`, kỳ 15 phút, 9/9 kỳ.
+
+{{< console file="5.7-heartbeat-details.png" alt="Cấu hình Heartbeat dùng FILL(age, 181), chu kỳ 15 phút và ngưỡng trên 180 phút trong 9 điểm liên tiếp" >}}
+
 #### Bài học
 
 + **Thử thật thay vì tin cấu hình.** Lỗi alarm chỉ lộ ra khi tắt hẳn nguồn dữ liệu và đo thời gian.
