@@ -6,22 +6,19 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-**Theme:** Finalise and submit the internship records  
-**Period:** 27/12/2026 – 31/12/2026
+**Theme:** Completing the programme  
+**Period:** 28/12/2026 – 31/12/2026
 
 ### Week 12 goals
 
-* Review and submit the FCAJ records before the journey ends.
+* Review and submit the FCAJ records.
 
-### Tasks this week
+### Tasks completed this week
 
 | Day | Task | Start date | Completion date | Reference |
 | --- | --- | --- | --- | --- |
-| Wed | - Reviewed the worklog, self-evaluation, feedback and evidence images <br> - Added AWS Console screenshots to the Workshop pages and finished the event and blog pages <br> - Cleaned the project repo before submission: removed draft documents, moved evidence into `docs/phase-6-7-evidence/`, re-ran 51/51 tests | 30/12/2026 | 30/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Workshop/) |
-| Thu | - Added the event check-in photos and finished the self-evaluation and feedback <br> - Submitted the report link on the FCAJ Portal; end of the journey <br> - Kept the production stack running for grading; it will be removed with `cleanup.mjs` once results are out | 31/12/2026 | 31/12/2026 | [cleanup.mjs](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/scripts/cleanup.mjs) |
+| Wed | **Finishing the report:** added AWS Console screenshots and event photos, tidied the project repo. **Submission:** submitted the link on the FCAJ Portal; kept the production stack running for grading. | 30/12/2026 | 31/12/2026 | [Báo cáo / Report](https://thiujt.github.io/FCAJ-Workshop/) |
 
-### Achievements
+### Week 12 achievements
 
-* Personal report complete, with Console screenshots, event photos and blog posts.
-* Project repo tidy, holding only source code and technical documents.
 * FCAJ journey completed on 31 Dec 2026.
