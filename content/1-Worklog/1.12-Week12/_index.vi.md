@@ -6,6 +6,9 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
+**Chủ đề:** Hoàn tất và nộp hồ sơ thực tập  
+**Thời gian:** 27/12/2026 – 31/12/2026
+
 ### Mục tiêu tuần 12
 
 * Rà soát và nộp hồ sơ FCAJ trước khi kết thúc hành trình.

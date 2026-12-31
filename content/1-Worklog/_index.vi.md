@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Chương trình thực tập kéo dài 12 tuần, từ 14/10/2026 đến 31/12/2026. Tuần 1–7 tôi học và thực hành các dịch vụ AWS theo lộ trình FCAJ. Tuần 8–11 tôi làm dự án nhóm **Vietnam Air Quality Pipeline**. Tuần 12 dành cho việc hoàn tất và nộp hồ sơ.
+Chương trình thực tập kéo dài 12 tuần, từ 11/10/2026 đến 31/12/2026. Mỗi tuần tính từ Chủ nhật đến thứ Bảy (tuần 1: 11/10 – 17/10, tuần 12: 27/12 – 31/12). Tuần 1–7 tôi học và thực hành các dịch vụ AWS theo lộ trình FCAJ. Tuần 8–11 tôi làm dự án nhóm **Vietnam Air Quality Pipeline**. Tuần 12 dành cho việc hoàn tất và nộp hồ sơ.
 
 Theo lịch sử điểm danh trên FCAJ Portal, tôi lên văn phòng FCAJ **9 ngày** (22/10, 27/10, 10/11, 25/11, 27/11, 02/12, 04/12, 08/12, 24/12). Những ngày còn lại tôi tự học và làm dự án online. Trong bảng của từng tuần, ngày lên văn phòng được đánh dấu **Văn phòng**.
 
@@ -24,12 +24,12 @@ Theo lịch sử điểm danh trên FCAJ Portal, tôi lên văn phòng FCAJ **9 
 
 **Tuần 7:** [Hạ tầng dạng mã, phân tích dữ liệu và Well-Architected](1.7-week7/)
 
-**Tuần 8:** [Dự án: chọn đề tài, duyệt Phase 1, gom mã nguồn 34 tỉnh, giao diện Sky](1.8-week8/)
+**Tuần 8:** [Dự án: chọn đề tài, Master Plan và duyệt Phase 1](1.8-week8/)
 
-**Tuần 9:** [Dự án: deploy lên Sydney và phát hiện lỗi alarm Heartbeat](1.9-week9/)
+**Tuần 9:** [Dự án: gom mã nguồn 34 tỉnh, giao diện Sky, chuẩn bị deploy](1.9-week9/)
 
-**Tuần 10:** [Dự án: sửa alarm Heartbeat, kiểm chứng Phase 7, sơ đồ kiến trúc](1.10-week10/)
+**Tuần 10:** [Dự án: deploy lên Sydney, phát hiện và sửa lỗi alarm Heartbeat](1.10-week10/)
 
-**Tuần 11:** [Dự án: hồ sơ nghiệm thu, báo cáo và demo](1.11-week11/)
+**Tuần 11:** [Dự án: chạy liên tục 7 ngày, sơ đồ kiến trúc và báo cáo](1.11-week11/)
 
 **Tuần 12:** [Hoàn tất và nộp hồ sơ thực tập](1.12-week12/)

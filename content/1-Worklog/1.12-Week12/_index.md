@@ -6,6 +6,9 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
+**Theme:** Finalise and submit the internship records  
+**Period:** 27/12/2026 – 31/12/2026
+
 ### Week 12 goals
 
 * Review and submit the FCAJ records before the journey ends.
