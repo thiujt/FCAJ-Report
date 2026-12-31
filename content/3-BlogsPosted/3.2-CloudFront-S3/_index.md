@@ -7,7 +7,7 @@ pre: " <b> 3.2. </b> "
 
 # Serving a dashboard through Amazon CloudFront from private S3
 
-**Nguyen Tuan Hung** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383722225726069/)
+**Nguyễn Tuấn Hưng** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383722225726069/)
 
 ### Summary
 

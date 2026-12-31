@@ -16,7 +16,7 @@ home = [ "HTML", "RSS", "JSON"]
   # Git hub repo link
   editURL = ""
   description = "FCAJ internship report - Vietnam Air Quality Pipeline on AWS"
-  author = "thiujt"
+  author = "Nguyễn Tuấn Hưng"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false

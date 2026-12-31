@@ -7,7 +7,7 @@ pre: " <b> 3.3. </b> "
 
 # Querying 90 days of data in Athena with a 10 MiB per-query limit
 
-**Nguyen Tuan Hung** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383723925725899/)
+**Nguyễn Tuấn Hưng** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383723925725899/)
 
 ### Summary
 

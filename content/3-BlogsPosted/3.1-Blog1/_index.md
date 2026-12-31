@@ -7,7 +7,7 @@ pre: " <b> 3.1. </b> "
 
 # Building a 34-location air quality pipeline on AWS
 
-**Nguyen Tuan Hung** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383707742394184/)
+**Nguyễn Tuấn Hưng** · 26 December 2026 · [Original post in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2383707742394184/)
 
 ### Summary
 

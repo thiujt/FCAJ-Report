@@ -9,7 +9,7 @@ chapter: false
 
 ### Thông tin sinh viên
 
-&emsp; **Họ và tên:** NGUYEN TUAN HUNG
+&emsp; **Họ và tên:** NGUYỄN TUẤN HƯNG
 
 &emsp; **Mã số sinh viên:** GCS220496
 
