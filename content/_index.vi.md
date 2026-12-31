@@ -11,6 +11,8 @@ chapter: false
 
 &emsp; **Họ và tên:** NGUYEN TUAN HUNG
 
+&emsp; **Mã số sinh viên:** GCS220496
+
 &emsp; **Số điện thoại:** 0941561904
 
 &emsp; **Email:** nguyentuanhung561904@gmail.com
@@ -27,11 +29,11 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 14/10/2026 đến ngày 31/12/2026
 
-![Ảnh đại diện](/images/avatar.jpg)
+<img src="/images/avatar.jpg" alt="Ảnh đại diện" width="200">
 
 ### Dự án cuối kỳ
 
-Nhóm **nice** xây dựng **pipeline dữ liệu chất lượng không khí cho 34 tỉnh, thành Việt Nam** trên AWS Serverless. Trong nhóm, tôi giữ vai trò chủ dự án: duyệt từng giai đoạn, review và tích hợp mã nguồn. Tôi phụ trách thiết kế dashboard công khai và sửa cơ chế cảnh báo Heartbeat của CloudWatch. **Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) · Mã nguồn: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
+Nhóm **nice** xây dựng **pipeline dữ liệu chất lượng không khí cho 34 tỉnh, thành Việt Nam** trên AWS Serverless. Trong nhóm, tôi giữ vai trò chủ dự án: duyệt từng giai đoạn, review và tích hợp mã nguồn. Tôi phụ trách thiết kế dashboard công khai và sửa cơ chế cảnh báo Heartbeat của CloudWatch. **Live demo:** [https://d24mmvmp0on6hb.cloudfront.net/](https://d24mmvmp0on6hb.cloudfront.net/) · Video demo: [Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view) · Mã nguồn: [github.com/thiujt/AWS-Project](https://github.com/thiujt/AWS-Project).
 
 ### Nội dung báo cáo
 

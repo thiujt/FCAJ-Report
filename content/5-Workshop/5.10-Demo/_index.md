@@ -29,7 +29,7 @@ The production stack `aqi-pipeline` has run continuously in Sydney since 14 Dec 
 
 #### Team demo video
 
-A 5 min 12 s video recorded by a teammate and added to the repo on 23 Dec 2026: [demo.mp4](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
+A silent demo video recorded by a teammate: **[Watch on Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)**. The original was added to the repo on 23 Dec 2026: [demo.mp4](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
 
 {{% notice note %}}
 The dashboard shown in the video (the Sky UI, the loading/error/stale states, the map) is the part I designed and finished (page 5.5).

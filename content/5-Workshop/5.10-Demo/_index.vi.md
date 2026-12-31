@@ -29,7 +29,7 @@ Stack production `aqi-pipeline` chạy liên tục tại Sydney từ 14/12/2026 
 
 #### Video demo của nhóm
 
-Video dài 5 phút 12 giây, do bạn cùng nhóm quay và đưa lên repo ngày 23/12/2026: [demo.mp4](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
+Video demo không lời do bạn cùng nhóm quay: **[Xem trên Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)**. Bản gốc đưa lên repo ngày 23/12/2026: [demo.mp4](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
 
 {{% notice note %}}
 Phần dashboard trong video (giao diện Sky, các trạng thái tải/lỗi/dữ liệu cũ, bản đồ) là phần tôi thiết kế và hoàn thiện (trang 5.5).
