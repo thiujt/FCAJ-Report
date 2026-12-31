@@ -44,3 +44,9 @@ Buổi chia sẻ dành cho sinh viên công nghệ, đặt câu hỏi: khi AI ag
 ### Hình ảnh check-in
 
 ![Ảnh check-in sự kiện 19/12/2026](/images/4-Event/event2.jpg)
+
+*Tôi (khoanh đỏ) chụp cùng bạn tại văn phòng AWS.*
+
+![Phiên From Coding Agents towards the Software Factory](/images/4-Event/event2-talk.jpg)
+
+*Tôi (khoanh đỏ) trong phiên "From Coding Agents towards the Software Factory".*

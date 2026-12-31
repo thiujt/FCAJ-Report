@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Internship period:** 14 Oct 2026 to 31 Dec 2026
 
-![Profile photo](/images/avatar.png)
+![Profile photo](/images/avatar.jpg)
 
 ### Final project
 

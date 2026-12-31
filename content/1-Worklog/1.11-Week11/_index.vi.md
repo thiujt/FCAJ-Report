@@ -9,7 +9,7 @@ pre: " <b> 1.11. </b> "
 ### Mục tiêu tuần 11
 
 * Đồng bộ bằng chứng nghiệm thu và viết báo cáo cá nhân.
-* Demo hệ thống đang chạy.
+* Giữ hệ thống production chạy ổn định để làm bản demo.
 
 **Ngày lên văn phòng FCAJ:** 24/12 (Thứ 5).
 

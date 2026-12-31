@@ -47,3 +47,5 @@ The MC was Xuan An.
 ### Check-in photo
 
 ![Check-in photo, 12 December 2026](/images/4-Event/event1.jpg)
+
+*Me (circled in red) in the audience on the 26th floor of Bitexco.*

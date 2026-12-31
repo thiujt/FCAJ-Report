@@ -9,7 +9,7 @@ pre: " <b> 1.11. </b> "
 ### Week 11 goals
 
 * Sync acceptance evidence and write my personal report.
-* Demo the live system.
+* Keep the production system running as the live demo.
 
 **Days at the FCAJ office:** 24 Dec (Thu).
 

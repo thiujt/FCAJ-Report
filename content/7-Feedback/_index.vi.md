@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-<!-- BẢN NHÁP: viết lại theo cảm nhận thật của bạn -->
-
 ### Đánh giá chung
 
 **1. Môi trường làm việc**
@@ -30,7 +28,7 @@ Credits AWS giúp thực tập sinh không phải lo chi phí khi thực hành.
 
 ### Mức độ hài lòng
 
-**[ĐIỀN]/10.** [ĐIỀN lý do ngắn gọn]
+**9/10.** Chương trình cho tôi làm việc trên tài khoản AWS thật, tự tay đưa một hệ thống lên chạy 24/7 và học từ chính những lỗi gặp phải. Tôi trừ 1 điểm vì barem chấm và mẫu báo cáo đến khá muộn so với tiến độ dự án.
 
 ### Một số câu hỏi khác
 

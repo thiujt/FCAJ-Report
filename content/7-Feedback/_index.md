@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-<!-- DRAFT: rewrite to reflect your own experience -->
-
 ### Overall
 
 **1. Working environment**
@@ -30,7 +28,7 @@ AWS credits meant interns did not have to worry about cost while practising.
 
 ### Satisfaction
 
-**[FILL IN]/10.** [FILL IN a short reason]
+**9/10.** The programme let me work on a real AWS account, run a system 24/7 myself and learn from the problems it hit. I took off one point because the grading rubric and report template arrived late compared with the project timeline.
 
 ### Other questions
 

@@ -44,3 +44,9 @@ A talk for technology students on one question: as AI agents take over more of t
 ### Check-in photo
 
 ![Check-in photo, 19 December 2026](/images/4-Event/event2.jpg)
+
+*Me (circled in red) with a friend at the AWS office.*
+
+![Session From Coding Agents towards the Software Factory](/images/4-Event/event2-talk.jpg)
+
+*Me (circled in red) during the session "From Coding Agents towards the Software Factory".*

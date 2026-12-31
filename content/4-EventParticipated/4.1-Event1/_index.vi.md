@@ -47,3 +47,5 @@ MC của buổi là Xuân An.
 ### Hình ảnh check-in
 
 ![Ảnh check-in sự kiện 12/12/2026](/images/4-Event/event1.jpg)
+
+*Tôi (khoanh đỏ) ngồi nghe phiên chia sẻ tại tầng 26 Bitexco.*
