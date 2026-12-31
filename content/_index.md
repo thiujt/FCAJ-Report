@@ -9,7 +9,7 @@ chapter: false
 
 ### Student information
 
-&emsp; **Full name:** NGUYỄN TUẤN HƯNG
+&emsp; **Full name:** NGUYEN TUAN HUNG
 
 &emsp; **Student ID:** GCS220496
 
